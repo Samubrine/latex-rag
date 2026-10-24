@@ -1,0 +1,17 @@
+{
+  "rows_total": 9,
+  "keys_total": 8,
+  "expected_keys": 8,
+  "keys_still_length": 1,
+  "keys_still_length_details": [
+    [
+      "HARD_7F3521B7",
+      "REPAIR"
+    ]
+  ],
+  "keys_not_ok": 0,
+  "missing_keys": 0,
+  "fail_lines": 0,
+  "rerun_attempted": true,
+  "model": "deepseek-flash"
+}

@@ -1,0 +1,20 @@
+\documentclass{article}
+\usepackage{amsmath}
+\usepackage{array}
+\begin{document}
+\begin{center}
+\begin{equation}
+F = ma
+\end{equation}
+\vspace{1cm}
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Name} & \textbf{Mass} & \textbf{Force} \\
+\hline
+A & 1 & 2 \\
+\hline
+B & 3 & 6 \\
+\hline
+\end{tabular}
+\end{center}
+\end{document}

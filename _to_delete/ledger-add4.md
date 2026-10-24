@@ -1,0 +1,4 @@
+| C59 | Older models' plain compile rate on TeXpert (compilable-reference tasks) | VERIFIED (our env) | 1,581/2,205 compile = 71.7%; 624 fail, 20 empty. Compile only. |
+| C60 | Package/command problems dominate model failures | REFUTED | First-error mix of 604 failures: fragments 21%, file-not-found 24%, undefined command 17%, undefined environment 9%, other 29%. Graph-addressable class = 25.5%. |
+| C61 | Graph-guided package insertion repairs real failures | SUPPORTED (small) | 29 of 154 addressable failures (18.8%) now compile; 29/51 patched vs 1/51 with random packages. = 4.8% of all failures. Post-hoc repair, not the full method. |
+| C62 | Graph covers the names models get wrong | NARROWED | 59/154 (38%) of undefined names have a candidate package. Misses are mostly class-level (table, figure, \section, \chapter): CLS nodes missing. |

@@ -1,0 +1,22 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{caption}
+\captionsetup{labelfont=bf}
+\renewcommand{\includegraphics}[2][]{}
+\begin{document}
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.5\textwidth]{example-image}
+\caption{Results overview}
+\end{figure}
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.5\textwidth]{example-image-a}
+\caption{Error analysis}
+\end{figure}
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.5\textwidth]{example-image-b}
+\caption{Runtime comparison}
+\end{figure}
+\end{document}

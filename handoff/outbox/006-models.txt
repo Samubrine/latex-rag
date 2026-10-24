@@ -1,0 +1,29 @@
+# Model IDs and Routes reachable on local host (extracted from Codex & OpenCodex client configs)
+# Format: <model_id> <route>
+gpt-6-astra codex
+gpt-5.6-sol codex
+gpt-5.6-terra codex
+gpt-5.6-luna codex
+gpt-5.5 codex
+gpt-6.1-sol codex
+gpt-6-sol codex
+gpt-6-luna codex
+anthropic/claude-haiku-5-5 opencodex
+anthropic/claude-opus-5 opencodex
+anthropic/claude-opus-5-5 opencodex
+anthropic/claude-sonnet-5-5 opencodex
+google-antigravity/claude-opus-4-6-thinking agy
+google-antigravity/claude-sonnet-4-6 agy
+google-antigravity/gemini-3.1-flash-image agy
+google-antigravity/gemini-3.8-flash agy
+google-antigravity/gpt-oss-120b-medium agy
+google-antigravity/gemini-3.7-flash agy
+google-antigravity/gemini-3.1-pro agy
+anthropic/claude-fable-5-1 opencodex
+anthropic/claude-fable-5 opencodex
+anthropic/claude-sonnet-5 opencodex
+anthropic/claude-opus-4-8 opencodex
+anthropic/claude-opus-4-7 opencodex
+anthropic/claude-opus-4-6 opencodex
+anthropic/claude-sonnet-4-6 opencodex
+anthropic/claude-haiku-4-5 opencodex

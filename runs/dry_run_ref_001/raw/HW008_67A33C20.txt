@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\usepackage{geometry}
+\geometry{letterpaper, margin=2.5cm}
+\title{Simple Document}
+\author{Author Name}
+\date{\today}
+\begin{document}
+\maketitle
+\begin{enumerate}
+\item One
+\item Two
+\item Three
+\item Four
+\item Five
+\item Six
+\end{enumerate}
+\end{document}

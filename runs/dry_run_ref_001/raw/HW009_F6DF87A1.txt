@@ -1,0 +1,11 @@
+\documentclass{article}
+\usepackage{cite}
+\begin{document}
+This uses two references \cite{a1,b2}.
+\nocite{c3}
+\begin{thebibliography}{9}
+\bibitem{a1} A. Author, First Paper, 2020.
+\bibitem{b2} B. Writer, Second Paper, 2021.
+\bibitem{c3} C. Scholar, Third Paper, 2022.
+\end{thebibliography}
+\end{document}

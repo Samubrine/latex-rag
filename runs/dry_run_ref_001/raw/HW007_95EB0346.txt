@@ -1,0 +1,9 @@
+\documentclass{article}
+\usepackage[round]{natbib}
+\begin{document}
+Prior work \citep{doe2023} suggests this, and \citet{roe2022} confirm it.
+\begin{thebibliography}{2}
+\bibitem[Doe(2023)]{doe2023} John Doe. \emph{Example Book}. 2023.
+\bibitem[Roe(2022)]{roe2022} Jane Roe. \emph{Another Book}. 2022.
+\end{thebibliography}
+\end{document}

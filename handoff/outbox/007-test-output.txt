@@ -1,0 +1,8 @@
+....
+chapter destinations: ['book', 'book', 'book', 'report', 'report', 'report', 'LATEX_CORE', 'LATEX_CORE', 'LATEX_CORE']
+section destinations: ['LATEX_CORE', 'LATEX_CORE', 'LATEX_CORE']
+table/figure destinations: [('figure', 'LATEX_CORE'), ('figure', 'LATEX_CORE'), ('table', 'LATEX_CORE'), ('table', 'LATEX_CORE')]
+----------------------------------------------------------------------
+Ran 4 tests in 0.283s
+
+OK

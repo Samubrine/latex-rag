@@ -1,0 +1,16 @@
+\documentclass[12pt,twoside]{article}
+\usepackage{fancyhdr}
+\usepackage{lipsum}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LO]{\nouppercase{\rightmark}}
+\fancyhead[CE]{\thepage}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+\begin{document}
+\section{Introduction}
+\lipsum[1-4]
+\section{Background}
+\lipsum[5-8]
+\section{Methodology}
+\lipsum[9-12]
+\end{document}

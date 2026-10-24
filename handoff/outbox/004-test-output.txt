@@ -1,0 +1,7 @@
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.008s
+
+tasks_v1.jsonl verified sha256: 8ee9345f1eb9ff1c07797373304f81f7979d6a8137854b40d6a0d15d86d6f411
+OK
+Compile gate status: NEEDS-CLAUDE-ORACLE (queued in handoff/outbox/004-b-compile-queue.jsonl)

@@ -1,0 +1,24 @@
+\documentclass{report}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{natbib}
+\title{System Evaluation}
+\author{Team Alpha}
+\date{\today}
+\begin{document}
+\maketitle
+\tableofcontents
+\listoffigures
+\listoftables
+\chapter{Introduction}
+\section{Context}
+Earlier work \citep{smith2020} motivates this study.
+\chapter{Evaluation}
+\section{Results}
+Our results agree with \citep{lee2021}.
+\begin{thebibliography}{9}
+\bibitem[Smith(2020)]{smith2020} J. Smith, \emph{On Systems}, 2020.
+\bibitem[Lee(2021)]{lee2021} A. Lee, \emph{Measuring Latency}, 2021.
+\bibitem[Kim(2019)]{kim2019} S. Kim, \emph{Benchmarks}, 2019.
+\end{thebibliography}
+\end{document}

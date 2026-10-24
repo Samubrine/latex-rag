@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "nodes_before_dedup": 10867,
+    "nodes_after_dedup": 7296,
+    "nodes_by_type": {
+      "PKG": 115,
+      "CMD": 7037,
+      "ENV": 144
+    },
+    "edges_by_type": {
+      "REQUIRES_DEP": 228,
+      "REQUIRES_PKG": 10752,
+      "ARG_SCHEMA": 5442,
+      "SCOPED_TO": 742
+    },
+    "conditional_edges": 4271,
+    "unconditional_edges": 12893
+  },
+  "total_records": 24460,
+  "missing_cwl_packages": [],
+  "include_closure_count": 54,
+  "command_used": "python src/cwl_parse.py"
+}

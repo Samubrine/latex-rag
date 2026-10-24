@@ -1,0 +1,17 @@
+# TeX Live Binary Availability on Local Host (Windows)
+# Checked PATH and C:/texlive/2026/bin/windows
+
+=== pdflatex ===
+MISSING: executable not found on PATH or in C:/texlive/2026/bin/windows
+=== xelatex ===
+MISSING: executable not found on PATH or in C:/texlive/2026/bin/windows
+=== lualatex ===
+MISSING: executable not found on PATH or in C:/texlive/2026/bin/windows
+=== latexmk ===
+MISSING: executable not found on PATH or in C:/texlive/2026/bin/windows
+=== tlmgr ===
+MISSING: executable not found on PATH or in C:/texlive/2026/bin/windows
+
+=== Free Disk Space ===
+C: free_bytes=7771148288 (free_gb=7.24, total_gb=267.93)
+D: free_bytes=12960202752 (free_gb=12.07, total_gb=182.11)

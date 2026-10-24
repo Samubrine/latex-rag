@@ -1,0 +1,1 @@
+{"status": "NEEDS-CLAUDE-ORACLE", "reason": "pdflatex binary is missing on local host (C:/texlive is a partial non-functional install); compilation oracle must run on Claude cloud TeX"}

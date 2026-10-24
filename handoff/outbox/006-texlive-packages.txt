@@ -1,0 +1,22 @@
+# Installed packages in local partial TeX Live (from C:/texlive/2026/tlpkg/texlive.tlpdb)
+# Note: tlmgr executable is MISSING on host (reported as NOT-RUN for tlmgr binary CLI)
+
+00texlive.installation
+12many
+2up
+a0poster
+a2ping
+a2ping.windows
+a4wide
+a5comb
+aaai-named
+aalok
+aastex
+abbr
+abc
+hyphen-base
+kpathsea
+luatex
+texlive-scripts
+texlive.infra
+tlperl.windows

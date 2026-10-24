@@ -1,0 +1,12 @@
+{
+  "rows_total": 176,
+  "keys_total": 165,
+  "expected_keys": 165,
+  "keys_still_length": 0,
+  "keys_still_length_details": [],
+  "keys_not_ok": 0,
+  "missing_keys": 0,
+  "fail_lines": 0,
+  "rerun_attempted": true,
+  "model": "deepseek-flash"
+}

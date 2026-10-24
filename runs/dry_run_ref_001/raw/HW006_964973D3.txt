@@ -1,0 +1,27 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{array}
+\begin{document}
+\section{Main Document}
+This is the main part of the document.
+\appendix
+\section{Extra Data}
+Additional data are shown here.
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.5\textwidth]{example-image}
+\caption{Example Figure}
+\end{figure}
+\section{Extra Table}
+\begin{table}[h]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+A & B & C \\
+\hline
+1 & 2 & 3 \\
+\hline
+\end{tabular}
+\caption{Example Table}
+\end{table}
+\end{document}

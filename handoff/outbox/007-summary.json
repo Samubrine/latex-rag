@@ -1,0 +1,22 @@
+{
+  "v2_records_count": 24460,
+  "v3_total_records": 26128,
+  "v3_nodes_count": 7842,
+  "v3_edges_count": 18286,
+  "new_edges_count": 1122,
+  "nodes_by_type": {
+    "PKG": 115,
+    "CMD": 7532,
+    "ENV": 190,
+    "CLS": 4,
+    "CORE": 1
+  },
+  "edges_by_type": {
+    "REQUIRES_DEP": 242,
+    "REQUIRES_PKG": 10752,
+    "ARG_SCHEMA": 5758,
+    "SCOPED_TO": 742,
+    "REQUIRES_CLS": 792
+  },
+  "v3_sha256": "8c21f1138f7299fd980f48080e59894396b8fd95d6df8a3eea24e212db2c42db"
+}

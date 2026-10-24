@@ -1,0 +1,249 @@
+Description of the cwl format
+
+cwl stands for completion word list and is a file format originally used
+in Kile to define the commands listed in the completer. TeXstudio uses
+an extended format of cwls to include additional semantic information
+and allow for cursor and placeholder placement. It uses them for the
+following purposes:
+
+-   Populating the autocompletion
+
+-   Knowledge of the valid commands in the current document (depending
+    on \\usepackage statements)
+
+-   Semantic information that provides additional context in the editor;
+    e.g. a \\ref-like command will check for the existence of the
+    referenced label
+
+### cwl file format
+
+Each line of a cwl file defines a command. Comment lines are possible
+and start with `#`. The command syntax is
+
+`<command>[#classification]`
+
+If no classification is given, the command is considered valid at any
+position in a LaTeX document. The char `#` cannot be used inside a
+`command`, as it has special meaning:
+
+-   `#include:<packagename>` (at start of line): also load
+    packagename.cwl. This should be used to indicate that a package
+    depends on other packages.
+-   `#repl:<search> <replacement>` (at start of line): define a letter
+    replacement, e.g. \"a -\> ä for German. Only used for letter
+    replacement in spell checking (babel)
+-   `#keyvals:<command[,command,...]>` (at start of line): start
+    definition of keyvals for `command`, see graphicx.cwl in source
+    code. To specify possible values for keys, add them after \# e.g.
+    `mode=#text,math`\
+    Instead of single keys/values, complete special lists can be given,
+    e.g. `color=#%color`, see also tikz.cwl.\
+    `command` can consist of two parts, e.g. \\documentclass/thesis
+    which is only valid when the command \\documentclass uses thesis as
+    argument.\
+    If \#c is added, the keyvals are only used for completion, not for
+    syntax checking\
+    If \#o*n* is added (*n*>=1), the keyvals are valid for argument \#*n*. This applies only if multiple keyval arguments are defined for one command. Only the keyval arguments are counted from right to left, starting with 0 which does not need the `\#o0` argument.
+    (see tcolorbox.cwl)\
+    If \#\#L is added to a key, a length is expected as argument.\
+    If \#\#l is added to a key, the argument is defining a label. (see
+    listings.cwl)\
+    If \#\#d is added to a key, the argument is treated same like command definition, i.e. no syntax check. (see
+    listings.cwl)\
+    If `=%<text%>` is added to a key, the argument is treated as text, i.e. it is spell-checked.
+-   `#endkeyvals` (at start of line): end definition of keyvals, see
+    graphicx.cwl in source code
+-   `#ifOption:<option>` (at start of line): the following block is only
+    loaded if \<option\> was used in the usepackage command, e.g.
+    \\usepackage\[svgnames\]{color} -\> option=svgnames
+-   `#endif` (at start of line): end conditional block
+-   `#` (at start of line with the exception of `#include`, `#repl`,
+    `#keyvals` or `#endkeyvals`): This line is a comment and will be
+    ignored.
+-   `#` (in the middle of a line): Separates the command from the
+    classification
+
+cwl files should be encoded as UTF-8.
+
+### Command format
+
+In its simplest form, the command is just a valid LaTeX expression as you
+find it in the documentation, e.g. `\section{title}`. By default, every
+option is treated as a placeholder. Alternatively, you may either
+define a stop position for the cursor by `%|` (Example:
+`\left(%|\right)`) or use `%< %>` to mark only part of an option as a
+placeholder (Example: `\includegraphics[scale=%<1%>]{file}`). New lines
+can be included in a command by `%\`.
+
+#### Argument Names
+
+The argument names are visible in the completer window and, after
+completion, as placeholders in the editor. In general, you are free to
+name the arguments as you like. We encourage you to provide meaningful names
+e.g. `\parbox[position]{width}{text}` instead of
+`\parbox[arg1]{arg2}{arg3}`.
+
+There are a few argument names that have special meaning:
+
+-   `text` or ends with `%text`: The spellchecker will operate inside
+    this argument (by default arguments are not spellchecked).
+-   `title`, ends with `%title`, `short title` or ends with
+    `%short title`: The spellchecker will operate inside this argument
+    (by default arguments are not spellchecked). Furthermore the
+    argument will be set in bold text (like in section).
+-   `bibid` and `keylists`: If used in a command classified as \"C\".
+    See the classifier description below.
+-   `cmd` and `command` or ends with `%cmd`: definition for command,
+    e.g. \\newcommand{cmd}. This \"cmd\" will considered to have no
+    arguments and convey no functionality.
+-   `def` and `definition` or ends with `%definition`: actual definition
+    for command, e.g. \\newcommand{cmd}{definition}. This \"definition\"
+    will ignored for syntax check.
+-   `args`: number of arguments for command, e.g.
+    \\newcommand{cmd}\[args\]{definition}.
+-   `package`: package name, e.g. \\usepackage{package}
+-   `citekey`: definition of new citation key name, e.g.
+    \\bibitem{citekey}
+-   `title` and `short title`: section name, e.g. \\section\[short
+    title\]{title}
+-   `color`: color name, e.g. \\textcolor{color}
+-   `width`, `length`, `height` or ends with `%l`: width or length
+    option e.g. \\abc{size%l}
+-   `cols` and `preamble`: columns definition in tabular, etc., e.g.
+    \\begin{tabular}{cols}
+-   `file` or ends with `%file`: file name
+-   `URL`: URL
+-   `options`: package options, e.g. \\usepackage\[options\]
+-   `imagefile`: file name of an image
+-   ends with `%todo`: The argument is highlighted as todo. Note: To add
+    the element to the todo list in the structure panel, you have to
+    additionally add the classifier `D`. See todonotes.cwl for an
+    example.
+-   `key`, `key1`, and `key2`: label/ref key
+-   `label` with option `#r` or key ending with `%ref`: ref key
+-   `label` with option `#l` or key ending with `%labeldef`: defines a
+    label
+-   `labellist`: list of labels as employed by cleveref
+-   `bib file` and `bib files`: bibliography file
+-   `class`: document class
+-   `placement` and `position`: position of env
+-   `%plain`: options ending with `%plain` are interpreted to have no
+    special meaning. This way, you can e.g. define `label%plain` to have
+    a placeholder named `label` without the semantics that it defines a
+    label.
+-   `beamertheme`: beamer theme, e.g. \\usebeamertheme{beamertheme}
+-   `keys`, `keyvals`, `%<options%>` or ends with `%keyvals`: key/value
+    list
+-   `envname`, `environment name` or ends with `%envname`: environment
+    name for \\newtheorem, e.g. \\newtheorem{envname}\#N (classification
+    N needs to be present!)
+-   `verbatimSymbol`: verbatim argument, e.g. `\verb|%<text%>|` and
+    `\verb{verbatimSymbol}#S` from latex-document.cwl in source code.
+-   `formula` or ends with `%formula`: The argument is always treated as
+    if in math-mode. See chemformula.cwl for an example.
+-   ends with `%special`: special argument which relates to data defined via special definition, see classifier 's'. The database is the text before `%`.
+-   ends with `%specialMultiArg`: like `%special`, but the argument may contain more than one element, each of which is checked individually for syntax 
+-   ends with `%specialDef`: special argument which defines data for a database, see classifier 's'.
+
+A %-suffix takes precedence over detection by name, i.e. an argument
+`file%text` will be treated as text not as file.
+
+### Classification format
+
+The following classifications are known to TXS:
+
+| Classifier       | Meaning |
+| --- | ------ |
+|  \*              | unusual command which is used for completion only in with the \"all\" tab. This marker may be followed by other classifications. |
+|  S               | do not show in completer at all. This marker may be followed by other classifications. |
+|  M               | do not use this as command description. |
+|  m               | valid only in math environment |
+|  t               | valid only in tabular environment (or similar) |
+|  T               | valid only in tabbing environment |
+|  n               | valid only in text environment (i.e. not math env) |
+|  r               | this command declares a reference like \"\\ref{key}\" |
+|  c               | this command declares a citation like \"\\cite{key}\" |
+|  C               | this command declares a complex citation like \"\\textcquote{bibid}{text}\". The key needs to be given as `bibid` |
+|  l               | this command declares a label like \"\\label{key}\" |
+|  L               | this command is a length |
+|  d               | this command declares a definition command like \"\\newcommand{cmd}{def}\" |
+|  d1              | this command declares a definition command like \"\\tcolorbox{cmd}{def}\". This commands define a new command with an automatic extra mandatory argument |
+|  g               | this command declares an include graphics command like \"\\includegraphics{file}\" |
+|  i               | this command declares an include file command like \"\\include{file}\" |
+|  I               | this command declares an import file command like \"\\import{path}{file}\" |
+|  u               | this command declares an used package like \"\\usepackage{package}\" |
+|  b               | this command declares a bibliography like \"\\bibliography{bib}\" |
+|  U               | this command declares a url command like \"\\url{URL}, where URL is not checked\" |
+|  K               | this command declares a bracket-like command like \"\\big{\" |
+|  D               | this command declares a todo item (will be added to the todo list in the side panel). Note: To highlight the item in the editor, you have to additionally add the suffix `%todo`. See todonotes.cwl for an example. |
+|  B               | this command declares a color (will be used for color completion only, no syntax checking) |
+|  s               | this command declares a special definition, the definition class is given after a \"\#\". The class name needs a preceding %. (e.g. %color), also see the examples below. Data is inserted again in `%special` argument or via keyvals. |
+|  V               | this command declares a verbatim-like environment \"\\begin{Verbatim}\" |
+|  N               | this command declares a newtheorem-like command like \"\\newtheorem{envname}\" |
+|  L0 to L5        | this command declares a structure command. The level is between L0 (`\part`-like) down to L5 (`\subparagraph`-like). Structure commands are highlighted in the code, can be folded and appear in the structure outline. |
+|  /env1,env2,\... | valid only in environment env1 or env2 etc. |
+|  \\env           | environment alias, means that the environment is handled like the \"env\" environment. This is useful for env=math or tabular. |
+|  beginEnv               | this command declares environment start command, the environment name is given after a \"\#\"|
+|  endEnv               | this command declares environment stop command, the environment name is given after a \"\#\"|
+
+Examples:
+
+|  Line                                              | Explanation |
+|  --------------------------------------------------| ---------------------------------------------------------------------------------------------------------------------------------------------- |
+|  `# test`                                          | comment |
+|  `\typein{msg}#*`                                  | unusual command which is only shown in completion \"all\" |
+|  `\sqrt{arg}#m`                                    | only in math mode valid |
+|  `\pageref{key}#r`                                 | declares a reference command which is used correctly for completion |
+|  `\vector(xslope,yslope){length}#*/picture`        | unusual command which is valid only in the picture environment |
+|  `\begin{align}#\math`                             | declares that the \"align\"-environment is handled like a math-env, concerning command validity and syntax highlighting! |
+|  `\definecolor{name%specialDef}{model}{color-spec}#s#%color`  | adds `name` to the special list `%color` |
+|  `\color{color%special}`                           | insert element from special list `%color` (here used as example) |
+|  `\myplot{file}{label}{params}#l`                  | defines the second argument as label. Note: the argument has to be named `label` for this to work. |
+|  `\myplot{file}{customname%labeldef}`              | defines the second argument as label, but you are free to choose the name `customname` which will be used as a placeholder in the completer. |
+|  `\myplot{file}{label1%labeldef}{label2%labeldef}` | defines the second and third arguments as labels. |
+|  `\ExplSyntaxOn#beginEnv#expl3` | define environment start, here `%expl3` which is an internal env used to check whether expl3 commands are valid |
+
+### cwl guidelines
+
+Though TeXstudio can automatically create cwls from packages, these
+autogenerated cwls do not contain meaningful argument names and no
+classification of commands. Therefore we ship hand-tuned cwls for many
+packages. We encourage users to contribute new cwl files. These should
+have the following attributes:
+
+-   **package-based:** Each cwl should correspond to a package. The
+    exception are some cwls containing fundamental (La)TeX commands, but
+    we\'ve already written them so you should not have to bother. The
+    cwl should be named like the package so that automatic loading
+    works. If you `\usepackage{mypackage}` TeXstudio will load
+    mypackage.cwl if available.
+-   **complete:** The cwl should contain all commands in the package. If
+    you use a non-specified command in the editor, the syntax-checker
+    will mark it as unknown.
+-   **specific:** The commands should be classified if possible. This
+    allows TeXstudio to give additional context to the command (e.g.
+    warn if a math command is used outside of a math environment or
+    check references and citations.
+-   **prioritized:** Some packages may specify very many commands. Mark
+    the unusual ones by the \*-classifier to prevent the completer from
+    overcrowding with rarely used commands.
+
+### cwl file placement
+
+cwl files can be provided from three locations. If present, the user
+provided cwl is taken, if not built-in versions are taken. As a last
+resort, txs automatically generates cwls from latex styles, though these
+only serve to provide syntax information. Context information for
+arguments are not available and no completion hints are given.
+
+-   **%appdata%\\texstudio\\completion\\user or
+    .config/texstudio/completion/user** user generated cwls
+-   **built-in**
+-   **%appdata%\\texstudio\\completion\\autogenerated or
+    .config/texstudio/completion/autogenerated** auto-generated cwls
+
+Additionally local packages are supported, see [local packages](advanced.md#local-packages).
+
+## Menu Definitions
+
+TeXstudio allows the user to adapt t

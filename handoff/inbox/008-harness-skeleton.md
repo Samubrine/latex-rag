@@ -1,0 +1,14 @@
+# Task 008 — experiment harness plumbing, mock model only (Codex). NO real model calls, NO keys.
+
+Purpose: when models become available the experiment should only need a one-line change. Claude owns retrieval design and the scoring rules; you build the plumbing.
+
+## Build `src/harness/`
+1. `tasks.py`: load tasks from a JSONL (`id`, `instruction`, optional `checks`, `reference_code`) and from `data/external/TeXpert_Dataset.xlsx` (sha256 must be 9f771cba6172edd5567de88e98b5ab0e07ff4014bbfc40e01d2fd86196c79681). Use only ids listed in `data/texpert/task_features.jsonl` as the default eligible set.
+2. `manifest.py`: build a run manifest (task_id, arm, model_id, seed, prompt_sha256) and refuse to run if the task file hash differs from the hash recorded in `config/freeze.json` (create it when absent; contents: file paths + sha256 + date). This is the freeze gate G1.
+3. `model_adapter.py`: abstract `generate(prompt, model_id, params) -> dict(text, raw, meta)`; `MockModel` (deterministic: returns the task's reference code, or a deliberately broken variant when `params["mode"]=="broken"`); `CliModel` stub that raises `NotImplementedError("fill in after route is chosen")`. Never read, print or write API keys or auth files.
+4. `extract.py`: pull LaTeX from model text (use the `strip()` logic in `src/texpert_extract.py`, handle several fences and unterminated fences; add tests with the cases found so far: fence without newline, two fenced blocks, no fence).
+5. `log.py`: append-only JSONL run log with run_id, timestamps, model_id, route, arm, task_id, prompt_sha256, output_sha256, raw output saved to `runs/<run_id>/raw/<task_id>.txt`. Refuse to overwrite an existing run_id.
+6. `score.py`: (a) write outputs to `handoff/outbox/queue-<run_id>.jsonl` for Claude's compile oracle (status `NEEDS-CLAUDE-ORACLE`); (b) read back a compile-results file in the format of `data/texpert/compiled_texpert.jsonl` (`key`, `status`, `error`); (c) evaluate `checks` (contains_env, contains_cmd, literal_present, skip `trivial: true`) deterministically on the output text; (d) report compile rate and check-satisfaction rate with Clopper-Pearson 95% intervals (implement exactly; no normal approximation).
+7. `arms.py`: placeholder prompt templates for B1 (zero-shot) only, and function stubs `build_prompt_B2/B3/OursA/OursFull` that raise NotImplementedError. Claude will write those.
+8. `tests/test_harness.py`: end-to-end dry run on 10 tasks with `MockModel` (reference mode and broken mode); determinism (twice gives identical manifest and log hashes); freeze gate refuses on a modified task file; interval function checked against known values (e.g. 0/10 -> [0, 0.308], 10/10 -> [0.692, 1], 5/10 -> [0.187, 0.813], to 3 decimals).
+Append one line to STATUS.md with the test result. Anything you could not run is NOT-RUN with the reason.

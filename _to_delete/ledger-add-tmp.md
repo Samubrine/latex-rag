@@ -1,0 +1,5 @@
+| C41 | TeXpert has 440 tasks (250/150/40), submitted 2025-06-20, code on GitHub, data on HF (MIT per dataset card) | VERIFIED | arXiv abs page; HF dataset card; local xlsx has 250/150/40 rows (HF viewer showed 250 only). GitHub repo has no LICENSE file. |
+| C42 | Reference ("Verified") solutions are a compile oracle | REFUTED | Only 245/440 compile under pdflatex TeX Live 2023: 76 fragments, 66 missing file/pkg (partly our env), 10 need XeLaTeX, 43 other errors. File: data/texpert/compiled_texpert.jsonl |
+| C43 | Pre-2025 models compile 60-82% zero-shot on TeXpert (compilable-reference subset, n=245) | VERIFIED (our env) | Re-scored 9 published model outputs; Wilson CIs ±5-6 pts. Compile only; says nothing about correctness. |
+| C44 | TeXpert paper's LLM-judge labels match compile status | NOT CONCLUDED | 247/2,205 Success-labelled outputs do not compile here; cause (judge vs env vs semantic-vs-syntactic) unresolved. Needs manual sample. |
+| C45 | Case-1 models (pre-2025-06 cutoff) are contamination-free for TeXpert | UNVERIFIED | Needs vendor-documented cutoff dates per model; chronology only argues, does not prove. |

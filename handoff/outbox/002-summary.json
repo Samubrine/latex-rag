@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "nodes": {
+      "PKG": 61,
+      "CMD": 7614,
+      "ENV": 191
+    },
+    "edges": {
+      "REQUIRES_DEP": 164,
+      "REQUIRES_PKG": 7805,
+      "SCOPED_TO": 681,
+      "ARG_SCHEMA": 3812
+    }
+  },
+  "total_records": 20328,
+  "total_skipped": 700,
+  "missing_cwl_packages": [],
+  "command_used": "python src/cwl_parse.py"
+}

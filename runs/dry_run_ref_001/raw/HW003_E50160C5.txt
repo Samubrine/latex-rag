@@ -1,0 +1,20 @@
+\documentclass[twocolumn]{article}
+\usepackage{lipsum}
+\title{Annual Survey Report}
+\author{Maria Lopez}
+\date{March 2025}
+\begin{document}
+\maketitle
+\section{Introduction}
+\lipsum[1]
+\subsection{Motivation}
+\lipsum[2]
+\section{Method}
+\lipsum[3]
+\subsection{Sampling}
+\lipsum[4]
+\section{Results}
+\lipsum[5]
+\subsection{Summary}
+\lipsum[6]
+\end{document}

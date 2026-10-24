@@ -1,0 +1,19 @@
+{
+  "eligible_tasks_count": 245,
+  "generated_modified_tasks": 17,
+  "counts_by_transform": {
+    "T1": 17
+  },
+  "counts_by_class": {
+    "Average": 2,
+    "Hard": 7,
+    "Simple": 8
+  },
+  "dropped_counts_by_reason": {
+    "No verbatim matching literal found": 228,
+    "Instruction lacks numbered/bulleted requirement list": 245
+  },
+  "tasks_v1_sha256": "8ee9345f1eb9ff1c07797373304f81f7979d6a8137854b40d6a0d15d86d6f411",
+  "compile_status": "NEEDS-CLAUDE-ORACLE",
+  "command_used": "python src/make_modified.py"
+}

@@ -1,0 +1,27 @@
+\documentclass{article}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\begin{document}
+\section{Equations and Figure}
+\begin{align}
+a + b &= c \\
+d + e &= f \\
+g + h &= i
+\end{align}
+\begin{align*}
+x + y &= z \\
+m + n &= o \\
+p + q &= r
+\end{align*}
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.6\textwidth]{example-image}
+\caption{Example Figure}
+\end{figure}
+\begin{enumerate}
+\item First item
+\item Second item
+\item Third item
+\item Fourth item
+\end{enumerate}
+\end{document}

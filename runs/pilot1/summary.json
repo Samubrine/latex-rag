@@ -1,0 +1,135 @@
+{
+ "summary": {
+  "B1/original": {
+   "n": 20,
+   "compile": 20,
+   "compile_ci": [
+    0.832,
+    1
+   ]
+  },
+  "B1/modified": {
+   "n": 20,
+   "compile": 20,
+   "compile_ci": [
+    0.832,
+    1
+   ],
+   "pass_both": 9,
+   "pass_both_ci": [
+    0.231,
+    0.685
+   ],
+   "mean_csr": 0.858
+  },
+  "RULES/original": {
+   "n": 20,
+   "compile": 20,
+   "compile_ci": [
+    0.832,
+    1
+   ]
+  },
+  "RULES/modified": {
+   "n": 20,
+   "compile": 20,
+   "compile_ci": [
+    0.832,
+    1
+   ],
+   "pass_both": 7,
+   "pass_both_ci": [
+    0.154,
+    0.592
+   ],
+   "mean_csr": 0.85
+  },
+  "CARD/original": {
+   "n": 20,
+   "compile": 19,
+   "compile_ci": [
+    0.751,
+    0.999
+   ]
+  },
+  "CARD/modified": {
+   "n": 20,
+   "compile": 20,
+   "compile_ci": [
+    0.832,
+    1
+   ],
+   "pass_both": 11,
+   "pass_both_ci": [
+    0.315,
+    0.769
+   ],
+   "mean_csr": 0.857
+  }
+ },
+ "paired": {
+  "B1 vs RULES / original / compile": {
+   "n": 20,
+   "first_only": 0,
+   "second_only": 0,
+   "exact_p": 1.0
+  },
+  "RULES vs CARD / original / compile": {
+   "n": 20,
+   "first_only": 1,
+   "second_only": 0,
+   "exact_p": 1.0
+  },
+  "B1 vs CARD / original / compile": {
+   "n": 20,
+   "first_only": 1,
+   "second_only": 0,
+   "exact_p": 1.0
+  },
+  "B1 vs RULES / modified / compile": {
+   "n": 20,
+   "first_only": 0,
+   "second_only": 0,
+   "exact_p": 1.0
+  },
+  "RULES vs CARD / modified / compile": {
+   "n": 20,
+   "first_only": 0,
+   "second_only": 0,
+   "exact_p": 1.0
+  },
+  "B1 vs CARD / modified / compile": {
+   "n": 20,
+   "first_only": 0,
+   "second_only": 0,
+   "exact_p": 1.0
+  },
+  "B1 vs RULES / modified / pass_both": {
+   "n": 20,
+   "first_only": 2,
+   "second_only": 0,
+   "exact_p": 0.5
+  },
+  "RULES vs CARD / modified / pass_both": {
+   "n": 20,
+   "first_only": 0,
+   "second_only": 4,
+   "exact_p": 0.125
+  },
+  "B1 vs CARD / modified / pass_both": {
+   "n": 20,
+   "first_only": 1,
+   "second_only": 3,
+   "exact_p": 0.625
+  }
+ },
+ "errors": [
+  [
+   [
+    "CARD",
+    "LaTeX Error: Can be used only in preamble."
+   ],
+   1
+  ]
+ ]
+}
