@@ -1,0 +1,37 @@
+{
+  "arms": {
+    "SELF_DEBUG": {
+      "compiled": 40,
+      "n": 40,
+      "rate": 1.0,
+      "ci95": [
+        0.9119,
+        1.0
+      ],
+      "mean_rounds_when_compiled": 1.0,
+      "total_tokens": 0,
+      "median_preservation": 1.0,
+      "gutted_lt_0_5": 0
+    },
+    "SELF_DEBUG_GRAPH": {
+      "compiled": 40,
+      "n": 40,
+      "rate": 1.0,
+      "ci95": [
+        0.9119,
+        1.0
+      ],
+      "mean_rounds_when_compiled": 1.0,
+      "total_tokens": 0,
+      "median_preservation": 1.0,
+      "gutted_lt_0_5": 0
+    }
+  },
+  "paired": {
+    "SELF_DEBUG_vs_SELF_DEBUG_GRAPH": {
+      "a_only": 0,
+      "b_only": 0,
+      "exact_mcnemar_p": 1.0
+    }
+  }
+}

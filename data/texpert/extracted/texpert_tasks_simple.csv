@@ -1,0 +1,3275 @@
+id,class,instruction,verified_latex_code,verified_latex_source_llm
+02BE9B93,Simple,"Create a document with a title, author, and date. Then include a section, a subsection, and a paragraph to explain a topic of your choice.","\documentclass{article}
+\title{Exploring the Universe}
+\author{John Doe}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction to Astronomy}
+Astronomy is the scientific study of celestial objects, space, and the universe as a whole.
+
+\subsection{The Solar System}
+The Solar System is composed of the Sun, eight planets, and various other celestial bodies such as moons, asteroids, and comets. It is a fascinating subject that helps us understand our place in the universe.
+
+\paragraph{Planets}
+The planets in our Solar System are diverse in size, composition, and environment. For instance, Mercury is the smallest planet and closest to the Sun, while Jupiter is the largest and known for its Great Red Spot, a storm larger than Earth.
+
+\end{document}",Grok-2-1212
+02E25487,Simple,"Include a mathematical equation with a fraction, a square root, and an integral, displayed on its own line.","\documentclass{article} \begin{document} \[ \int_0^\infty \frac{\sqrt{x}}{1+x^2} \, dx \] \end{document}",GPT-4o
+036535D2,Simple,Create a document with multiple citations in a single sentence. Separate the citations with commas.,"\documentclass{article}
+\begin{document}
+
+This is a sentence with multiple citations \cite{ref1, ref2, ref3}.
+
+\begin{thebibliography}{9}
+\bibitem{ref1} Reference 1
+\bibitem{ref2} Reference 2
+\bibitem{ref3} Reference 3
+\end{thebibliography}
+
+\end{document}",Llama3.3-70b
+03A07580,Simple,"Write an equation involving the Greek letter delta, a partial derivative, and an integral with limits.","\Delta \phi = \int_{a}^{b} \frac{\partial f(x, t)}{\partial t} \, dx",Deepseek-coder_33b
+03DC19AE,Simple,"Insert a captioned image on the left side of the page, with text starting on the right side of the image.",\documentclass{article} \begin{document} \begin{minipage}{0.5\textwidth} \includegraphics[width=\textwidth]{example.jpg} \caption{Image on Left} \end{minipage} \begin{minipage}{0.5\textwidth} This is the text to the right of the image. \end{minipage} \end{document},GPT-4o
+04BDDF5C,Simple,"Write a paragraph with a title in small caps, and the rest of the paragraph in normal text.",\documentclass{article} \begin{document} \textsc{This is a title} This is a normal paragraph. \end{document},GPT-4o-mini
+05DF6863,Simple,"Generate a document where the figures are not displayed in the list of figures, but the actual figures are shown in the text.","\documentclass{article}
+\usepackage{graphicx}
+
+% Remove figures from the list of figures
+\makeatletter
+\renewcommand{\@dotsep}{10000} % Effectively removes the dots
+\renewcommand{\l@figure}[2]{}  % Removes the figure entry from the LoF
+\makeatother
+
+\begin{document}
+
+\listoffigures % This will generate an empty list of figures
+
+\section{Introduction}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{example-image-a}
+    \caption{This is an example figure A.}
+\end{figure}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{example-image-b}
+    \caption{This is an example figure B.}
+\end{figure}
+
+\end{document}",Deepseek-coder_33b
+0917F669,Simple,"Create a document with a title, two authors, and their respective roles. The roles should be listed in parentheses after the authors' names.","\documentclass{article}
+\title{My Document Title}
+\author{Author One (Role One) \and Author Two (Role Two)}
+\begin{document}
+\maketitle
+\end{document}",Grok-2-1212
+09D6432E,Simple,"Format a document where the title is in bold and italic, while the author's name is in sans-serif font and the date is underlined.",\documentclass{article} \begin{document} \title{\textbf{\textit{Document Title}}} \author{\textsf{John Doe}} \date{\underline{\today}} \maketitle \end{document},GPT-4o
+0A21122F,Simple,"Cite a reference and include the author’s name in the sentence itself, with the year in parentheses.","According to Smith (2020), ...",Mistral-Large-24.11
+0A9CC44A,Simple,"Create a document with a numbered list, but hide the numbering. Only the list items should be visible.","\documentclass{article}
+\usepackage{enumitem}
+
+\begin{document}
+
+\begin{enumerate}[label={}]
+    \item First item
+    \item Second item
+    \item Third item
+\end{enumerate}
+
+\end{document}",Deepseek-coder_33b
+0BC99220,Simple,Display a line with a filled dot pattern that can span the width of the page.,\noindent\makebox[\linewidth]{\dotfill},Mistral-Large-24.11
+0D9EC8E1,Simple,"Create a title page with a centered title, author, and date. After the title page, add a list of contents for the document.","\documentclass{article}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    {\Huge Your Document Title\par}
+    \vspace{2cm}
+    {\Large Your Name\par}
+    \vspace{2cm}
+    {\large \today\par}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\end{document}",Mistral-Large-24.11
+0F5D22D9,Simple,Set the document's text to be justified and adjust the hyphenation penalty to prevent excessive hyphenation.,"\documentclass{article}
+\usepackage[english]{babel}
+\usepackage{ragged2e}
+
+\begin{document}
+
+\justifying
+\hyphenpenalty=50
+
+% Your document content here
+
+\end{document}",Grok-2-1212
+1161AADF,Simple,"Create a document where the first section is followed by a subsection, and the subsection includes a list of items in bullet points.","\documentclass{article}
+
+\begin{document}
+
+\section{First Section}
+This is the content of the first section.
+
+\subsection{First Subsection}
+This is the content of the first subsection. Below is a list of items:
+\begin{itemize}
+    \item First item
+    \item Second item
+    \item Third item
+\end{itemize}
+
+\end{document}",Deepseek-coder_33b
+11A19BF3,Simple,"Write a document with a simple article layout. Include a title, author, and one section with a list of items, such as numbered items.","\documentclass{article}
+\title{My First LaTeX Document}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{List of Items}
+\begin{enumerate}
+    \item Item 1
+    \item Item 2
+    \item Item 3
+\end{enumerate}
+
+\end{document}",Gemini-1.5-Flash
+160EB2AC,Simple,"Write an equation involving the differential operator, a partial derivative, and a summation.","\begin{equation} \label{eq:1}
+\sum_{i=1}^{N} \frac{\partial}{\partial x_i} \left( \mathcal{D} u_i(x) \right) = f(x)
+\end{equation}",Gemini-1.5-Flash
+1923BBE8,Simple,Add a table with multiple rows and columns. Reference the table in the document using its label.,"\begin{table}[h]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+Column 1 & Column 2 & Column 3 \\
+\hline
+Row 1, Col 1 & Row 1, Col 2 & Row 1, Col 3 \\
+\hline
+Row 2, Col 1 & Row 2, Col 2 & Row 2, Col 3 \\
+\hline
+\end{tabular}
+\caption{A sample table with multiple rows and columns.}
+\label{tab:sample}
+\end{table}
+
+As shown in Table \ref{tab:sample}, the data is organized into multiple rows and columns for easy reference.",Grok-2-1212
+1BAB27A6,Simple,"Generate an equation that includes a summation from 1 to n, with a fraction as the summand.",\sum_{i=1}^{n} \frac{1}{i},Deepseek-chat_v3
+1C5E1D94,Simple,Write a document with a table. Reference the table in the conclusion and include a label.,"\documentclass{article}
+
+\usepackage{tabularx}
+
+\begin{document}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|c|c|}
+\hline
+Column 1 & Column 2 \\
+\hline
+Data 1 & Data 2 \\
+Data 3 & Data 4 \\
+\hline
+\end{tabular}
+\caption{Table caption}
+\label{tab:my_label}
+\end{table}
+
+In the conclusion, we refer to Table \ref{tab:my_label} to support our findings.
+
+\end{document}",Codestral
+1D0165EE,Simple,Set a section of the document in landscape mode while the rest remains in portrait. Ensure the text remains properly oriented.,\documentclass{article} \begin{document} \begin{landscape} Text in landscape orientation. \end{landscape} Text in portrait orientation. \end{document},GPT-4o
+1DA1F645,Simple,Create a document with centered text in one block and justified text in another block.,"\documentclass{article}
+\usepackage[english]{babel}
+\usepackage{lipsum}
+
+\begin{document}
+
+% Centered text block
+\begin{center}
+\lipsum[1]
+\end{center}
+
+% Justified text block
+\lipsum[2]
+
+\end{document}",Grok-2-1212
+206BCFE9,Simple,"Create a document where the odd-numbered pages show the section title, and the even-numbered pages show a running title of the chapter.","\documentclass{book}
+\usepackage{fancyhdr}
+
+% Set up the page style
+\pagestyle{fancy}
+\fancyhf{} % Clear all header and footer fields
+
+% Define the header for odd-numbered pages (section title)
+\fancyhead[RO]{\leftmark}
+
+% Define the header for even-numbered pages (chapter title)
+\fancyhead[LE]{\rightmark}
+
+% Define the footer for all pages (page number)
+\fancyfoot[C]{\thepage}
+
+% Redefine the plain page style to include the footer
+\fancypagestyle{plain}{
+    \fancyhf{}
+    \fancyfoot[C]{\thepage}
+}
+
+\begin{document}
+
+\chapter{Introduction}
+\section{First Section}
+This is the first section. The odd-numbered pages will show the section title, and the even-numbered pages will show the chapter title.
+
+\newpage
+\section{Second Section}
+This is the second section. The odd-numbered pages will show the section title, and the even-numbered pages will show the chapter title.
+
+\newpage
+\section{Third Section}
+This is the third section. The odd-numbered pages will show the section title, and the even-numbered pages will show the chapter title.
+
+\end{document}",Deepseek-chat_v3
+206FC7E4,Simple,"Create a document with a section that includes a math expression in a larger size, with text preceding it in regular size.","\documentclass{article}
+\usepackage{amsmath} % For math expressions
+\usepackage{relsize} % For resizing math expressions
+
+\begin{document}
+
+\section{Mathematical Expression}
+
+In this section, we will discuss the following important mathematical expression:
+
+\[
+\mathlarger{\mathlarger{\mathlarger{\int_{a}^{b} f(x) \, dx}}}
+\]
+
+This integral represents the area under the curve of the function \( f(x) \) from \( a \) to \( b \).
+
+\end{document}",Deepseek-coder_33b
+222B5EAC,Simple,"Create a bibliography section and cite a reference within the document text. The reference should have an author, title, and year.","\documentclass{article}
+
+\begin{document}
+
+In this paper, we discuss the importance of machine learning. Recent studies have shown significant advances in this field \cite{smith2023}.
+
+\bibliographystyle{plain}
+\begin{thebibliography}{1}
+
+\bibitem{smith2023}
+J. Smith,
+\textit{Advanced Machine Learning Techniques},
+Academic Press,
+2023.
+
+\end{thebibliography}
+
+\end{document}",Claude-3.5-Sonnet
+24455B7C,Simple,Define a new font family and apply it to a block of text.,"\documentclass{article}
+\usepackage{fontspec}
+
+% Define a new font family
+\newfontfamily{\myfont}{Times New Roman}
+
+\begin{document}
+
+% Apply the new font family to a block of text
+{\myfont
+This is a block of text written in the Times New Roman font family. You can see how the font style changes when this new font family is applied.
+}
+
+\end{document}",Deepseek-coder_33b
+249F1D97,Simple,"Write a document with a custom length added to the page margin, setting the margin increase to 1 inch.","\documentclass{article}
+\usepackage[margin=1in]{geometry}
+
+\begin{document}
+
+Your content goes here.
+
+\end{document}",Mistral-Large-24.11
+27266646,Simple,"Write a formula combining a subset symbol, a union of two sets, and a negation symbol.",\documentclass{article} \begin{document} \[ A \subseteq B \cup C \neg D \] \end{document},GPT-4o-mini
+2A84A89E,Simple,Include a citation with a specific year for a book reference in the text using a parenthetical format.,"\documentclass{article}
+\usepackage[style=authoryear]{biblatex}
+
+\addbibresource{references.bib}
+
+\begin{document}
+
+Here is a citation for a book (Author, 2023).
+
+% Add a bibliography
+\printbibliography
+
+\end{document}",Manual
+2B941D44,Simple,"Write a formula involving a product of two fractions, with variables in the numerator and denominator of each.",\frac{a}{b} \times \frac{c}{d},Deepseek-coder_33b
+2C96F5D5,Simple,"Create a simple diagram with labeled arrows, and include a caption below the diagram. The diagram should be aligned at the center.","\begin{figure}[h]
+    \centering
+    \begin{tikzpicture}
+        % Define nodes
+        \node (A) at (0,0) {Start};
+        \node (B) at (4,0) {End};
+        
+        % Draw arrow with label above
+        \draw[->] (A) -- node[above] {Process} (B);
+        
+        % Draw curved arrow below with label
+        \draw[->] (A) to[bend right] node[below] {Alternative Path} (B);
+    \end{tikzpicture}
+    \caption{A simple diagram showing two different paths from Start to End}
+\end{figure}",Claude-3.5-Sonnet
+2F0E26AB,Simple,"Make a book-style document. The first page should be a title page, followed by a table of contents and at least two sections with subsections.","\documentclass{book}
+\usepackage{tocloft}
+
+\begin{document}
+
+\title{My Awesome Book}
+\author{Your Name}
+\date{\today}
+\maketitle
+
+\tableofcontents
+
+\chapter{Introduction}
+\section{What is this book about?}
+This section introduces the main topic of the book.  It sets the stage for the chapters to follow.  We will discuss the key concepts and provide a roadmap for the reader.
+
+\section{Why should you read this book?}
+This section explains the benefits of reading this book.  It highlights the unique value proposition and addresses the target audience.
+
+\chapter{Main Topic}
+\section{First Subtopic}
+This section delves into the first subtopic of the main topic.  It provides detailed explanations and examples.
+
+\section{Second Subtopic}
+This section explores the second subtopic.  It builds upon the previous section and introduces new concepts.
+
+
+\end{document}",Gemini-1.5-Flash
+3021F930,Simple,Generate an equation that includes a binomial coefficient and an integral with limits.,"\[
+\int_{a}^{b} \binom{n}{k} x^k (1 - x)^{n - k} \, dx
+\]",Deepseek-coder_33b
+3091D7CA,Simple,Generate a document with an appendix. The appendix should have a section and a figure. The figure should be placed within the appendix section.,"\documentclass{article}
+\usepackage{graphicx}
+
+\begin{document}
+
+\appendix
+
+\section{Appendix Section}
+\label{sec:appendix}
+
+This is the content of the appendix section.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{example-image}
+    \caption{An example figure in the appendix.}
+    \label{fig:appendix-figure}
+\end{figure}
+
+\end{document}",Grok-2-1212
+3105BAAA,Simple,"Write a page with three levels of headings: section, subsection, and subsubsection, and include a sentence under each heading.",\documentclass{article} \begin{document} \section{Main Section} Content here. \subsection{Subsection} More details here. \subsubsection{Subsubsection} Further explanation here. \end{document},GPT-4o
+31CB6524,Simple,Cite a reference with the year in parentheses after the author's name in the document text.,"According to Smith (2020), the findings indicate a significant improvement in the results.",Deepseek-chat_v3
+33C33F96,Simple,"Write a document with a table of contents, but without including sections 3 and 4 in the table of contents.","\documentclass{article}
+
+\usepackage{etoolbox} % For toggling section inclusion in TOC
+
+% Command to exclude sections from TOC
+\newcommand{\nocontentsline}[3]{}
+\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup}
+
+\begin{document}
+
+\tableofcontents
+
+\section{Introduction}
+This is the introduction section.
+
+\section{Literature Review}
+This section reviews the existing literature.
+
+\tocless\section{Methodology}
+This section describes the methodology, but it is not included in the table of contents.
+
+\tocless\section{Results}
+This section presents the results, but it is not included in the table of contents.
+
+\section{Conclusion}
+This is the conclusion section.
+
+\end{document}",Deepseek-coder_33b
+36160454,Simple,Create a table with two rows and three columns where the first column in the second row is a merged cell spanning two rows.,"\usepackage{multirow} \begin{document}
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Header 1} & \textbf{Header 2} & \textbf{Header 3} \\ \hline
+\multirow{2}{*}{Merged Cell} & Data 1 & Data 2 \\ \cline{2-3}
+                             & Data 3 & Data 4 \\ \hline
+\end{tabular}
+\caption{Table with merged cell in first column of the second row}
+\end{table}
+
+\end{document}",GPT-4o
+363F3A92,Simple,Write a document where the text has French-style spacing and then revert back to the standard spacing.,"\documentclass{article}
+\usepackage[french]{babel}
+
+\begin{document}
+
+% French-style spacing
+\frenchspacing
+This is a sentence with French-style spacing. Notice how the spaces after punctuation marks are smaller. For example, after a comma, or a period.
+
+% Revert back to standard spacing
+\nonfrenchspacing
+Now, this sentence has standard spacing. The spaces after punctuation marks are larger, which is typical in English typography.
+
+\end{document}",Deepseek-chat_v3
+38C660F3,Simple,Create a document with a hyperlinked target and a reference to that target. The reference should be clicked to navigate to the target.,"\documentclass{article}
+\usepackage{hyperref}
+
+\begin{document}
+
+\section{Introduction}
+This is an example document with a hyperlinked target and a reference.
+
+\hypertarget{target}{This is the target section.}
+
+You can click \hyperlink{target}{here} to navigate to the target section.
+
+\end{document}",Grok-2-1212
+39C12062,Simple,"Write a document where a block of text is aligned to the left, and another block is aligned to the right. Use the \begin{flushleft} and \begin{flushright}.","\documentclass{article}
+\begin{document}
+
+\begin{flushleft}
+This is a block of text that is aligned to the left side of the page. 
+The flushleft environment ensures that all lines in this paragraph 
+will be aligned against the left margin while the right margin 
+remains ragged.
+\end{flushleft}
+
+\begin{flushright}
+This is a block of text that is aligned to the right side of the page. 
+The flushright environment ensures that all lines in this paragraph 
+will be aligned against the right margin while the left margin 
+remains ragged.
+\end{flushright}
+
+\end{document}",Claude-3.5-Sonnet
+3C101A15,Simple,"Create a document with a colorful title page. Include a title, author, and date, and set the background color of the page to light blue.","\documentclass{article}
+\usepackage[svgnames]{xcolor}
+\usepackage{titling}
+
+\title{\Huge\textbf{My Colorful Document}}
+\author{John Doe}
+\date{\today}
+
+\begin{document}
+
+\begin{titlepage}
+\pagecolor{LightBlue}
+\maketitle
+\thispagestyle{empty}
+\end{titlepage}
+
+\end{document}",Grok-2-1212
+3CF7D114,Simple,Create a document with multiple citations in a single sentence using multiple references. Format them in a numbered style.,"\documentclass{article}
+\usepackage[numbers]{natbib}
+\begin{document}
+
+Recent studies in quantum computing have shown significant progress in error correction \cite{smith2020, jones2021} while also demonstrating improved qubit coherence times \cite{zhang2019, brown2022, wilson2021}.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}",Claude-3.5-Sonnet
+3D181F86,Simple,Create a letter-format document with a recipient and sender's address. Add a subject line and a brief message in the letter body.,"\documentclass{letter}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+
+\address{Sender's Name \\ Sender's Street Address \\ Sender's City, State, ZIP Code}
+\signature{Sender's Name}
+
+\begin{document}
+
+\begin{letter}{Recipient's Name \\ Recipient's Street Address \\ Recipient's City, State, ZIP Code}
+
+\opening{Dear Recipient's Name,}
+
+\subject{Subject: Brief Subject Line}
+
+This is the body of the letter. Here you can write a brief message to the recipient. You can include any relevant information or details that you wish to convey.
+
+\closing{Sincerely,}
+
+\end{letter}
+
+\end{document}",Deepseek-coder_33b
+3DB79E9D,Simple,"Create a document with a title page, which includes the title, author, and date in a centered format.","\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{titling}
+
+\title{My Document Title}
+\author{John Doe}
+\date{\today}
+
+\begin{document}
+\maketitle
+\end{document}",Gemini-1.5-Flash
+3FA911E9,Simple,"Create a formula involving a logarithmic expression, a product, and a binomial coefficient. The logarithmic term should be in the numerator.",\frac{\log_{2}(x + 1) \cdot \binom{n}{k}}{y},Deepseek-chat_v3
+3FD454FD,Simple,"Create a document with a title, one author, and the date. Add a line below the title for the author's contribution, such as ""Lead Researcher"".","\documentclass{article}
+\title{Your Document Title}
+\author{Author Name\\Lead Researcher}
+\date{\today}
+
+\begin{document}
+\maketitle
+\end{document}",Mistral-Large-24.11
+4035C6A8,Simple,"Generate an integral with limits, where the integrand contains a fraction and a trigonometric function.",\int_{a}^{b} \frac{\sin(x)}{x} dx,Codestral
+40F1D234,Simple,"Create a document with a small table where the first row is left-aligned, and the second row is centered.","\documentclass{article}
+\usepackage{array}
+
+\begin{document}
+
+\begin{tabular}{>{\raggedright}p{5cm} >{\centering\arraybackslash}p{5cm}}
+Left-aligned text & Another left-aligned text \\
+Centered text & Another centered text \\
+\end{tabular}
+
+\end{document}",Mistral-Large-24.11
+410C6B4C,Simple,"Create a document where the header on odd-numbered pages is centered with the section title, and the header on even-numbered pages is right-aligned with the page number.","\documentclass[12pt]{article}
+
+% Load the necessary package
+\usepackage{fancyhdr}
+\usepackage{lipsum} % for dummy text
+
+% Configure headers
+\pagestyle{fancy}
+
+% Define the header for odd-numbered pages
+\fancyhead[CO]{\nouppercase{\rightmark}} % Centered with section title
+
+% Define the header for even-numbered pages
+\fancyhead[CE]{\thepage} % Right-aligned with the page number
+
+% Clear footer
+\fancyfoot{}
+
+% Add section title to the rightmark
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+
+\begin{document}
+
+\section{Introduction}
+\lipsum[1-4]
+
+\section{Background}
+\lipsum[5-8]
+
+\section{Methodology}
+\lipsum[9-12]
+
+\end{document}",Manual
+4127DE32,Simple,Create a document where one section is fully justified and the next section is ragged-right.,\documentclass{article} \begin{document} \begin{justify} This section is justified. \end{justify} \raggedright This section is ragged-right. \end{document},GPT-4o-mini
+43CB4FB8,Simple,"Create a document where the bibliography is not shown in the table of contents, but is still included in the document.","\documentclass{article}
+
+\usepackage[nottoc]{tocbibind}
+\usepackage{biblatex}
+\addbibresource{references.bib}
+
+\begin{document}
+
+\tableofcontents
+
+\section{Introduction}
+Some text here.
+
+\section{Main Content}
+More text here.
+
+\printbibliography
+
+\end{document}",Claude-3.5-Sonnet
+463547F6,Simple,Define a custom color and apply it to a piece of text. Ensure that the text appears in the defined color.,"\documentclass{article}
+\usepackage{xcolor}
+
+\definecolor{customcolor}{RGB}{255,0,0} % Define a custom color (RGB: Red)
+
+\begin{document}
+
+This is a \textcolor{customcolor}{piece of text} that appears in the defined color.
+
+\end{document}",Codestral
+47058709,Simple,Display a table with a title that spans multiple lines. Include a border and ensure proper formatting for the content inside.,"\begin{table}[h]
+\centering
+\caption{This is a table title that spans\\
+multiple lines for demonstration purposes.}
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Column 1} & \textbf{Column 2} & \textbf{Column 3} \\
+\hline
+Row 1, Col 1 & Row 1, Col 2 & Row 1, Col 3 \\
+\hline
+Row 2, Col 1 & Row 2, Col 2 & Row 2, Col 3 \\
+\hline
+\end{tabular}
+\end{table}",Grok-2-1212
+480E8033,Simple,Create a document with a page that has a footer containing the page number centered at the bottom of the page.,"\documentclass{article}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\cfoot{\thepage}
+\begin{document}
+\pagestyle{fancy}
+This is a sample page.
+\newpage
+This is another sample page.
+\end{document}",Llama3.3-70b
+48899A16,Simple,Create an equation that combines the difference of squares formula and a square root. Include an equality sign and simplify the terms.,"\usepackage{amsmath} 
+\begin{document}
+
+\[
+\sqrt{a^2 - b^2} = \sqrt{(a - b)(a + b)} = |a - b| \text{ or } |a + b|
+\]
+
+\end{document}",GPT-4o
+49F555BF,Simple,Create a table with multiple rows where each row alternates between regular and bolded text.,"\begin{tabular}{|l|l|}
+\hline
+Regular Text & Regular Text \\ \hline
+\textbf{Bolded Text} & \textbf{Bolded Text} \\ \hline
+Regular Text & Regular Text \\ \hline
+\textbf{Bolded Text} & \textbf{Bolded Text} \\ \hline
+\end{tabular}",Gemini-1.5-Flash
+4B0221D0,Simple,"Insert a single image centered on the page, with a caption below the image.","\begin{figure}[h]
+\centering
+\includegraphics[width=0.8\textwidth]{image.jpg}
+\caption{Caption of the image.}
+\label{fig:image}
+\end{figure}",Gemini-1.5-Flash
+4B2FADD0,Simple,"Write an unordered list with three items. Each item should be a sentence with a part of the text in bold, italic, or a different font family.",\documentclass{article} \begin{document} \begin{itemize} \item \textbf{Bold} text in the first item. \item \textit{Italic} text in the second item. \item \texttt{Monospace} text in the third item. \end{itemize} \end{document},GPT-4o
+4B8F02E3,Simple,Add a document that includes an appendix section with a list of references (bibliography) used only in the appendix.,"\documentclass{article} \begin{document} \section{Introduction} Main content here. \appendix \section{Appendix References} \begin{thebibliography}{9} \bibitem{ref1} Author A, \textit{Title of the Paper}, Journal, 2023. \end{thebibliography} \end{document}",GPT-4o
+4DF32BF0,Simple,Generate a short document where some text is in a parbox with a fixed width. Use the parbox command to constrain the width of the paragraph.,"\documentclass{article}
+\usepackage[utf8]{inputenc}
+
+\begin{document}
+
+Here is some text that is not in a parbox.
+
+\parbox{3in}{This text is in a parbox with a fixed width of 3 inches. It will wrap around and constrain itself to the specified width.}
+
+Here is some more text that is not in a parbox.
+
+\end{document}",Mistral-Large-24.11
+50EED61E,Simple,Create a document with a section and an appendix that contains a list of items. The appendix should be formatted in a numbered list style.,"\documentclass{article}
+
+\begin{document}
+
+\section{Main Section}
+This is the main section of the document. Here you can include the primary content of your article or report.
+
+\appendix
+\section{Appendix}
+The appendix contains additional information that supports the main content. Below is a numbered list of items:
+
+\begin{enumerate}
+    \item First item in the appendix.
+    \item Second item in the appendix.
+    \item Third item in the appendix.
+    \item Fourth item in the appendix.
+\end{enumerate}
+
+\end{document}",Deepseek-chat_v3
+543F086F,Simple,"Arrange three images horizontally, each with a caption beneath it. Ensure the images are centered and equal in size.","\begin{figure}[htbp]
+    \centering
+    \begin{subfigure}[b]{0.3\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{image1.jpg}
+        \caption{Caption for Image 1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.3\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{image2.jpg}
+        \caption{Caption for Image 2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.3\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{image3.jpg}
+        \caption{Caption for Image 3}
+    \end{subfigure}
+    \caption{Overall caption for the three images}
+\end{figure}",Deepseek-chat_v3
+55C91F28,Simple,"Create an equation with a summation that involves a logical ""and"" operator, as well as a symbol for set membership.","\begin{equation}
+\sum_{i \in \mathbb{N}} (P(i) \land Q(i))
+\end{equation}",Grok-2-1212
+55F7098B,Simple,Use an in-text citation with both the author’s name and the title of the reference in parentheses.,"\documentclass{article} \begin{document} A recent study \citep{sample} provides valuable insights. \begin{thebibliography}{9} \bibitem{sample} John Smith, \textit{Sample Book}, 2024. \end{thebibliography} \end{document}",GPT-4o
+562D5DF9,Simple,Format a document to make text justified with a specific left margin and right-aligned content.,"\documentclass{article}
+\usepackage[english]{babel}
+\usepackage{lipsum} % for filler text
+
+% Set left margin
+\usepackage[margin=1in,left=2in]{geometry}
+
+% Justify text
+\usepackage{ragged2e}
+\justifying
+
+\begin{document}
+
+% Right-aligned content
+\begin{flushright}
+This text is right-aligned.
+\end{flushright}
+
+% Justified text
+\lipsum[1]
+
+\end{document}",Grok-2-1212
+579138A9,Simple,"Write an equation showing the product of two summations, where the limits of summation range from 1 to n and 1 to m, respectively.","\[
+\left( \sum_{i=1}^{n} a_i \right) \left( \sum_{j=1}^{m} b_j \right)
+\]",Llama3.3-70b
+58167249,Simple,Use a simple  document and apply the sloppy and fussy commands to control text line breaks.,"\documentclass{article}
+\begin{document}
+
+% Default text (neither sloppy nor fussy)
+\section*{Default Text}
+This is a paragraph with default text formatting. LaTeX will use its standard line-breaking algorithm here. The quick brown fox jumps over the lazy dog multiple times to demonstrate text wrapping behavior.
+
+% Sloppy text formatting
+\section*{Sloppy Text}
+\sloppy
+This is a paragraph with sloppy text formatting. LaTeX will be more tolerant of spacing between words and may produce less optimal but wider spacing. The quick brown fox jumps over the lazy dog multiple times to demonstrate text wrapping behavior.
+
+% Fussy text formatting
+\section*{Fussy Text}
+\fussy
+This is a paragraph with fussy text formatting. LaTeX will be more strict about inter-word spacing and may produce hyphenation or overfull boxes. The quick brown fox jumps over the lazy dog multiple times to demonstrate text wrapping behavior.
+
+\end{document}",Claude-3.5-Sonnet
+58523B83,Simple,Create an article-style document with a table of contents and multiple sections. The sections should have subsections and be printed one after the other.,"\documentclass{article}
+\usepackage{blindtext} % For generating dummy text
+
+\title{Sample Article with Multiple Sections}
+\author{Author Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\tableofcontents
+\newpage
+
+\section{Introduction}
+\subsection{Background}
+\blindtext % Dummy text
+\subsection{Objectives}
+\blindtext % Dummy text
+
+\section{Literature Review}
+\subsection{Previous Studies}
+\blindtext % Dummy text
+\subsection{Gaps in Research}
+\blindtext % Dummy text
+
+\section{Methodology}
+\subsection{Research Design}
+\blindtext % Dummy text
+\subsection{Data Collection}
+\blindtext % Dummy text
+
+\section{Results}
+\subsection{Findings}
+\blindtext % Dummy text
+\subsection{Analysis}
+\blindtext % Dummy text
+
+\section{Conclusion}
+\subsection{Summary}
+\blindtext % Dummy text
+\subsection{Recommendations}
+\blindtext % Dummy text
+
+\end{document}",Deepseek-chat_v3
+5A8C8BD1,Simple,Generate a document with multiple chapters and include external files for some chapters.,"\documentclass{book}
+
+\begin{document}
+
+\tableofcontents
+
+\chapter{Introduction}
+This is the introduction chapter.
+
+\chapter{Literature Review}
+\input{literature_review} % Assuming literature_review.tex exists
+
+\chapter{Methodology}
+This chapter describes the methodology used.
+
+\chapter{Results}
+\include{results} % Assuming results.tex exists
+
+\chapter{Conclusion}
+This is the conclusion chapter.
+
+\end{document}",Mistral-Large-24.11
+5B3A55D7,Simple,Place a text paragraph and then an image below it. Ensure the image is centered and sized to fit within the document's width.,"\documentclass{article}
+\usepackage{graphicx}
+
+\begin{document}
+
+This is a text paragraph. It can be about anything you like. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{image_path}
+\caption{Image caption}
+\end{figure}
+
+\end{document}",Codestral
+5C9C95EC,Simple,"Write an unordered list with three items. Each item should contain a sentence with part of the text in bold, italics, or underline.","\begin{itemize}
+    \item This sentence has a word in \textbf{bold}.
+    \item This sentence has a word in \textit{italics}.
+    \item This sentence has a word in \underline{underline}.
+\end{itemize}",Gemini-1.5-Flash
+5DA4C19F,Simple,"Write a document using a presentation layout. The first slide should have a title and subtitle, and the second slide should display a bullet point list.","\documentclass{beamer}
+
+% Title and subtitle for the first slide
+\title{Presentation Title}
+\subtitle{Subtitle of the Presentation}
+\author{Author Name}
+\institute{Institute Name}
+\date{\today}
+
+\begin{document}
+
+% First slide with title and subtitle
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% Second slide with a bullet point list
+\begin{frame}
+    \frametitle{Bullet Point List}
+    \begin{itemize}
+        \item First item in the list
+        \item Second item in the list
+        \item Third item in the list
+        \item Fourth item in the list
+    \end{itemize}
+\end{frame}
+
+\end{document}",Deepseek-coder_33b
+5E665BC3,Simple,"Create a document using a book-style layout. Add a title page, followed by chapters. Each chapter should contain sections and subsections.","\documentclass{book}
+
+\usepackage{lipsum} % Package to generate dummy text
+
+\title{Your Book Title}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\chapter{Chapter 1}
+\section{Section 1.1}
+\lipsum[1-2]
+\subsection{Subsection 1.1.1}
+\lipsum[3-4]
+
+\chapter{Chapter 2}
+\section{Section 2.1}
+\lipsum[5-6]
+\subsection{Subsection 2.1.1}
+\lipsum[7-8]
+
+% Add more chapters, sections, and subsections as needed
+
+\end{document}",Codestral
+5FCC88A3,Simple,Write a document with a list of references to include a bibliography at the end.,"\documentclass{article}
+
+\usepackage{natbib}
+\usepackage{filecontents}
+
+\begin{filecontents}{references.bib}
+@article{author1,
+  title={Title1},
+  author={Author1},
+  journal={Journal1},
+  year={2001}
+}
+
+@book{author2,
+  title={Title2},
+  author={Author2},
+  publisher={Publisher2},
+  year={2002}
+}
+\end{filecontents}
+
+\begin{document}
+
+This is a document with a list of references. \cite{author1} and \cite{author2} are cited here.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}",Codestral
+615DBB7B,Simple,Create a formula involving the square root of a number and a logarithm. The equation should show the relationship between these two functions.,\[ y = \sqrt{x} \cdot \log_{2}(x) \],Mistral-Large-24.11
+63A3BF94,Simple,Write a simple equation with a fraction and a superscript. The equation should represent the square of a fraction.,\[\left(\frac{x}{y}\right)^2\],Claude-3.5-Sonnet
+63F2C9FF,Simple,"Create a figure that includes two subfigures, one positioned on the left with a caption and the other on the right without a caption.","\begin{figure}[h] 
+\centering 
+\begin{subfigure}[b]{0.45\textwidth} 
+\includegraphics[width=\textwidth]{image1.jpg} 
+\caption{Left Image} 
+\end{subfigure} 
+\hfill 
+\begin{subfigure}[b]{0.45\textwidth} 
+\includegraphics[width=\textwidth]{image2.jpg} 
+\end{subfigure} 
+\caption{Two Images Side by Side} 
+\end{figure}",GPT-4o
+644BADBB,Simple,"Create a document with a title and two authors. The first author should be listed as the primary contributor, and the second author should be listed with a secondary role.",\documentclass{article} \begin{document} \title{Advanced Theories} \author{Sophia Clark \thanks{Primary Contributor}} \author{James Wilson \thanks{Secondary Contributor}} \date{\today} \maketitle \end{document},GPT-4o
+648A6B1E,Simple,Create a figure with an image and a caption above the image instead of below.,"\begin{figure}[h]
+\centering
+\caption{This is the caption for the figure.}
+\includegraphics[width=0.8\textwidth]{image_file}
+\end{figure}",Llama3.3-70b
+6586688A,Simple,"Write a document with a table, cross-reference it in the text, and add a label to the table for future references.","\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{booktabs} % For better table formatting
+
+\title{Sample Document with Table}
+\author{Author Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+This document demonstrates how to create a table, label it, and cross-reference it in the text. Below is an example table showing some sample data.
+
+\section{Table Example}
+
+Table \ref{tab:sample} provides an example of a well-formatted table with sample data.
+
+\begin{table}[h!]
+\centering
+\caption{Sample Table}
+\label{tab:sample}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Item} & \textbf{Quantity} & \textbf{Price (\$)} \\
+\midrule
+Apples & 10 & 5.00 \\
+Oranges & 15 & 7.50 \\
+Bananas & 20 & 10.00 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+As shown in Table \ref{tab:sample}, the prices of fruits are listed along with their quantities. This table can be referenced elsewhere in the document using its label.
+
+\end{document}",Deepseek-coder_33b
+65F555E9,Simple,Write an equation using the Greek letter pi and a multiplication sign. Include an exponent on the pi.,\pi^{2} \times 4 = 4\pi^{2},Llama3.3-70b
+669E061D,Simple,"Generate an equation with an integral and a square root, where the integrand includes a variable raised to the power of 3.","\documentclass{article} \begin{document} \[ \int_0^1 \sqrt{x^3} \, dx \] \end{document}",GPT-4o
+66DBC63D,Simple,"Write a document with a section, a table with a caption, and a figure. Reference the table and figure separately in the text.","\documentclass{article}
+\usepackage{graphicx} 
+
+\begin{document}
+
+\section*{Document with Table and Figure}
+
+This is the main text where we reference Table \ref{table:sample} and Figure \ref{fig:sample}.
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|}
+\hline
+Header 1 & Header 2 \\ \hline
+Row 1 & Data 1 \\ \hline
+Row 2 & Data 2 \\ \hline
+\end{tabular}
+\caption{Sample Table}
+\label{table:sample}
+\end{table}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.5\textwidth]{example-image} % Replace with your image file path
+\caption{Sample Figure}
+\label{fig:sample}
+\end{figure}
+
+\end{document}",GPT-4o-mini
+66F7E297,Simple,Change the font size of a sentence to be large and apply a serif font.,{\large\textrm{Your sentence goes here}},Mistral-Large-24.11
+67A33C20,Simple,Create a simple document with a list of items and configure the document to be in one column format.,"\documentclass[12pt]{article}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+
+\begin{document}
+
+\title{Simple Document with a List}
+\author{Author Name}
+\date{\today}
+\maketitle
+
+\section*{List of Items}
+Here is a simple list of items in one column format:
+
+\begin{itemize}
+    \item First item
+    \item Second item
+    \item Third item
+    \item Fourth item
+    \item Fifth item
+\end{itemize}
+
+\end{document}",Deepseek-coder_33b
+68EB97F6,Simple,Write a short paragraph with a fixed line stretch factor using \setstretch. Adjust the line spacing for the paragraph.,\documentclass{article} \usepackage{setspace} \begin{document} \setstretch{1.5} This paragraph has increased line spacing. \end{document},GPT-4o
+6AAA4767,Simple,Generate a multi-page document with a page number on each page and sections separated by new pages.,"\documentclass{article}
+\usepackage{lipsum}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\lhead{}
+\rhead{\thepage}
+\cfoot{}
+
+\begin{document}
+
+\section{Section 1}
+\lipsum[1-10]
+\clearpage
+
+\section{Section 2}
+\lipsum[11-20]
+\clearpage
+
+\section{Section 3}
+\lipsum[21-30]
+
+\end{document}",Gemini-1.5-Flash
+6AC846AC,Simple,"Write a document where the appendix is placed after the main content, and it includes a subsection with a table.","\documentclass{article}
+
+\usepackage{booktabs} % For better table formatting
+
+\begin{document}
+
+\section{Main Content}
+This is the main content of the document. Here, we discuss the primary topics and findings.
+
+\subsection{Subsection in Main Content}
+This subsection provides additional details related to the main content.
+
+\section{Conclusion}
+The conclusion summarizes the key points discussed in the main content.
+
+\appendix
+
+\section{Appendix}
+The appendix contains supplementary material that supports the main content.
+
+\subsection{Supplementary Table}
+This subsection includes a table with additional data.
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{lcc}
+\toprule
+\textbf{Item} & \textbf{Value 1} & \textbf{Value 2} \\
+\midrule
+A & 10 & 20 \\
+B & 15 & 25 \\
+C & 20 & 30 \\
+\bottomrule
+\end{tabular}
+\caption{Supplementary Table with Example Data}
+\label{tab:supplementary}
+\end{table}
+
+\end{document}",Deepseek-chat_v3
+6C6EB32C,Simple,"Write a document with a section title that is aligned to the left, and the section content aligned to the right",\documentclass{article} \begin{document} \section*{Section Title} \raggedleft This content is aligned to the right. \end{document},GPT-4o
+6D0F84F4,Simple,Create a page with two different types of text alignment: left-aligned and right-aligned. Each section should have a heading before the text.,"\documentclass{article}
+
+\begin{document}
+
+\section*{Left-Aligned Text}
+\begin{flushleft}
+This is a sample paragraph that demonstrates left-aligned text. The text in this section will align with the left margin of the page. Left alignment is the default text alignment in most documents and is generally considered the most readable format for body text.
+\end{flushleft}
+
+\section*{Right-Aligned Text}
+\begin{flushright}
+This is a sample paragraph that demonstrates right-aligned text. The text in this section will align with the right margin of the page. Right alignment is less common but can be useful for specific design elements or when working with languages that read from right to left.
+\end{flushright}
+
+\end{document}",Claude-3.5-Sonnet
+6DC18408,Simple,"Change the font of the document to a sans-serif style for the main body, and apply a different font to a piece of text.","\documentclass{article}
+\usepackage{fontspec}
+
+\setmainfont{Helvetica} % sets the main font to sans-serif Helvetica
+
+\begin{document}
+
+This is the main body text in sans-serif font.
+
+{\fontspec{Times New Roman} This text will be in Times New Roman font.}
+
+\end{document}",Llama3.3-70b
+6E6C402F,Simple,"Create a document with a title and two authors. List the authors' names separately, but on different lines. Additionally, include their contributions below each name.","\documentclass{article}
+\title{Example Document}
+\author{
+    John Doe \\
+    \textit{Contributions:} Developed the theoretical framework and conducted experiments. \\
+    \\
+    Jane Smith \\
+    \textit{Contributions:} Analyzed the data and wrote the manuscript.
+}
+\date{\today}
+\begin{document}
+\maketitle
+\end{document}",Llama3.3-70b
+6EC66C17,Simple,"Generate a numbered list and an unnumbered list. The numbered list should include items with different text styles (bold, italic, and regular).","\documentclass{article}
+
+\begin{document}
+
+% Numbered List with different text styles
+\begin{enumerate}
+    \item \textbf{Bold text}
+    \item \textit{Italic text}
+    \item Regular text
+\end{enumerate}
+
+% Unnumbered List
+\begin{itemize}
+    \item First item
+    \item Second item
+    \item Third item
+\end{itemize}
+
+\end{document}",Deepseek-chat_v3
+6EDEBB6A,Simple,Create a table with three columns where the first row spans all three columns as a merged cell for a title.,"\begin{tabular}{|c|c|c|}
+\hline
+\multicolumn{3}{|c|}{Title} \\
+\hline
+Column 1 & Column 2 & Column 3 \\
+\hline
+Data 1 & Data 2 & Data 3 \\
+\hline
+\end{tabular}",Deepseek-chat_v3
+6FA11145,Simple,"Write a document where horizontal space is added between words, with some words having more space than others.",\documentclass{article} \begin{document} This is \hspace{1cm} a text with \hspace{2cm} extra spaces between words. \end{document},GPT-4o
+6FAEBAF2,Simple,"Create a figure with two images placed side by side, each having its own caption.","\begin{figure}[htbp]
+    \centering
+    \begin{minipage}[t]{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{image1.jpg}
+        \caption{Caption for the first image}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{image2.jpg}
+        \caption{Caption for the second image}
+    \end{minipage}
+\end{figure}",Mistral-Large-24.11
+705DC0DC,Simple,Set the main font of the document to a specific font and apply it to a paragraph of text.,\documentclass{article} \usepackage{fontspec} \setmainfont{Times New Roman} \begin{document} This is in Times New Roman. \end{document},GPT-4o-mini
+71DF0735,Simple,"Create a table with three rows and two columns, where the first row uses custom row height.","\usepackage{array} 
+\begin{document}
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{|m{4cm}|m{4cm}|} 
+\hline
+\raisebox{1ex}[2ex][2ex]{\textbf{Custom Height Row}} & \raisebox{1ex}[2ex][2ex]{\textbf{Custom Height Row}} \\ \hline
+Row 2, Column 1 & Row 2, Column 2 \\ \hline
+Row 3, Column 1 & Row 3, Column 2 \\ \hline
+\end{tabular}
+\caption{Table with a custom height for the first row}
+\end{table}
+
+\end{document}",GPT-4o-mini
+72BF5E73,Simple,"Cite a reference with the full citation appearing within the sentence, including author and year.","\documentclass{article} \begin{document} The study by John Smith (2024) discusses this in detail. \begin{thebibliography}{9} \bibitem{sample} John Smith, \textit{Sample Book}, 2024. \end{thebibliography} \end{document}",GPT-4o-mini
+7342A9CF,Simple,"Generate an equation for the derivative of a function with respect to x, involving both a power of x and a trigonometric function.",\frac{d}{dx}(x^3\sin(x)) = 3x^2\sin(x) + x^3\cos(x),Claude-3.5-Sonnet
+7380BABF,Simple,"Generate a document where the content is centered, both horizontally and vertically, and add a heading.","\documentclass{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{lipsum}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{\fill}
+    {\Large \textbf{My Centered Document}}\\[2em]
+    \lipsum[1]
+    \vspace*{\fill}
+\end{titlepage}
+
+\end{document}",Grok-2-1212
+73CB0AC7,Simple,"Create a document with a title and three authors. The authors' names should be aligned in a single line, separated by commas, with their affiliations listed below the names.","\documentclass[12pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{authblk}
+
+% Title, authors, and affiliations
+\title{Title of the Document}
+
+\author[1]{Author One}
+\author[2]{Author Two}
+\author[3]{Author Three}
+
+\affil[1]{Affiliation of Author One}
+\affil[2]{Affiliation of Author Two}
+\affil[3]{Affiliation of Author Three}
+
+\renewcommand{\Authands}{, } % Custom separator for authors
+
+\begin{document}
+
+% Display the title and authors
+\maketitle
+
+\end{document}",Manual
+73F383F8,Simple,Format a list of items in two variations: one with bullets and the other with numbered items.,"\documentclass{article}
+\begin{document}
+
+\section{Bullet List}
+\begin{itemize}
+  \item Item 1
+  \item Item 2
+  \item Item 3
+\end{itemize}
+
+\section{Numbered List}
+\begin{enumerate}
+  \item Item 1
+  \item Item 2
+  \item Item 3
+\end{enumerate}
+
+\end{document}",Llama3.3-70b
+751BE7E9,Simple,"Create a document where the content is organized in three parts: first a title page, then a section with a table, and finally a list of items in bullet points.","\documentclass{article}
+\usepackage{graphicx}
+
+\begin{document}
+
+% Title Page
+\begin{titlepage}
+    \centering
+    \vspace*{2cm}
+    {\Huge\bfseries My Document Title\par}
+    \vspace{1cm}
+    {\Large\itshape Author Name\par}
+    \vfill
+    {\large \today\par}
+\end{titlepage}
+
+% Section with a Table
+\section{Table Section}
+\begin{center}
+    \begin{tabular}{|c|c|c|}
+        \hline
+        \textbf{Column 1} & \textbf{Column 2} & \textbf{Column 3} \\
+        \hline
+        Data 1 & Data 2 & Data 3 \\
+        \hline
+        Data 4 & Data 5 & Data 6 \\
+        \hline
+    \end{tabular}
+\end{center}
+
+% List of Items in Bullet Points
+\section{List Section}
+\begin{itemize}
+    \item First item in the list.
+    \item Second item in the list.
+    \item Third item in the list.
+\end{itemize}
+
+\end{document}",Deepseek-coder_33b
+75257FE7,Simple,"Create a citation with the reference list appearing in a specific style, and include references with different types of works like articles and books.","\documentclass{article}
+\usepackage{natbib}
+
+\begin{document}
+
+In their groundbreaking research, \citet{smith2020} demonstrated the importance of sustainable practices. This was further supported by the comprehensive analysis in \citep{johnson2019}. The theoretical framework proposed by \citet{brown2021} provides additional insights into this phenomenon, while \citet{davis2018} offers a historical perspective on the subject.
+
+\bibliographystyle{apalike}
+\begin{thebibliography}{}
+
+\bibitem[Brown et al.(2021)]{brown2021}
+Brown, A., Wilson, R., \& Thompson, M. (2021).
+\newblock \emph{Theoretical Foundations of Sustainability}.
+\newblock Cambridge University Press, London.
+
+\bibitem[Davis(2018)]{davis2018}
+Davis, J. (2018).
+\newblock \emph{Historical Perspectives on Environmental Science}.
+\newblock Oxford University Press, New York.
+
+\bibitem[Johnson et al.(2019)]{johnson2019}
+Johnson, M., Anderson, P., \& Lee, S. (2019).
+\newblock Environmental impact assessment: A systematic review.
+\newblock \emph{Journal of Environmental Studies}, 45(2):112--128.
+
+\bibitem[Smith et al.(2020)]{smith2020}
+Smith, R., Garcia, J., \& Williams, K. (2020).
+\newblock Sustainable practices in modern industries.
+\newblock \emph{Environmental Science and Technology}, 32(4):445--460.
+
+\end{thebibliography}
+
+\end{document}",Claude-3.5-Sonnet
+760BAE94,Simple,"Create an equation using a summation symbol, an exponent, and a square root, with limits of summation from 1 to n.","\begin{equation}
+\sqrt{\sum_{i=1}^{n} x_i^2}
+\end{equation}",Mistral-Large-24.11
+7701ED59,Simple,Arrange multiple images vertically with each image having a caption underneath it. The images should be centered.,"\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{image1.jpg}
+    \caption{Caption for Image 1}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{image2.jpg}
+    \caption{Caption for Image 2}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{image3.jpg}
+    \caption{Caption for Image 3}
+\end{figure}",Deepseek-chat_v3
+780EF3B3,Simple,Create a document that displays text within a box. The text should be framed using a simple box.,"\documentclass{article}
+\usepackage{framed}
+
+\begin{document}
+
+\begin{framed}
+This is some text displayed within a simple box.
+\end{framed}
+
+\end{document}",Deepseek-chat_v3
+78AFEEEA,Simple,Design a document where the header on odd pages is left-aligned with the title of the chapter and the header on even pages is right-aligned with the title of the section.,"\documentclass{book}
+\usepackage{fancyhdr}
+
+% Set up fancy headers
+\pagestyle{fancy}
+\fancyhf{} % Clear all header and footer fields
+
+% Define header style for odd pages (chapter title on the left)
+\fancyhead[LO]{\leftmark}
+
+% Define header style for even pages (section title on the right)
+\fancyhead[RE]{\rightmark}
+
+% Redefine the plain style for chapter pages
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+% Customize chapter and section mark formatting
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+
+\begin{document}
+
+\chapter{Sample Chapter}
+\section{Sample Section}
+Your content goes here...
+
+\end{document}",Claude-3.5-Sonnet
+79BA1A7A,Simple,Set the document's text to be centered and adjust the font size to be large.,"\begin{center}
+{\Large
+% Your text content goes here
+}
+\end{center}",Claude-3.5-Sonnet
+7A908F52,Simple,"Create a document where a part of the text is hidden, and only its space is reserved.","\documentclass{article}
+\usepackage{phantom}
+
+\begin{document}
+
+This is some visible text. \phantom{This text is hidden.} This is some more visible text.
+
+\end{document}",Mistral-Large-24.11
+7BDB07F9,Simple,"Use a  document to define a custom list environment to configure the style of code listings, such as font size and line numbering.","\documentclass{article}
+\usepackage{listings}
+\usepackage{xcolor}
+
+% Define custom list environment for code listings
+\lstnewenvironment{customcode}[1][]
+{
+    \lstset{
+        basicstyle=\ttfamily\small,          % Set font to small typewriter
+        numbers=left,                        % Add line numbers on the left
+        numberstyle=\tiny\color{gray},       % Style for line numbers
+        numbersep=5pt,                       % Space between numbers and code
+        frame=single,                        % Add frame around code
+        breaklines=true,                     % Enable automatic line breaks
+        breakatwhitespace=true,              % Break at whitespace
+        showstringspaces=false,              % Don't show spaces in strings
+        captionpos=b,                        % Caption position bottom
+        backgroundcolor=\color{gray!10},     % Light gray background
+        #1                                   % Additional parameters if provided
+    }
+}
+{}
+
+\begin{document}
+
+\section{Example Code Listing}
+
+Here is an example of the custom code environment:
+
+\begin{customcode}[language=Python]
+def hello_world():
+    print(""Hello, World!"")
+    for i in range(5):
+        print(f""Count: {i}"")
+        
+hello_world()
+\end{customcode}
+
+Another example with C++:
+
+\begin{customcode}[language=C++]
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << ""Hello World!"" << endl;
+    return 0;
+}
+\end{customcode}
+
+\end{document}",Claude-3.5-Sonnet
+7C48EB70,Simple,Add a table with alternating row colors. Each row should alternate between white and light gray. Include a caption for the table.,"\documentclass{article}
+\usepackage[table]{xcolor}
+\usepackage{colortbl}
+
+\begin{document}
+
+\begin{table}[h]
+\centering
+\rowcolors{2}{white}{lightgray}
+\caption{This is the caption for the table.}
+\label{tab:my_label}
+\begin{tabular}{|c|c|}
+\hline
+Column 1 & Column 2 \\
+\hline
+Row 1, Col 1 & Row 1, Col 2 \\
+Row 2, Col 1 & Row 2, Col 2 \\
+\hline
+\end{tabular}
+\end{table}
+
+\end{document}",Codestral
+7C64AD1A,Simple,"Cite a reference with a specific page number, including a footnote in the text to refer to a detailed source.","\documentclass{article}
+\usepackage{natbib}
+
+\begin{document}
+
+This theory was first proposed by Smith\cite[p.~45]{smith2020}\footnote{For a detailed discussion of this theory, see Smith (2020), Chapter 3, where the author provides extensive empirical evidence.}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+% In references.bib:
+@book{smith2020,
+  author    = {Smith, John},
+  title     = {Advanced Theoretical Frameworks},
+  year      = {2020},
+  publisher = {Academic Press},
+  address   = {New York}
+}
+
+\end{document}",Claude-3.5-Sonnet
+7EEDF76A,Simple,"Create a thesis-style document. Start with a title page, include a table of contents, and divide the content into chapters with sections.","\documentclass[12pt]{report}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{titling}
+
+% Title page customization
+\title{\Large\textbf{Your Thesis Title Here}}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+% Title page
+\begin{titlepage}
+\maketitle
+\vspace{2cm}
+\begin{center}
+A thesis submitted in partial fulfillment\\
+of the requirements for the degree of\\
+[2cm]
+Doctor of Philosophy\\
+[2cm]
+at\\
+[1cm]
+Your University Name\\
+Department of Your Field
+\end{center}
+\end{titlepage}
+
+% Table of Contents
+\tableofcontents
+\newpage
+
+% Chapters begin here
+\chapter{Introduction}
+\section{Background}
+Your introduction text here.
+\section{Research Objectives}
+Your research objectives here.
+
+\chapter{Literature Review}
+\section{Previous Studies}
+Your literature review content here.
+\section{Theoretical Framework}
+Your theoretical framework here.
+
+\chapter{Methodology}
+\section{Research Design}
+Your methodology details here.
+\section{Data Collection}
+Your data collection methods here.
+
+\chapter{Results and Discussion}
+\section{Findings}
+Your results here.
+\section{Analysis}
+Your analysis here.
+
+\chapter{Conclusion}
+\section{Summary}
+Your conclusion summary here.
+\section{Future Work}
+Your future work recommendations here.
+
+% Bibliography can be added here
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}",Claude-3.5-Sonnet
+7EF6D3D8,Simple,"Create a figure that spans the width of the page, with a caption below it, centered in the document.",\documentclass{article} \begin{document} \begin{figure} \centering \includegraphics[width=\textwidth]{example.jpg} \caption{Wide Image} \end{figure} \end{document},GPT-4o-mini
+7FD12D1C,Simple,"Create a list with four items. The first item should be in a larger font, the second in a smaller font, the third in bold, and the fourth in italic.","\begin{itemize}
+    \item {\Large First item in larger font}
+    \item {\small Second item in smaller font}
+    \item \textbf{Third item in bold}
+    \item \textit{Fourth item in italic}
+\end{itemize}",Deepseek-chat_v3
+82B047A4,Simple,"Write a document where one paragraph is in a large font size, another in small size, and a third in normal size.","\documentclass{article}
+
+\begin{document}
+
+\section*{Font Size Example}
+
+This is a paragraph in the normal font size. The default size is used for this paragraph.
+
+{\large This is a paragraph in a large font size. The text here is larger than the normal font size.}
+
+{\small This is a paragraph in a small font size. The text here is smaller than the normal font size.}
+
+\end{document}",GPT-4o-mini
+832323E0,Simple,"Create a set of inequalities, using ""greater than or equal to"" and ""less than or equal to,"" along with a logical conjunction.",x \ge 5 \land x \le 10,Gemini-1.5-Flash
+841CDC0C,Simple,Include two tables in a document. Cross-reference both tables in the text by their labels.,"\documentclass{article}
+\usepackage{hyperref} 
+
+\begin{document}
+
+This document includes two tables. The first table is Table \ref{table1}, and the second table is Table \ref{table2}.
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|}
+\hline
+Column 1 & Column 2 \\ \hline
+Data 1 & Data A \\ \hline
+Data 2 & Data B \\ \hline
+\end{tabular}
+\caption{First Table}
+\label{table1}
+\end{table}
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|}
+\hline
+Column 1 & Column 2 \\ \hline
+Data X & Data Y \\ \hline
+Data Z & Data W \\ \hline
+\end{tabular}
+\caption{Second Table}
+\label{table2}
+\end{table}
+
+\end{document}",GPT-4o
+849762D8,Simple,"Create a nested ordered list. The first main item should have two sub-items, and the second main item should have a nested ordered list with three sub-items.","\begin{enumerate}
+    \item Main Item 1
+        \begin{enumerate}
+            \item Sub-item 1
+            \item Sub-item 2
+        \end{enumerate}
+    \item Main Item 2
+        \begin{enumerate}
+            \item Sub-item 3
+            \item Sub-item 4
+            \item Sub-item 5
+        \end{enumerate}
+\end{enumerate}",Llama3.3-70b
+86B9D16E,Simple,"Create a table with headers for three columns and bold text in the first row, which serves as the header row.","\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Header 1} & \textbf{Header 2} & \textbf{Header 3} \\
+\hline
+ &  &  \\
+\hline
+ &  &  \\
+\hline
+\end{tabular}",Deepseek-coder_33b
+8742752F,Simple,"Reference an author with the citation number in square brackets, used inline in the document text.","According to the study by Smith et al. [1], the results indicate a significant improvement in efficiency.",Deepseek-coder_33b
+87CF417A,Simple,"Set up a document where the header on odd pages contains the document title, while the header on even pages includes the section title.","\documentclass{article}
+\usepackage{fancyhdr}
+\usepackage{lipsum} % for dummy text
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+
+% Set up headers
+\fancyhead[LE]{\leftmark} % Even page header: Section title
+\fancyhead[RO]{\nouppercase{\rightmark}} % Odd page header: Document title
+
+% Redefine \sectionmark to use section title in header
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+
+% Redefine \title to use document title in header
+\renewcommand{\title}[1]{\renewcommand{\rightmark}{#1}}
+
+\title{My Document Title}
+
+\begin{document}
+
+\maketitle
+
+\section{First Section}
+\lipsum[1-5]
+
+\section{Second Section}
+\lipsum[6-10]
+
+\end{document}",Grok-2-1212
+87D885E2,Simple,"Create a document where the header on odd pages displays the chapter number and title, while the header on even pages shows the current page number.","\documentclass{book}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{} % Clear all headers and footers
+
+% Odd page header: Chapter number and title
+\fancyhead[RO]{\nouppercase{\leftmark}}
+
+% Even page header: Page number
+\fancyhead[LE]{\thepage}
+
+\begin{document}
+
+\chapter{First Chapter}
+\section{First Section}
+Some text...
+
+\newpage
+
+\chapter{Second Chapter}
+\section{Second Section}
+More text...
+
+\end{document}",Grok-2-1212
+882FCC09,Simple,"Write a document with text in a justified paragraph, followed by a piece of text with a manually set hyphen penalty.","\documentclass{article}
+
+\begin{document}
+
+% Justified paragraph (this is default in LaTeX)
+This is a justified paragraph of text that will automatically be aligned on both the left and right margins. LaTeX will handle the spacing between words to create clean margins on both sides of the text block.
+
+% Text with manually set hyphenation penalty
+\hyphenpenalty=1000
+This text has a different hyphenation penalty setting, which will affect how LaTeX decides to break words across lines. The higher penalty means LaTeX will try to avoid hyphenation more strongly than with default settings.
+
+\end{document}",Claude-3.5-Sonnet
+8A71A090,Simple,"Use the typewriter font for a piece of text, followed by sans-serif and roman family fonts for another piece.","\texttt{This text is in typewriter font.}
+
+\textsf{This text is in sans-serif font.}
+
+\textrm{This text is in roman font.}",Gemini-1.5-Flash
+8B41B403,Simple,Create a document with a custom counter for tables that starts at 10 and then stepwise increments by 3 each time a new table is added.,"\documentclass{article}
+
+% Define a custom counter for tables
+\newcounter{customtable}
+\setcounter{customtable}{10} % Start the counter at 10
+\renewcommand{\thecustomtable}{\arabic{customtable}} % Format the counter as Arabic numerals
+
+% Modify the table environment to use the custom counter
+\let\oldtable\table
+\let\endoldtable\endtable
+\renewenvironment{table}[1][htbp]
+  {\stepcounter{customtable} % Increment the custom counter
+   \addtocounter{customtable}{2} % Increment by 3 (1 step + 2 additional steps)
+   \oldtable[#1]}
+  {\endoldtable}
+
+% Use the custom counter for table captions
+\makeatletter
+\renewcommand{\fnum@table}{Table \thecustomtable}
+\makeatother
+
+\begin{document}
+
+% Example tables
+\begin{table}
+  \centering
+  \begin{tabular}{|c|c|}
+    \hline
+    A & B \\
+    \hline
+  \end{tabular}
+  \caption{First table using custom counter.}
+\end{table}
+
+\begin{table}
+  \centering
+  \begin{tabular}{|c|c|}
+    \hline
+    C & D \\
+    \hline
+  \end{tabular}
+  \caption{Second table using custom counter.}
+\end{table}
+
+\begin{table}
+  \centering
+  \begin{tabular}{|c|c|}
+    \hline
+    E & F \\
+    \hline
+  \end{tabular}
+  \caption{Third table using custom counter.}
+\end{table}
+
+\end{document}",Deepseek-chat_v3
+8B5CC755,Simple,"Write a document with two sections, the first with centered, large-sized text, and the second with normal-sized text aligned to the left.","\documentclass{article}
+\begin{document}
+
+\section*{First Section}
+\begin{center}
+\Large This is the first section with centered, large-sized text.
+\end{center}
+
+\section*{Second Section}
+This is the second section with normal-sized text aligned to the left.
+
+\end{document}",Grok-2-1212
+8C7BBF38,Simple,Write a document where only a specific set of chapters is included in the document compilation.,"\documentclass{report}
+\usepackage{lipsum} % for generating dummy text
+
+% Include only specific chapters
+\includeonly{chapter1,chapter3}
+
+\begin{document}
+
+\tableofcontents
+
+\chapter{Introduction}
+\lipsum[1-2]
+
+\include{chapter1}
+
+\chapter{Literature Review}
+\lipsum[3-4]
+
+\include{chapter2}
+
+\chapter{Methodology}
+\lipsum[5-6]
+
+\include{chapter3}
+
+\chapter{Conclusion}
+\lipsum[7-8]
+
+\end{document}",Mistral-Large-24.11
+8D80646A,Simple,Generate a document with a centered quote in the middle of a paragraph and bolded text for emphasis.,"\documentclass{article}
+\usepackage[utf8]{inputenc}
+
+\begin{document}
+
+\section*{A Section with a Quote}
+
+This is a paragraph of text.  It contains some \textbf{important information} that you should pay attention to.  In the middle of this paragraph, we will insert a quote to emphasize a key point.
+
+\begin{center}
+\textit{“This is a quote that is centered in the paragraph.  It is important to note the context of this quote.”}
+\end{center}
+
+The paragraph continues after the quote.  More \textbf{bold text} can be added for emphasis as needed.  This demonstrates how to center a quote within a paragraph and use bold text for emphasis.
+
+\end{document}",Gemini-1.5-Flash
+8D924DD5,Simple,"Create a document with a title, two authors, and their respective affiliations listed below the title in separate lines.",\documentclass{article} \begin{document} \title{Collaborative Work} \author{Bob Smith} \author{Emily White} \date{\today} \maketitle \textit{University A} \\ \textit{University B} \end{document},GPT-4o-mini
+8E37FD6F,Simple,"Add a numbered list with three items. Make the items appear in a distinct format, using different styles for each item (bold, italics, and underlined).","\begin{enumerate}
+    \item \textbf{First item in bold}
+    \item \textit{Second item in italics}
+    \item \underline{Third item underlined}
+\end{enumerate}",Grok-2-1212
+8E7ACF39,Simple,Place some text within a colored box. The background of the box should be a light color.,"\documentclass{article}
+\usepackage{xcolor}
+
+\begin{document}
+
+\colorbox{lightgray}{%
+    \parbox{\linewidth}{%
+        This is some text inside a colored box with a light background.
+    }%
+}
+
+\end{document}",Deepseek-chat_v3
+900C0BFF,Simple,"Create a formula with the symbol for infinity, combined with an inequality and an absolute value function.","\documentclass{article}
+\usepackage{amsmath} % For advanced mathematical formatting
+
+\begin{document}
+
+\[
+|x| \leq \infty
+\]
+
+\end{document}",GPT-4o-mini
+90342C9A,Simple,Create an equation involving a limit of a function with a square root and a logarithmic expression.,"\begin{equation}
+\lim_{x \to \infty} \left( \sqrt{x} + \log(x) \right)
+\end{equation}",Mistral-Large-24.11
+9040B90E,Simple,"Generate a document with a two-column layout. Add a title, a section, and two paragraphs with a citation in one of the paragraphs.","\documentclass[twocolumn]{article}
+\usepackage{lipsum} % For generating dummy text
+\usepackage{cite} % For citations
+
+\title{Two-Column Document}
+\author{Author Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+\lipsum[1] % First paragraph with dummy text
+
+\lipsum[2] % Second paragraph with dummy text
+This is a citation example \cite{example}. % Citation in the second paragraph
+
+\bibliographystyle{plain}
+\bibliography{references} % Assuming you have a references.bib file
+
+\end{document}",Deepseek-chat_v3
+91C230B0,Simple,"Place a figure at the top of a page, followed by text, and ensure that the figure does not break across pages.",\documentclass{article} \begin{document} \begin{figure}[t] \centering \includegraphics[width=0.5\textwidth]{example.jpg} \caption{Top-aligned Figure} \end{figure} Text follows after the figure. \end{document},GPT-4o-mini
+92AE7A12,Simple,"Generate a document with a report-style layout. It should start with a title page, followed by an abstract and a few sections.","\documentclass[12pt]{report}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+\usepackage{abstract}
+\usepackage{titlesec}
+
+% Title Page
+\title{\textbf{Report Title}}
+\author{Author Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+% Abstract
+\begin{abstract}
+This is the abstract section of the report. It provides a brief summary of the contents of the report, including the main objectives, methodology, findings, and conclusions. The abstract should be concise and informative, giving the reader a clear understanding of what to expect in the report.
+\end{abstract}
+
+\newpage
+
+% Sections
+\section{Introduction}
+This section introduces the topic of the report. It provides background information, states the purpose of the report, and outlines the structure of the document.
+
+\section{Methodology}
+This section describes the methods and procedures used in the study. It includes details on the research design, data collection methods, and analysis techniques.
+
+\section{Results}
+This section presents the findings of the study. It includes data, tables, and figures to illustrate the results. The results should be presented in a clear and organized manner.
+
+\section{Discussion}
+This section interprets the results and discusses their implications. It compares the findings with previous studies and explores the significance of the results.
+
+\section{Conclusion}
+This section summarizes the main findings of the report and provides conclusions based on the results. It may also include recommendations for future research or practical applications.
+
+\end{document}",Deepseek-chat_v3
+92B6A240,Simple,"Set up a header where odd-numbered pages display the chapter title and even-numbered pages show the section title, aligned to the left.",\documentclass{book} \begin{document} \chapter{First Chapter} \section{Introduction} Content here. \newpage \chapter{Second Chapter} \section{Background} Further details. \end{document},GPT-4o
+9304D5AC,Simple,Insert an image into the document and scale it to fit the page width.,\documentclass{article} \begin{document} \includegraphics[width=\textwidth]{example.jpg} \end{document},GPT-4o
+937FEDC4,Simple,"Generate an equation with a limit approaching infinity and a proportionality symbol, showing the relationship between two variables.",\documentclass{article} \begin{document} \[ \lim_{x \to \infty} \frac{y}{x} \propto z \] \end{document},GPT-4o
+93E8C51F,Simple,Change the font family of the document to a serif font and adjust the font size for a specific section.,"\documentclass{article}
+\usepackage{times} % Using the Times New Roman serif font
+
+\begin{document}
+
+\section*{Introduction}
+This section uses the default font size and the serif font family.
+
+\section*{Main Content}
+{\fontsize{12}{14}\selectfont % Adjusting font size to 12pt with 14pt line spacing
+This section has a larger font size while still using the serif font family.}
+
+\end{document}",Deepseek-coder_33b
+95B1C180,Simple,"Write a document where there is a line break between two paragraphs, and set the line spacing between them to 1.5 lines.","\documentclass{article}
+\usepackage{setspace}
+
+\begin{document}
+
+\onehalfspacing
+
+This is the first paragraph. It contains some text to demonstrate the line spacing between paragraphs.
+
+\vspace{\baselineskip}
+
+This is the second paragraph. It follows after a line break and is set with 1.5 line spacing from the first paragraph.
+
+\end{document}",Deepseek-chat_v3
+95EB0346,Simple,"Create a document with a bibliography and cite a reference in the text. Include the title of the book, author, and year in the reference.","\documentclass{article}
+
+\usepackage{natbib}
+
+\begin{document}
+
+This is a sample text that cites a reference \citep{example}.
+
+\bibliographystyle{apalike}
+\bibliography{mybib}
+
+\end{document}
+
+% mybib.bib
+@book{example,
+  author = {John Doe},
+  title = {Example Book},
+  year = {2023}
+}",Gemini-1.5-Flash
+9618D623,Simple,Create a document without a table of contents. Only include the title and one section.,latex \documentclass{article} \begin{document} \title{Document Title} \author{John Doe} \date{\today} \maketitle \section{Introduction} Content here. \end{document},GPT-4o
+9630B04F,Simple,Create a document where the text is ragged right in one block and ragged left in another block. Use \raggedright and \raggedleft.,"\documentclass{article}
+
+\begin{document}
+
+\raggedright
+This is a paragraph that demonstrates ragged right alignment. The text will be aligned to the left margin, while the right margin will be uneven or ""ragged."" This creates a more natural look that some people prefer over fully justified text.
+
+\raggedleft
+This is a paragraph that demonstrates ragged left alignment. The text will be aligned to the right margin, while the left margin will be uneven or ""ragged."" This creates an unusual look that can be used for special effects or emphasis in document design.
+
+\end{document}",Claude-3.5-Sonnet
+964973D3,Simple,"Create a document with an appendix that has a section, a figure, and a table. Ensure that the table is centered in the appendix.","\documentclass{article}
+\usepackage{graphicx}
+\usepackage{array}
+
+\begin{document}
+
+\section{Main Document}
+This is the main part of the document.
+
+\appendix
+\section{Appendix Section}
+This is the appendix section.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{example-image} % Replace with your image
+    \caption{Example Figure}
+    \label{fig:example}
+\end{figure}
+
+\begin{table}[h]
+    \centering
+    \begin{tabular}{|c|c|}
+        \hline
+        Column 1 & Column 2 \\
+        \hline
+        Row 1, Cell 1 & Row 1, Cell 2 \\
+        Row 2, Cell 1 & Row 2, Cell 2 \\
+        \hline
+    \end{tabular}
+    \caption{Example Table}
+    \label{tab:example}
+\end{table}
+
+\end{document}",Gemini-1.5-Flash
+969ECE76,Simple,Create a document where a table is placed next to a figure. Both the table and figure should have captions.,"\documentclass{article}
+\begin{document}
+
+\begin{figure}[H]
+\centering
+\begin{minipage}{0.45\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{example-image} % Replace with your image file
+    \caption{This is a figure caption.}
+\end{minipage}%
+\hfill
+\begin{minipage}{0.45\textwidth}
+    \centering
+    \begin{tabular}{|c|c|}
+    \hline
+    Column 1 & Column 2 \\ \hline
+    Row 1 & Data 1 \\ \hline
+    Row 2 & Data 2 \\ \hline
+    \end{tabular}
+    \caption{This is a table caption.}
+\end{minipage}
+\end{figure}
+
+\end{document}",GPT-4o
+96FC5720,Simple,Create a document with a line that spans the page and has a horizontal rule.,"\documentclass{article}
+\begin{document}
+
+\noindent\rule{\textwidth}{0.4pt}
+
+\end{document}",Deepseek-chat_v3
+99235149,Simple,Create a figure with a caption and label it. Refer to the figure in the text using its label.,"\documentclass{article}
+\usepackage{graphicx}
+
+\begin{document}
+
+Here is an example of how to include a figure in a LaTeX document. As shown in Figure~\ref{fig:sample}, we can see a sample image.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{example-image} % Replace 'example-image' with your image file
+    \caption{A sample figure demonstrating how to include an image in LaTeX.}
+    \label{fig:sample}
+\end{figure}
+
+\end{document}",Deepseek-chat_v3
+99A4C120,Simple,"Create a document with a title, four authors. List each author’s name with a superscript indicating their contribution, like “Author 1” and “Author 2”.","\documentclass{article}
+\title{Document Title}
+\author{Author 1$^1$ \and Author 2$^2$ \and Author 3$^3$ \and Author 4$^4$}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Contributions}
+\begin{itemize}
+    \item[$^1$] Contribution of Author 1
+    \item[$^2$] Contribution of Author 2
+    \item[$^3$] Contribution of Author 3
+    \item[$^4$] Contribution of Author 4
+\end{itemize}
+
+\end{document}",Gemini-1.5-Flash
+9B8955A4,Simple,Insert two images side by side in the document. Make sure they are both centered on the page.,"\begin{figure}[h]
+\centering
+\begin{minipage}{.5\textwidth}
+  \centering
+  \includegraphics[width=.9\textwidth]{image1.jpg}
+  \caption{First Image}
+  \label{fig:image1}
+\end{minipage}%
+\begin{minipage}{.5\textwidth}
+  \centering
+  \includegraphics[width=.9\textwidth]{image2.jpg}
+  \caption{Second Image}
+  \label{fig:image2}
+\end{minipage}
+\end{figure}",Gemini-1.5-Flash
+9C26A4E8,Simple,Design a table with alternating row colors for three rows and two columns.,"\documentclass{article}
+\usepackage[table]{xcolor}
+
+\begin{document}
+
+\rowcolors{2}{gray!20}{white}
+\begin{tabular}{|c|c|}
+\hline
+\textbf{Column 1} & \textbf{Column 2} \\
+\hline
+Row 1, Col 1 & Row 1, Col 2 \\
+Row 2, Col 1 & Row 2, Col 2 \\
+Row 3, Col 1 & Row 3, Col 2 \\
+\hline
+\end{tabular}
+
+\end{document}",Deepseek-coder_33b
+9ED16690,Simple,"Include a glossary and a list of abbreviations at the end of a document, using nomenclature to define terms.",\documentclass{article} \begin{document} \nomenclature{R}{Radius} \printnomenclature \end{document},GPT-4o
+A080FEA9,Simple,Create a simple document with a section of text in a minipage and another part outside of it. The minipage should have a fixed width.,"\documentclass{article}
+
+\begin{document}
+
+% Minipage with fixed width
+\begin{minipage}{0.5\textwidth}
+This is the text inside the minipage. The minipage has a fixed width of half the text width of the document. You can add more content here, and it will be constrained within this width.
+\end{minipage}
+
+% Text outside the minipage
+This is the text outside the minipage. It will flow normally across the entire width of the document. You can add more content here, and it will not be constrained by the minipage's width.
+
+\end{document}",Deepseek-chat_v3
+A1C48159,Simple,Design a table with custom cell padding by adjusting the horizontal spacing between cells for three columns and two rows.,"\documentclass{article}
+\usepackage{array}
+\usepackage{tabularx}
+
+\begin{document}
+
+\begin{table}[h]
+\centering
+\setlength{\tabcolsep}{15pt} % Adjust the value to change the horizontal spacing between cells
+\begin{tabular}{|c|c|c|}
+\hline
+Column 1 & Column 2 & Column 3 \\
+\hline
+Row 1, Cell 1 & Row 1, Cell 2 & Row 1, Cell 3 \\
+\hline
+Row 2, Cell 1 & Row 2, Cell 2 & Row 2, Cell 3 \\
+\hline
+\end{tabular}
+\end{table}
+
+\end{document}",Codestral
+A1F5900B,Simple,"Create a matrix with two rows and three columns, and show basic operations with fractions and multiplication.","\begin{document}
+
+\section*{Matrix and Basic Operations}
+
+Here is a matrix with two rows and three columns:
+
+\[
+\begin{bmatrix}
+1 & 2 & 3 \\
+4 & 5 & 6
+\end{bmatrix}
+\]
+
+1. **Fractions**:
+
+\[
+\frac{1}{2} + \frac{2}{3} = \frac{7}{6}
+\]
+
+2. **Multiplication**:
+
+\[
+2 \times 3 = 6
+\]
+
+\end{document}",GPT-4o-mini
+A31A8789,Simple,Include a code listing with syntax highlighting. Show an example of simple Python code. Make sure the listing is properly formatted.,"\documentclass{article} \begin{document} \begin{lstlisting}[language=Python] def greet(): print(""Hello, world!"") \end{lstlisting} \end{document}",GPT-4o-mini
+A3A6D3C5,Simple,Include an appendix with a section that contains a citation to a reference used within the appendix content.,"\appendix
+\section{Additional Information}
+This section provides supplementary details related to the main content. For further reading, refer to \cite{example_reference}.
+
+\begin{thebibliography}{9}
+\bibitem{example_reference} Author Name. \textit{Title of the Work}. Publisher, Year.
+\end{thebibliography}",Deepseek-chat_v3
+A3F16DF4,Simple,"Write a document with a block quote, using a different font family for the text inside the block quote.","\documentclass{article}
+\usepackage{fontspec}
+\usepackage{csquotes}
+
+% Set a different font family for the block quote
+\newfontfamily\quotefont{Times New Roman}
+
+\begin{document}
+
+Here is some regular text in the document.
+
+\begin{displayquote}
+    \quotefont
+    This is a block quote with a different font family. The text inside this quote is set in Times New Roman to distinguish it from the rest of the document.
+\end{displayquote}
+
+More regular text continues here.
+
+\end{document}",Deepseek-chat_v3
+A4ECEE25,Simple,"Create an equation involving the natural logarithm and exponential functions, with a multiplication symbol in between.",\documentclass{article} \begin{document} \[ \ln(x) \cdot \exp(y) \] \end{document},GPT-4o-mini
+A5724E58,Simple,Create a document where the page numbering restarts after a new part begins. Show the numbering starting from 1 in the second part.,"\documentclass{article}
+\usepackage{lipsum}
+
+\begin{document}
+
+\part{First Part}
+\lipsum[1-10]
+
+\part{Second Part}
+\setcounter{page}{1} % Restarts page numbering from 1
+\lipsum[1-5]
+
+\end{document}",Gemini-1.5-Flash
+A5734206,Simple,Write a document that hides the section numbering but still displays the section title.,"\documentclass{article}
+
+\begin{document}
+
+\tableofcontents
+
+\section*{Introduction}
+This is the introduction section.
+
+\section*{Literature Review}
+This is the literature review section.
+
+\section*{Methodology}
+This is the methodology section.
+
+\section*{Conclusion}
+This is the conclusion section.
+
+\end{document}",Llama3.3-70b
+A6C221BD,Simple,Create a formula that includes an exponent with a fraction as the base and a summation symbol in front.,\documentclass{article} \begin{document} \[ \sum_{n=1}^{\infty} \left( \frac{a}{b} \right)^n \] \end{document},GPT-4o
+A6CDD6E9,Simple,Insert an appendix in the document with both a subsection and a mathematical equation inside it.,"\appendix
+\section{Appendix}
+\subsection{Mathematical Derivation}
+The following equation is a mathematical representation of the concept:
+\[ E = mc^2 \]
+where $E$ is energy, $m$ is mass, and $c$ is the speed of light.",Llama3.3-70b
+A70FBA4A,Simple,Apply a right-aligned format to a paragraph and set the text to be in a small font size.,"\begin{flushright}
+    \small
+    This is a right-aligned paragraph with small font size. It demonstrates how to format text in LaTeX to align to the right and reduce the font size.
+\end{flushright}",Deepseek-coder_33b
+A74F801C,Simple,Insert a figure with an image and adjust the size to fit within a specified width of 80% of the page width.,"\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{image_file_name}
+    \caption{Your caption here}
+    \label{fig:label}
+\end{figure}",Codestral
+A8805A48,Simple,"Create a table where the first row spans two columns, and the last row spans two rows in the first column.","\documentclass{article}
+\usepackage{multirow}
+\begin{document}
+\begin{tabular}{|c|c|}
+\hline
+\multicolumn{2}{|c|}{First Row} \\
+\hline
+Cell 2 & Cell 3 \\
+\hline
+\multirow{2}{*}{Last Row} & Cell 5 \\
+\cline{2-2}
+& Cell 6 \\
+\hline
+\end{tabular}
+\end{document}",Codestral
+A9B6DB49,Simple,Write a document that hides the figures from the document but keeps the captions visible.,"\documentclass{article}
+\usepackage{graphicx}
+\usepackage{caption}
+
+% Hide figures but keep captions
+\renewcommand{\includegraphics}[2][]{}
+
+\begin{document}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{example-image} % This image will be hidden
+    \caption{This is a visible caption for the hidden figure.}
+\end{figure}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{example-image-a} % This image will be hidden
+    \caption{Another visible caption for a hidden figure.}
+\end{figure}
+
+\end{document}",Deepseek-coder_33b
+AA27D7E4,Simple,"Create a citation in the text with the author and year, formatted in a special way (e.g., italics for author name).",\textit{Author} (\textbf{2023}) argues that...,Grok-2-1212
+AB356C8B,Simple,Apply a boldface and italic style to a sentence and center the text within the page.,"\begin{center}
+\textbf{\textit{This is a bold and italic sentence centered on the page.}}
+\end{center}",Deepseek-chat_v3
+AB3D0D68,Simple,"Place two images in a figure, one with a caption and the other without. The second image should appear in a minipage.","\begin{figure}[h] 
+\centering 
+\begin{minipage}[b]{0.45\textwidth} 
+\includegraphics[width=\textwidth]{image1.jpg} 
+\caption{First Image} 
+\end{minipage} 
+\hfill 
+\begin{minipage}[b]{0.45\textwidth} 
+\includegraphics[width=\textwidth]{image2.jpg} 
+\end{minipage} 
+\caption{Images in Minipage} 
+\end{figure}",GPT-4o
+ABFC4205,Simple,Create a list with custom bullet points. The list should contain three items. Use a different symbol or shape for the bullets.,"\begin{itemize}
+    \item[\textbullet] First item with a bullet.
+    \item[\textrightarrow] Second item with an arrow.
+    \item[\textasteriskcentered] Third item with an asterisk.
+\end{itemize}",Grok-2-1212
+AD3376D2,Simple,Put a piece of text in a frame and specify the text alignment within the box. The box should have a defined width.,\documentclass{article} \begin{document} \framebox[1.5in][c]{Centered text inside a box} \end{document},GPT-4o
+AD62CEE7,Simple,"Create a document where the page number is hidden on the first page, but shown on subsequent pages.","\documentclass{article}
+\usepackage{fancyhdr}
+
+\fancypagestyle{firstpage}{
+  \fancyhf{}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\thepage}
+
+\begin{document}
+
+\thispagestyle{firstpage}
+First page content.
+
+\clearpage
+
+Second page content.
+
+\end{document}",Mistral-Large-24.11
+AF927455,Simple,Change the background color of the entire page to light gray.,"\documentclass{article}
+\usepackage{xcolor}
+\pagecolor{lightgray}
+
+\begin{document}
+
+Your content goes here.
+
+\end{document}",Codestral
+B11C4895,Simple,Write a document with a TikZ diagram that represents a simple square with labeled sides.,"\documentclass{standalone}
+\usepackage{tikz}
+
+\begin{document}
+
+\begin{tikzpicture}
+    % Draw the square
+    \draw (0,0) -- (4,0) -- (4,4) -- (0,4) -- cycle;
+    
+    % Label the sides
+    \node at (2, -0.3) {Side A};
+    \node at (4.3, 2) {Side B};
+    \node at (2, 4.3) {Side C};
+    \node at (-0.3, 2) {Side D};
+\end{tikzpicture}
+
+\end{document}",Deepseek-chat_v3
+B288C30D,Simple,"Include a citation for a website within the text, and format the URL properly, ensuring it appears as a hyperlink.","According to the information found on \href{https://www.example.com}{Example Website} \cite{example_website}, ...
+
+\bibliographystyle{plain}
+\bibliography{references}",Mistral-Large-24.11
+B3ED033C,Simple,Create a two-column layout where the content is divided evenly into two sections across the page.,"\documentclass{article}
+\usepackage{multicol}
+
+\begin{document}
+
+\begin{multicols}{2}
+
+% Content for the first column
+Your text for the first column goes here.
+
+\columnbreak
+
+% Content for the second column
+Your text for the second column goes here.
+
+\end{multicols}
+
+\end{document}",Codestral
+B4126CC8,Simple,"Create a document where the first paragraph is aligned to the left, the second paragraph is centered, and the third is aligned to the right.","\documentclass{article}
+\usepackage{ragged2e}
+
+\begin{document}
+
+% First paragraph aligned to the left
+\begin{flushleft}
+This is the first paragraph. It is aligned to the left. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+\end{flushleft}
+
+% Second paragraph centered
+\begin{center}
+This is the second paragraph. It is centered. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+\end{center}
+
+% Third paragraph aligned to the right
+\begin{flushright}
+This is the third paragraph. It is aligned to the right. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+\end{flushright}
+
+\end{document}",Deepseek-chat_v3
+B4F9089B,Simple,Create a document that uses a custom font style for the headings and a monospaced font for the body text. Ensure proper alignment of the text.,\documentclass{article} \begin{document} \renewcommand{\familydefault}{\sfdefault} \section{Heading in Sans-serif} This is regular body text. \ttfamily Monospaced text here. \end{document},Deepseek-chat_v3
+B63EEDA0,Simple,Write a formula that includes a product of two variables with a multiplication symbol. Include an exponent on the second variable.,x \times y^2,Claude-3.5-Sonnet
+B6BD7375,Simple,Cite a reference with a superscript number in the document body. The reference should appear in the bibliography at the end.,"\documentclass{article}
+\usepackage{cite} 
+
+\begin{document}
+
+This is an example of a citation in the text\cite{author2020} with a superscript number.
+
+\bibliographystyle{plain} 
+\bibliography{references} 
+
+\end{document}",GPT-4o
+B82DC40B,Simple,"Create a paragraph with a mix of normal text, underlined text, and bold text, with some words in italics.","\documentclass{article}
+\begin{document}
+
+This is a paragraph with some \underline{underlined text}, some \textbf{bold text}, and some \textit{italicized words}.  Normal text flows nicely between them.  We can even have \underline{\textbf{bold underlined text}} if we want!  The \textit{\textbf{combination of styles}} is quite versatile.
+
+\end{document}",Gemini-1.5-Flash
+B88E9D75,Simple,Generate a document that includes a page with a title but does not show the date of publication.,"\documentclass{article}
+
+\title{Your Title Here}
+\author{Your Name Here}
+\date{} % This line ensures that the date is not printed
+
+\begin{document}
+
+\maketitle
+
+% Your content goes here
+
+\end{document}",Deepseek-coder_33b
+B917C485,Simple,Write a document where the section number is incremented manually. Start with 5 and then increase it by 2 for each subsequent section.,"\documentclass{article}
+
+\begin{document}
+
+\setcounter{section}{4} % Start section numbering from 5
+\section{First Section}
+This is the first section, numbered 5.
+
+\setcounter{section}{6} % Increment section number by 2
+\section{Second Section}
+This is the second section, numbered 7.
+
+\setcounter{section}{8} % Increment section number by 2
+\section{Third Section}
+This is the third section, numbered 9.
+
+\setcounter{section}{10} % Increment section number by 2
+\section{Fourth Section}
+This is the fourth section, numbered 11.
+
+\end{document}",Deepseek-chat_v3
+B93995DB,Simple,Write a document where references are created for sections and figures.,"\documentclass{article}
+\usepackage{graphicx}
+\usepackage{hyperref}
+
+\begin{document}
+\title{Document with References}
+\author{Author Name}
+\date{\today}
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+This is the introduction section. We can refer to Section \ref{sec:methodology} for the methodology.
+
+\section{Methodology}\label{sec:methodology}
+This section describes our methodology. As mentioned in Section \ref{sec:intro}, we will now explain the process.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{example-image}
+    \caption{Sample figure showing data distribution}
+    \label{fig:sample}
+\end{figure}
+
+\section{Results}\label{sec:results}
+The results can be seen in Figure \ref{fig:sample}. This connects to our discussion in Section \ref{sec:methodology}.
+
+\section{Conclusion}\label{sec:conclusion}
+To conclude, we have presented our findings through various sections (Sections \ref{sec:intro}--\ref{sec:results}) and supported them with Figure \ref{fig:sample}.
+
+\end{document}",Claude-3.5-Sonnet
+BA0E0133,Simple,"Place an image in the document so that it is aligned to the left of the page, followed by a paragraph of text.","\begin{figure}[h!]
+    \begin{minipage}{0.4\textwidth}
+        \includegraphics[width=\linewidth]{example-image} % Replace 'example-image' with your image file name
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.55\textwidth}
+        \paragraph{} % Start of your paragraph
+        This is a sample paragraph that will appear to the right of the image. You can replace this text with your own content. The image is aligned to the left, and the text will flow naturally beside it.
+    \end{minipage}
+\end{figure}",Deepseek-chat_v3
+BA3FB24D,Simple,Write a document with a section that does not have a title. Only the content of the section should be visible.,latex \documentclass{article} \begin{document} \section*{} Content of the section without a title. \end{document},GPT-4o
+BA574527,Simple,"Write an equation involving a trigonometric function (like sine), a fraction, and an integral over a variable.","\documentclass{article} \begin{document} \[ \int_0^\pi \frac{\sin(x)}{x} \, dx \] \end{document}",GPT-4o
+BC040B54,Simple,"Insert a quote with a citation. The citation should appear right below the quote, with a space between them.","\begin{quote}
+``This is the quote.''
+\end{quote}
+\begin{flushright}
+-- Author, \textit{Book Title}, Year
+\end{flushright}",Codestral
+BD0AE14C,Simple,Create a figure and reference it multiple times in the document using the label.,"\documentclass{article}
+\usepackage{graphicx}
+
+\begin{document}
+
+This is some text before the figure. \ref{fig:myfigure} shows a simple example.  This is more text after the figure.  As you can see in Figure \ref{fig:myfigure}, the example is quite simple.  We will refer to Figure \ref{fig:myfigure} again later in the document.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.5\textwidth]{example-image} % Replace example-image with your image file
+  \caption{A simple example figure}
+  \label{fig:myfigure}
+\end{figure}
+
+This is the final text of the document, after the figure.  We have referenced Figure \ref{fig:myfigure} multiple times.
+
+\end{document}",Gemini-1.5-Flash
+BEA5DFC4,Simple,"Insert a figure with an image, and rotate it by 90 degrees.","\begin{figure}[h] 
+\centering 
+\rotatebox{90}{\includegraphics[width=\textwidth]{image.jpg}} 
+\caption{Rotated Image} 
+\end{figure}",GPT-4o
+C08F75A1,Simple,"Write an equation involving the angle phi and a cosine function, along with a multiplication of two sets using the set intersection symbol.",\cos(\phi) \times (A \cap B),Deepseek-coder_33b
+C099033D,Simple,Include a footnote citation with a reference that appears at the bottom of the page.,"\documentclass{article} \begin{document} This is an example with a footnote citation\footcite{sample}. \begin{thebibliography}{9} \bibitem{sample} John Smith, \textit{Sample Book}, 2024. \end{thebibliography} \end{document}",GPT-4o
+C2EC821B,Simple,"Create a figure with three images placed in a row. Each image should have its own caption, with the images spaced evenly across the page.","\begin{figure}
+    \centering
+    \begin{minipage}{0.3\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{image1.jpg}
+        \caption{Caption for Image 1}
+    \end{minipage}\hfill
+    \begin{minipage}{0.3\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{image2.jpg}
+        \caption{Caption for Image 2}
+    \end{minipage}\hfill
+    \begin{minipage}{0.3\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{image3.jpg}
+        \caption{Caption for Image 3}
+    \end{minipage}
+\end{figure}",Codestral
+C556DB89,Simple,"Write a formula involving a combination of the binomial coefficient and an integral from 0 to infinity, with a variable exponent.","\[
+\int_{0}^{\infty} x^n \, dx \cdot \binom{n}{k}
+\]",Grok-2-1212
+C6167AFD,Simple,Create a document with text in italics and slanted text in a sentence.,"\documentclass{article}
+\begin{document}
+This is a sentence with \textit{italics} and \textsl{slanted} text in it.
+\end{document}",Claude-3.5-Sonnet
+C62B6C15,Simple,Create a document with a custom font size and line spacing. The document should use a larger font and a line spacing factor of 1.5.,\documentclass{article} \renewcommand{\baselinestretch}{1.5} \begin{document} \Huge This is a larger text with increased line spacing. \end{document},GPT-4o-mini
+CA87F140,Simple,"Display a mathematical equation followed by a table that contains two rows and two columns, centered on the page.","\documentclass{article}
+\usepackage{amsmath}
+\usepackage{array}
+
+\begin{document}
+
+\begin{center}
+    \begin{equation}
+        E = mc^2
+    \end{equation}
+
+    \vspace{1cm}
+
+    \begin{tabular}{|c|c|}
+        \hline
+        Column 1 & Column 2 \\
+        \hline
+        Row 1 & A \\
+        \hline
+        Row 2 & B \\
+        \hline
+    \end{tabular}
+\end{center}
+
+\end{document}",Mistral-Large-24.11
+CC2B1065,Simple,Generate a set of bullet points and an inline image inside a paragraph. The bullet points should contain regular and bold text.,"\documentclass{article}
+\usepackage{graphicx}
+
+\begin{document}
+
+Here is a paragraph with an inline image: \includegraphics[width=0.5in]{example-image} and some text following it. Below are some bullet points:
+
+\begin{itemize}
+    \item Regular text in a bullet point.
+    \item \textbf{Bold text in a bullet point.}
+    \item Another regular text bullet point.
+    \item \textbf{Another bold text bullet point.}
+\end{itemize}
+
+\end{document}",Deepseek-chat_v3
+CD3118ED,Simple,"Create a document that includes an appendix with two sections. Each section should explain different concepts, with headings and text.","\documentclass{article}
+\usepackage{appendix}
+
+\begin{document}
+
+\section*{Main Content}
+This is the main content of the document. Here, we discuss various topics and provide detailed explanations.
+
+\newpage
+
+\begin{appendices}
+
+\section{First Concept}
+This section explains the first concept in detail. It includes definitions, examples, and applications of the concept. The goal is to provide a comprehensive understanding of the topic.
+
+\section{Second Concept}
+This section focuses on the second concept. It covers the theoretical background, practical implications, and relevant case studies. The aim is to offer a thorough insight into this concept.
+
+\end{appendices}
+
+\end{document}",Deepseek-coder_33b
+CD57B12B,Simple,"Place an image on the page, but ensure it stays at the top of the page using the top float specifier.","\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{example-image} % Replace 'example-image' with your image file name
+    \caption{An example image placed at the top of the page.}
+    \label{fig:example}
+\end{figure}",Deepseek-coder_33b
+CDC692B8,Simple,"Add a paragraph with custom spacing between the lines of text. Then, create another paragraph with justified text and a different line spacing.","\documentclass{article}
+
+% Packages for formatting
+\usepackage[utf8]{inputenc}
+\usepackage{setspace}
+
+\begin{document}
+
+% Paragraph with custom spacing
+\setstretch{1.5} % Set custom line spacing (e.g., 1.5)
+This is the first paragraph where the lines of text have custom spacing. You can adjust the spacing factor by changing the value in the \texttt{\setstretch} command. For example, a value of 1.5 creates a space of 1.5 times the default line spacing.
+
+% New paragraph with justified text and different spacing
+\setstretch{1.2} % Set a new line spacing (e.g., 1.2)
+\noindent\par This is another paragraph. The text here is justified and has a different line spacing compared to the first paragraph. Justified text aligns evenly along both the left and right margins, creating a clean and professional appearance.
+
+\end{document}",Manual
+CF42AF21,Simple,Display some text with a frame around it. Use a specific width for the frame.,\fbox{\parbox{3cm}{Your text goes here}},Codestral
+CF6D204F,Simple,"Create a document with a table of contents and two sections, each with a subsection.","\documentclass{article}
+\usepackage[utf8]{inputenc}
+
+\begin{document}
+
+\tableofcontents
+
+\section{Introduction}
+\subsection{Background}
+
+\section{Methodology}
+\subsection{Data Collection}
+
+\end{document}",Mistral-Large-24.11
+CFE82106,Simple,Create a document with sections where some of them are indented and others are not.,"\documentclass{article}
+\usepackage{indentfirst} % Package to indent the first paragraph of a section
+
+\begin{document}
+
+\section{Introduction}
+This is the introduction section. This section is not indented.
+
+\section{Literature Review}
+\indent This is the literature review section. This section is indented.
+
+\section{Methodology}
+This is the methodology section. This section is not indented.
+
+\section{Results}
+\indent This is the results section. This section is indented.
+
+\section{Conclusion}
+This is the conclusion section. This section is not indented.
+
+\end{document}",Mistral-Large-24.11
+D031D93F,Simple,"Create a document where some parts of the text are not shown. For example, include a part of the text that is invisible, but the rest of the document is visible.","\documentclass{article}
+\usepackage{color}
+
+\begin{document}
+
+This text is visible. 
+
+\textcolor{white}{This text is invisible because it is colored white on a white background.}
+
+This text is also visible.
+
+\end{document}",Llama3.3-70b
+D1900495,Simple,"Create a document with sections and paragraphs, where a large space is inserted between the title and the text.","\documentclass{article}
+
+\title{My Document Title}
+\author{Author Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\vspace*{5cm} % Large space between the title and the text
+
+\section{Introduction}
+This is the introduction section of the document. Here, you can provide an overview of the topic or the purpose of the document.
+
+\section{Main Content}
+This section contains the main content of the document. You can elaborate on the topic, provide details, and discuss various aspects related to the subject.
+
+\subsection{Subsection Title}
+This is a subsection within the main content. It allows for further organization and detailed discussion of specific points.
+
+\section{Conclusion}
+The conclusion section summarizes the key points discussed in the document and provides final thoughts or recommendations.
+
+\end{document}",Deepseek-coder_33b
+D40062A2,Simple,Design a presentation-style document where each slide includes a title and a bullet point list. The last slide should include a concluding statement.,"\documentclass{beamer}
+
+\title{Presentation Title}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+\frame{\titlepage}
+
+\begin{frame}
+\frametitle{First Slide}
+\begin{itemize}
+    \item First bullet point
+    \item Second bullet point
+    \item Third bullet point
+\end{itemize}
+\end{frame}
+
+\begin{frame}
+\frametitle{Second Slide}
+\begin{itemize}
+    \item First bullet point
+    \item Second bullet point
+    \item Third bullet point
+\end{itemize}
+\end{frame}
+
+\begin{frame}
+\frametitle{Conclusion}
+\begin{itemize}
+    \item Summarize key points
+    \item Thank the audience
+    \item Open the floor for questions
+\end{itemize}
+\end{frame}
+
+\end{document}",Deepseek-chat_v3
+D4D2C0DA,Simple,"Set a document with page numbers on every page. The page number on odd-numbered pages should be aligned to the left, while on even-numbered pages, it should be aligned to the right.","\documentclass{article}
+
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+
+% Set page number position
+\fancyhead[LO,RE]{\thepage} % Left on odd pages, Right on even pages
+
+\begin{document}
+
+This is a sample text on the first page.
+
+\newpage
+
+This is a sample text on the second page.
+
+\newpage
+
+This is a sample text on the third page.
+
+\end{document}",Manual
+D4FD51C3,Simple,Create a document with a table and a figure. Cross-reference the table and figure in the text.,"\documentclass{article}
+\usepackage{graphicx}
+\usepackage{float}
+
+\begin{document}
+
+\section{Introduction}
+In this document, we will discuss the data presented in Table~\ref{tab:example} and the results shown in Figure~\ref{fig:example}.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|}
+\hline
+Column 1 & Column 2 \\
+\hline
+Data 1 & Data 2 \\
+\hline
+\end{tabular}
+\caption{An example table}
+\label{tab:example}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.5\textwidth]{example-image}
+\caption{An example figure}
+\label{fig:example}
+\end{figure}
+
+As we can see from Table~\ref{tab:example}, the data clearly supports the findings illustrated in Figure~\ref{fig:example}.
+
+\end{document}",Grok-2-1212
+D519C30C,Simple,"Create a document with a title, a single author, and the date. The title should be centered, and the author's name should be below the title, also centered.",\documentclass{article} \begin{document} \title{My Research Paper} \author{John Doe} \date{\today} \maketitle \end{document},GPT-4o
+D6421A49,Simple,"Create a document with a title, one author, and a date. Below the title, include the author's affiliation, such as the name of the university or institution.","\documentclass{article}
+
+\title{Document Title}
+\author{Author Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\noindent
+\textbf{Affiliation:} University or Institution Name
+
+\end{document}",Deepseek-coder_33b
+D645CB20,Simple,Design a document where the header on odd pages displays the chapter number and the header on even pages displays the section number.,"\documentclass{book}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{} % Clear all headers and footers
+
+% Set up headers for odd and even pages
+\fancyhead[RO]{\thechapter} % Right side of odd pages
+\fancyhead[LE]{\thesection} % Left side of even pages
+
+\begin{document}
+
+\chapter{First Chapter}
+\section{First Section}
+\newpage
+Some text on page 2.
+
+\newpage
+Some text on page 3.
+
+\chapter{Second Chapter}
+\section{Second Section}
+\newpage
+Some text on page 4.
+
+\end{document}",Grok-2-1212
+DC6D5CDE,Simple,Create a document with a header that contains the section title on odd-numbered pages and the chapter title on even-numbered pages.,"\documentclass{book}
+
+\usepackage{fancyhdr}
+\usepackage{lipsum} % for dummy text
+
+% Set up fancy headers
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+
+% Define header style for odd pages (right pages)
+\fancyhead[RO]{\rightmark} % section title on right side of odd pages
+\fancyhead[LE]{\leftmark}  % chapter title on left side of even pages
+
+% Redefine plain style for chapter pages
+\fancypagestyle{plain}{%
+    \fancyhf{}
+    \renewcommand{\headrulewidth}{0pt}
+}
+
+\begin{document}
+
+\chapter{First Chapter}
+\section{First Section}
+\lipsum[1-6] % dummy text to create multiple pages
+
+\section{Second Section}
+\lipsum[7-12]
+
+\chapter{Second Chapter}
+\section{Another Section}
+\lipsum[13-18]
+
+\end{document}",Claude-3.5-Sonnet
+DDAFD7DA,Simple,"Create a document with three sections. The first section should be in bold, the second in italics, and the third should have underlined text.","\begin{document}
+
+\section*{\textbf{Section 1: Bold Text}}
+This is the content of the first section, which is in \textbf{bold}.
+
+\section*{\textit{Section 2: Italic Text}}
+This is the content of the second section, which is in \textit{italics}.
+
+\section*{\underline{Section 3: Underlined Text}}
+This is the content of the third section, which has \underline{underlined} text.
+
+\end{document}",GPT-4o
+DE474C55,Simple,"Write an equation involving the limit of a function as x approaches infinity, along with a product symbol.",\lim_{x \to \infty} f(x) = \prod_{i=1}^{\infty} \frac{1}{1 + \frac{1}{x^i}},Llama3.3-70b
+DFE25E18,Simple,"Create a nested unordered list with two main items. Under the first item, add two sub-items, and under the second item, add one sub-item.",\documentclass{article} \begin{document} \begin{itemize} \item Main item one. \begin{itemize} \item Sub-item one. \item Sub-item two. \end{itemize} \item Main item two. \begin{itemize} \item Sub-item three. \end{itemize} \end{itemize} \end{document},Deepseek-chat_v3
+E3B0BC55,Simple,Insert a figure with a caption. Ensure the image is centered and fits within the text width.,"\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\textwidth]{example-image} % Replace 'example-image' with your image file name
+    \caption{This is an example caption for the figure.}
+    \label{fig:example}
+\end{figure}",Deepseek-chat_v3
+E3D810C8,Simple,"Place two paragraphs side by side within the document, ensuring the text in both columns has equal width.","\documentclass{article}
+\usepackage{multicol}
+
+\begin{document}
+
+\begin{multicols}{2}
+\noindent This is the first paragraph.  It should have roughly the same amount of text as the second paragraph to ensure both columns are balanced.  We can add some extra words here to make sure the column lengths are as close as possible.  A little more text to help balance the columns.
+
+\columnbreak
+
+\noindent This is the second paragraph.  It also needs a similar amount of text to the first paragraph to maintain the balance.  Let's add some more words to achieve this.  We're aiming for equal column widths.  A few more words to help with the balancing.
+\end{multicols}
+
+\end{document}",Gemini-1.5-Flash
+E50160C5,Simple,"Create a simple report with a title, author, and date. Include two sections with subsections, and display the document in two columns.","\documentclass[twocolumn]{article}
+\usepackage{lipsum}
+
+\title{Sample Report}
+\author{John Doe}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+\lipsum[1]
+
+\subsection{Background}
+\lipsum[2]
+
+\section{Methodology}
+\lipsum[3]
+
+\subsection{Data Collection}
+\lipsum[4]
+
+\end{document}",Grok-2-1212
+E6B16A62,Simple,"Write a paragraph with some underlined and italicized words. Then, include a citation with a reference to a published paper in the document.","This is a sample paragraph with some \underline{underlined} and \textit{italicized} words to demonstrate text formatting in \LaTeX. For more information, refer to the study by Smith et al. \cite{smith2023study}.
+
+\begin{thebibliography}{9}
+\bibitem{smith2023study}
+John Smith, Jane Doe, and Alice Johnson,
+\textit{An Interesting Study},
+Journal of Interesting Results, 2023.
+\end{thebibliography}",Mistral-Large-24.11
+E784E6AD,Simple,"Create a table with two columns and three rows. The first row should be the header, separated by horizontal lines from the data rows.","\begin{tabular}{|c|c|}
+\hline
+Header 1 & Header 2 \\
+\hline
+Data 1 & Data 2 \\
+Data 3 & Data 4 \\
+\hline
+\end{tabular}",Claude-3.5-Sonnet
+EA325131,Simple,"Include a citation where the author and year appear as part of the sentence, but add a footnote with the citation information.","\documentclass{article}
+\usepackage{footnote} 
+
+\begin{document}
+
+In their study, \textcite{author_year} found that the results were significant\footnote{Author, Firstname. \textit{Title of the Work}. Publisher, Year.}.
+
+\end{document}",GPT-4o-mini
+EC6A5265,Simple,"Put some text inside a framed box, where both the frame and the background color are custom specified.","\documentclass{article}
+\usepackage[framemethod=TikZ]{mdframed}
+
+\begin{document}
+
+\begin{mdframed}[
+    linewidth=2pt,
+    linecolor=red!80!black,
+    backgroundcolor=blue!20,
+    roundcorner=5pt
+]
+This text is inside a framed box with custom colors.
+\end{mdframed}
+
+\end{document}",Gemini-1.5-Flash
+ED216FB8,Simple,"Create a document with a title, two authors, and the date. Include a note below the title, indicating the corresponding author for communication.","\documentclass{article}
+
+\begin{document}
+
+\title{My Document Title}
+\author{Author 1 \and Author 2}
+\date{October 26, 2023}
+\maketitle
+
+\begin{center}
+\textit{Corresponding author: Author 2}
+\end{center}
+
+\end{document}",Gemini-1.5-Flash
+ED45FBF4,Simple,"Create a document with a custom header, title, and author. Set the font size for the entire document to small.",\documentclass[12pt]{article} \title{Custom Title} \author{Author Name} \begin{document} \maketitle \end{document},GPT-4o-mini
+EED3EE44,Simple,"Write a document with an appendix that includes multiple subsections. Each subsection should contain different types of content like text, a figure, and a table.","\documentclass{article}
+
+\begin{document}
+
+\section{Main Section}
+This is the main section of the document.
+
+\appendix
+\section{Appendix}
+This is the appendix section where multiple subsections will be presented.
+
+\subsection{Text Content}
+This subsection contains regular text. You can write any information here.
+
+\subsection{Figure Content}
+This subsection contains a figure. Below is an example of a figure:
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{example-image} % Replace with your image file
+    \caption{Example figure}
+\end{figure}
+
+\subsection{Table Content}
+This subsection contains a table. Below is an example of a table:
+\begin{table}[h!]
+    \centering
+    \begin{tabular}{|c|c|c|}
+    \hline
+    Column 1 & Column 2 & Column 3 \\
+    \hline
+    Data 1   & Data 2   & Data 3   \\
+    Data 4   & Data 5   & Data 6   \\
+    \hline
+    \end{tabular}
+    \caption{Example table}
+\end{table}
+
+\end{document}",GPT-4o-mini
+EF35D16B,Simple,"Insert a horizontal line, then create two side-by-side images with captions, ensuring each image is aligned at the top.","\rule{\textwidth}{0.4pt} % Horizontal line
+
+\begin{figure}[ht]
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{example-image-a} % Replace with your image file
+        \caption{Caption for Image A}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{example-image-b} % Replace with your image file
+        \caption{Caption for Image B}
+    \end{minipage}
+\end{figure}",Deepseek-coder_33b
+F345567E,Simple,"Align an image to the right of the page, and place text next to it, with the text wrapping around the image.","\begin{wrapfigure}{r}{0.5\textwidth}
+    \centering
+    \includegraphics[width=0.48\textwidth]{example-image}
+    \caption{An example image}
+    \label{fig:example}
+\end{wrapfigure}
+
+\lipsum[1-2]",Grok-2-1212
+F3C34CC9,Simple,"Create a page with a vertical line of text, where each line is centered vertically on the page.","\documentclass{article}
+\usepackage{lipsum} % For generating sample text (optional)
+
+\usepackage{tikz}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+
+\begin{document}
+
+\begin{tikzpicture}[remember picture, overlay]
+    \node[anchor=center, text width=5cm, align=center] at (current page.center) {\Huge\textbf{Your Text Here}};
+\end{tikzpicture}
+
+\end{document}",Manual
+F48A6663,Simple,"Create a table with two rows and two columns. The first row should be bold, and the second row should have italicized text.","\begin{tabular}{|c|c|}
+\hline
+\textbf{Column 1} & \textbf{Column 2} \\
+\hline
+\textit{Row 2, Col 1} & \textit{Row 2, Col 2} \\
+\hline
+\end{tabular}",Mistral-Large-24.11
+F5602F02,Simple,Generate a bibliography with two entries. One should have a full citation and the other should only include the author’s name.,"\addbibresource{references.bib} % Reference file (you can specify a .bib file)
+
+\begin{document}
+
+\section*{Bibliography Example}
+
+Here is an example citation of a full reference \cite{fullentry} and a partial citation \cite{authoronly}.
+
+\printbibliography
+
+\end{document}",GPT-4o-mini
+F63585CE,Simple,"Create a numbered list where each item contains bold, italic, and underlined text.","\begin{enumerate}
+\item \textbf{\textit{\underline{Bold, italic, and underlined text}}}
+\item \textbf{\textit{\underline{Another item}}}
+\item \textbf{\textit{\underline{Yet another item}}}
+\end{enumerate}",Codestral
+F6881A71,Simple,Create a document where the length of the paragraph indentation is adjusted. Set the indentation to 2cm.,"\documentclass{article}
+\usepackage{indentfirst} % Enables indentation for the first paragraph after a section title
+\setlength{\parindent}{2cm} % Sets the paragraph indentation to 2cm
+
+\begin{document}
+
+\section{Introduction}
+This is the first paragraph of the introduction section. Notice the indentation at the beginning of this paragraph.
+
+This is the second paragraph of the introduction section. The indentation is set to 2cm for all paragraphs in this document.
+
+\section{Methods}
+This is the first paragraph of the methods section. The indentation is consistent throughout the document.
+
+This is the second paragraph of the methods section. The \texttt{indentfirst} package ensures that the first paragraph after a section title is also indented.
+
+\end{document}",Mistral-Large-24.11
+F6DF87A1,Simple,Cite a reference that is not part of the bibliography but is included in the text without displaying it in the references section.,"\documentclass{article}
+\usepackage{cite}
+
+\begin{document}
+
+This is an example of citing a reference \cite{myReference} that will not appear in the bibliography.
+
+% Add a non-cited reference (not appearing in the bibliography)
+\nocite{myReference}
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}",Manual
+F7B756C4,Simple,Create a document that uses different page numbering styles: roman numerals for the first part and arabic numerals for the rest of the document.,"\documentclass{article}
+
+\begin{document}
+
+% First part with roman numerals
+\pagenumbering{roman}
+
+\section*{Introduction}
+This is the introduction part of the document. The page numbers are in Roman numerals.
+
+\newpage
+
+\section*{Background}
+This section provides background information. The page numbering continues in Roman numerals.
+
+% Switch to arabic numerals for the rest of the document
+\newpage
+\pagenumbering{arabic}
+
+\section{Main Content}
+This is the main content of the document. The page numbers are now in Arabic numerals.
+
+\subsection{Subsection}
+This is a subsection within the main content.
+
+\newpage
+
+\section{Conclusion}
+This section concludes the document. The page numbering remains in Arabic numerals.
+
+\end{document}",Deepseek-coder_33b
+F81DA5AF,Simple,Write a document with multiple paragraphs where some paragraphs are aligned to the left and others are centered.,"\documentclass{article}
+\usepackage[english]{babel}
+\usepackage{lipsum}
+
+\begin{document}
+
+% Left-aligned paragraph
+\begin{flushleft}
+\lipsum[1]
+\end{flushleft}
+
+% Centered paragraph
+\begin{center}
+\lipsum[2]
+\end{center}
+
+% Another left-aligned paragraph
+\begin{flushleft}
+\lipsum[3]
+\end{flushleft}
+
+% Another centered paragraph
+\begin{center}
+\lipsum[4]
+\end{center}
+
+\end{document}",Grok-2-1212
+F910202F,Simple,Create a table with four rows and three columns where the last column is highlighted with a custom background color.,"\usepackage[table,xcdraw]{xcolor} % For row and column coloring
+
+\begin{document}
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|>{\columncolor[HTML]{D6EAF8}}c|} % Custom color for last column
+\hline
+Column 1 & Column 2 & \textbf{Highlighted Column} \\ \hline
+Row 1, Column 1 & Row 1, Column 2 & Row 1, Column 3 \\ \hline
+Row 2, Column 1 & Row 2, Column 2 & Row 2, Column 3 \\ \hline
+Row 3, Column 1 & Row 3, Column 2 & Row 3, Column 3 \\ \hline
+Row 4, Column 1 & Row 4, Column 2 & Row 4, Column 3 \\ \hline
+\end{tabular}
+\caption{Table with a custom background color for the last column}
+\end{table}
+
+\end{document}",GPT-4o
+F9974706,Simple,"Generate a document with page numbers using roman numerals for the front matter, and arabic numerals for the rest of the document. Add space between page numbers.","\documentclass{book}
+
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+
+% Front matter with roman numerals
+\frontmatter
+\pagenumbering{roman}
+\fancyfoot[C]{\thepage}
+
+% Main matter with arabic numerals and space before the number
+\mainmatter
+\pagenumbering{arabic}
+\fancyfoot[C]{\hspace{1em}\thepage}
+
+\begin{document}
+
+% Front matter
+\frontmatter
+\chapter{Preface}
+Some text in the preface.
+
+\chapter{Introduction}
+Some text in the introduction.
+
+% Main matter
+\mainmatter
+\chapter{First Chapter}
+Some text in the first chapter.
+
+\chapter{Second Chapter}
+Some text in the second chapter.
+
+\end{document}",Grok-2-1212
+FA8720B5,Simple,Format a chapter in the document with a paragraph that includes a phrase in a larger font and another phrase in a smaller font within the same paragraph.,"\chapter{My Chapter}
+
+\section*{My Section}
+
+This is a paragraph that includes a phrase in a larger font and another phrase in a smaller font. For example, {\large This is the larger font phrase} and {\small this is the smaller font phrase} within the same paragraph.",Codestral
+FB016494,Simple,Insert a figure with a caption and place it at the bottom of the page using the bottom float specifier.,"\begin{figure}[b]
+\centering
+\includegraphics[width=0.8\textwidth]{your_image.jpg}
+\caption{This is the caption of your figure.}
+\label{fig:your_figure}
+\end{figure}",Gemini-1.5-Flash
+FBC5A218,Simple,"Generate a list with three items. The first item should have text in a large font size, the second item in small, and the third in normal size.","\begin{itemize}
+    \item {\Large Large font size text}
+    \item {\small Small font size text}
+    \item Normal font size text
+\end{itemize}",Deepseek-coder_33b
+FC0C3508,Simple,Create a table with three rows and three columns where each cell contains centered text.,"\begin{table}[h!] \centering \begin{tabular}{|c|c|c|} \hline \textbf{Column 1} & \textbf{Column 2} & \textbf{Column 3} \\ \hline Cell 1,1 & Cell 1,2 & Cell 1,3 \\ \hline Cell 2,1 & Cell 2,2 & Cell 2,3 \\ \hline Cell 3,1 & Cell 3,2 & Cell 3,3 \\ \hline \end{tabular} \caption{Table with three rows and three columns} \end{table}",GPT-4o-mini
+FCF63C1A,Simple,"Create a document with different headers for odd and even pages. The odd pages should have the title centered, while the even pages should display the page number.",\documentclass{article} \begin{document} \title{Sample Document} \maketitle \newpage \section{First Section} Content. \newpage \section{Second Section} More content. \end{document},GPT-4o
+FD816DBC,Simple,"Create a list of figures, followed by a table of contents. Then, include two figures, each with a separate caption.","\listoffigures
+\tableofcontents
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.5\textwidth]{example-image-a} % Replace with your image file
+\caption{This is the caption for the first figure.}
+\label{fig:figure1}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.5\textwidth]{example-image-b} % Replace with your image file
+\caption{This is the caption for the second figure.}
+\label{fig:figure2}
+\end{figure}",Deepseek-chat_v3
+FF0AAFE8,Simple,"Add an appendix to your document and label the sections as Appendix A, Appendix B, etc. Include text under each section.","\appendix
+
+\section{Appendix A}
+This is the content for Appendix A. Here you can include additional information, data, or supplementary material that supports the main document.
+
+\section{Appendix B}
+This is the content for Appendix B. You can use this section to provide further details, proofs, or extended discussions relevant to the main text.
+
+\section{Appendix C}
+This is the content for Appendix C. Use this section for any other supplementary material that may be useful for the reader.",Deepseek-chat_v3

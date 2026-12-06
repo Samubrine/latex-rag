@@ -1,0 +1,6002 @@
+[
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_087D6CA3",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1619,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_087D6CA3",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9946062567421791,
+  "tokens": 1518,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_563DB24B",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.8761363636363636,
+  "tokens": 1798,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_087D6CA3",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9736008447729673,
+  "tokens": 1596,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_563DB24B",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9895897121861604,
+  "tokens": 1873,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_563DB24B",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9902080783353733,
+  "tokens": 1921,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_6BFC4E2F",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 1600,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_6BFC4E2F",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 1648,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 1719,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_78C3D48A",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9957155098543273,
+  "tokens": 623,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_78C3D48A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9957155098543273,
+  "tokens": 686,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_78C3D48A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9957155098543273,
+  "tokens": 729,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_DC4C4024",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9333333333333333,
+  "tokens": 2030,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_DC4C4024",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 2055,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_DC4C4024",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 2113,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_206BCFE9",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 574,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_206BCFE9",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 661,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_206BCFE9",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 700,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_95B1C180",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9604863221884499,
+  "tokens": 334,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_95B1C180",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9648854961832061,
+  "tokens": 383,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_95B1C180",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Missing number, treated as zero.",
+  "pres": 0.8944281524926686,
+  "tokens": 434,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Average_B81C7A6E",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 661,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Average_B81C7A6E",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: File `figure1' not found.",
+  "pres": 1.0,
+  "tokens": 737,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Average_B81C7A6E",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: File `figure1' not found.",
+  "pres": 1.0,
+  "tokens": 784,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Average_BC6BCE13",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Can be used only in preamble.",
+  "pres": 0.9591719378953422,
+  "tokens": 934,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Average_BC6BCE13",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9928057553956835,
+  "tokens": 1003,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Average_BC6BCE13",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1097,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_5670A521",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.7255493321844033,
+  "tokens": 1142,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_5670A521",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.760018009905448,
+  "tokens": 1204,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_5670A521",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "You can't use `\\hrule' here except with leaders.",
+  "pres": 0.8530892448512586,
+  "tokens": 1263,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_642CDF1D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9387402933563417,
+  "tokens": 870,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_642CDF1D",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 866,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_642CDF1D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 972,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_B5AA97AC",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package PGF Math Error: Unknown function `value1' (in 'value1').",
+  "pres": 0.9401273885350319,
+  "tokens": 986,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_B5AA97AC",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package PGF Math Error: Unknown function `value1' (in '{value1, value2, value",
+  "pres": 0.8905972797161443,
+  "tokens": 1133,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_B5AA97AC",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package PGF Math Error: Unknown function `value1' (in 'value1').",
+  "pres": 0.901323706377858,
+  "tokens": 1180,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_B5AA97AC",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.991236611489776,
+  "tokens": 1111,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_B5AA97AC",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.939,
+  "tokens": 1180,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_B5AA97AC",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 1.0,
+  "tokens": 1259,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_EDCF9E23",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Command \\chaptername undefined.",
+  "pres": 0.9257095158597662,
+  "tokens": 2709,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_EDCF9E23",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: Command \\chaptermark undefined.",
+  "pres": 0.9973901696389734,
+  "tokens": 2754,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_EDCF9E23",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: Not in outer par mode.",
+  "pres": 1.0,
+  "tokens": 2809,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_2767DA5A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9979296066252588,
+  "tokens": 868,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_2767DA5A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 926,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_2767DA5A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 969,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Hard_642CDF1D",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Command \\c@rownum already defined.",
+  "pres": 0.981855249745158,
+  "tokens": 2152,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Hard_642CDF1D",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.9932803909590715,
+  "tokens": 2185,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Hard_642CDF1D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.995530272247054,
+  "tokens": 2255,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Hard_EDCF9E23",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Command \\chaptermark undefined.",
+  "pres": 1.0,
+  "tokens": 2603,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Hard_EDCF9E23",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 2624,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Hard_EDCF9E23",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 2683,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_468922C7",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.8390804597701149,
+  "tokens": 966,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_468922C7",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9658597144630664,
+  "tokens": 1000,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_468922C7",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9847908745247148,
+  "tokens": 1052,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_6BFC4E2F",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1284,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_6BFC4E2F",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1310,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1381,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_6FF28B86",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.8894009216589862,
+  "tokens": 457,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_6FF28B86",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9601990049751243,
+  "tokens": 515,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_6FF28B86",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9601990049751243,
+  "tokens": 559,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_BC6BCE13",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.8725939505041247,
+  "tokens": 1331,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_BC6BCE13",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9827072152653548,
+  "tokens": 1489,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_BC6BCE13",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9981829194427619,
+  "tokens": 1518,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_45F720F4",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.7648830206161686,
+  "tokens": 2275,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_45F720F4",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.5082872928176796,
+  "tokens": 2011,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_45F720F4",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.8367862556846892,
+  "tokens": 2325,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_642CDF1D",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Illegal character in array arg.",
+  "pres": 0.9864364981504316,
+  "tokens": 1433,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_642CDF1D",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 1485,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_642CDF1D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1545,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_7BA509C9",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.5188755020080321,
+  "tokens": 728,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_7BA509C9",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.7846556233653008,
+  "tokens": 836,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_7BA509C9",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 795,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_B3AD614A",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.984984984984985,
+  "tokens": 1846,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_B3AD614A",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 1852,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_B3AD614A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9473684210526315,
+  "tokens": 1949,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_EB5256AD",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9979452054794521,
+  "tokens": 1546,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_EB5256AD",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 1609,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_EB5256AD",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1685,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_05DF6863",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.2535211267605634,
+  "tokens": 357,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_05DF6863",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.24914675767918087,
+  "tokens": 461,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_05DF6863",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.4921135646687697,
+  "tokens": 432,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_3091D7CA",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.6919191919191919,
+  "tokens": 304,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_3091D7CA",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.9285714285714286,
+  "tokens": 354,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_3091D7CA",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.9285714285714286,
+  "tokens": 408,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_38C660F3",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9012875536480687,
+  "tokens": 255,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_38C660F3",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9026548672566371,
+  "tokens": 321,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_38C660F3",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9051724137931034,
+  "tokens": 369,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_3C101A15",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package xcolor Error: Undefined color `lightblue'.",
+  "pres": 0.17349397590361446,
+  "tokens": 338,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_3C101A15",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package xcolor Error: Undefined color `lightblue'.",
+  "pres": 0.359375,
+  "tokens": 398,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_8E7ACF39",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 212,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_8E7ACF39",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 280,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_8E7ACF39",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 323,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_A9B6DB49",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.9658119658119658,
+  "tokens": 276,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_A9B6DB49",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9090909090909091,
+  "tokens": 502,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_A9B6DB49",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.9658119658119658,
+  "tokens": 398,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_AF927455",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.984375,
+  "tokens": 207,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_AF927455",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.984375,
+  "tokens": 275,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_AF927455",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.984375,
+  "tokens": 318,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_3C101A15",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package xcolor Error: Undefined color `lightblue'.",
+  "pres": 0.6790123456790124,
+  "tokens": 414,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_CC2B1065",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `inline.jpg' not found: using draft setting.",
+  "pres": 0.9529085872576177,
+  "tokens": 297,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_CC2B1065",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `inline.jpg' not found: using draft setting.",
+  "pres": 0.9529085872576177,
+  "tokens": 367,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_CC2B1065",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `inline.jpg' not found: using draft setting.",
+  "pres": 0.9529085872576177,
+  "tokens": 413,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_EC6A5265",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 220,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_EC6A5265",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 289,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_EC6A5265",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 333,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Average_DBEA1828",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1276,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Average_DBEA1828",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1366,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Average_DBEA1828",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1410,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_05DF6863",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.2535211267605634,
+  "tokens": 357,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_05DF6863",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.24333333333333335,
+  "tokens": 463,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_05DF6863",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.4921135646687697,
+  "tokens": 432,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_3091D7CA",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.6919191919191919,
+  "tokens": 304,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_3091D7CA",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.9285714285714286,
+  "tokens": 354,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_3091D7CA",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.9285714285714286,
+  "tokens": 408,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_38C660F3",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8251121076233184,
+  "tokens": 252,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_38C660F3",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9026548672566371,
+  "tokens": 321,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_38C660F3",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9051724137931034,
+  "tokens": 369,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_3C101A15",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package xcolor Error: Undefined color `lightblue'.",
+  "pres": 0.17349397590361446,
+  "tokens": 338,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_3C101A15",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package xcolor Error: Undefined color `lightblue'.",
+  "pres": 0.359375,
+  "tokens": 398,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_3C101A15",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package xcolor Error: Undefined color `lightblue'.",
+  "pres": 0.6790123456790124,
+  "tokens": 414,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_8E7ACF39",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 212,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_8E7ACF39",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 280,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_8E7ACF39",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 323,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_A9B6DB49",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.9658119658119658,
+  "tokens": 276,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_A9B6DB49",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Paragraph ended before \\Gin@iii was complete.",
+  "pres": 0.7853881278538812,
+  "tokens": 528,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_A9B6DB49",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.9658119658119658,
+  "tokens": 398,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_AF927455",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.984375,
+  "tokens": 207,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_AF927455",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.984375,
+  "tokens": 275,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_AF927455",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.984375,
+  "tokens": 318,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_CC2B1065",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `inline.jpg' not found: using draft setting.",
+  "pres": 0.9529085872576177,
+  "tokens": 297,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_CC2B1065",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `inline.jpg' not found: using draft setting.",
+  "pres": 0.9529085872576177,
+  "tokens": 367,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_CC2B1065",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `inline.jpg' not found: using draft setting.",
+  "pres": 0.9529085872576177,
+  "tokens": 413,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_EC6A5265",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 220,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_EC6A5265",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 289,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_EC6A5265",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 333,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_0B08F108",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8253510983075261,
+  "tokens": 1373,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_0B08F108",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `logo.png' not found: using draft setting.",
+  "pres": 1.0,
+  "tokens": 1572,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_0B08F108",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `logo.png' not found: using draft setting.",
+  "pres": 1.0,
+  "tokens": 1618,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_12EE36C2",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9883364027010436,
+  "tokens": 1240,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_12EE36C2",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9960061443932412,
+  "tokens": 1309,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_12EE36C2",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9775349119611415,
+  "tokens": 1382,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_2767DA5A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9761146496815286,
+  "tokens": 734,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_2767DA5A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9776714513556619,
+  "tokens": 788,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_2767DA5A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9776714513556619,
+  "tokens": 845,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_36D10FB1",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.5307557117750439,
+  "tokens": 593,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_36D10FB1",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.5307557117750439,
+  "tokens": 669,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_36D10FB1",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9979166666666667,
+  "tokens": 676,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_468922C7",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8893401015228426,
+  "tokens": 771,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_468922C7",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9754464285714286,
+  "tokens": 818,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_468922C7",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9572836801752465,
+  "tokens": 858,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_63573A30",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.45733144743045734,
+  "tokens": 2087,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_63573A30",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9354284311318438,
+  "tokens": 2168,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_63573A30",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package siunitx Error: Invalid number '1.2(2e2)'.",
+  "pres": 1.0,
+  "tokens": 2252,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_6BFC4E2F",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: \\begin{equation} on input line 60 ended by \\end{equexion}.",
+  "pres": 0.9954887218045113,
+  "tokens": 1823,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_6BFC4E2F",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: \\begin{equation} on input line 59 ended by \\end{equ equation}.",
+  "pres": 0.995492594977463,
+  "tokens": 1864,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9963480128893663,
+  "tokens": 1920,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_BC6BCE13",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9867899603698811,
+  "tokens": 1335,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_BC6BCE13",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 1402,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_BC6BCE13",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package xcolor Error: Undefined color `lightblue'.",
+  "pres": 1.0,
+  "tokens": 1487,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_45F720F4",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9214689265536723,
+  "tokens": 2159,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_45F720F4",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.8361643835616438,
+  "tokens": 2273,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_45F720F4",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9994484280198566,
+  "tokens": 2346,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_5670A521",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.8997429305912596,
+  "tokens": 1785,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_5670A521",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9819770617149098,
+  "tokens": 1769,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_5670A521",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 1.0,
+  "tokens": 1820,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_642CDF1D",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.94896331738437,
+  "tokens": 1100,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_642CDF1D",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.950179354324432,
+  "tokens": 1177,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_642CDF1D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `image1.jpg' not found: using draft setting.",
+  "pres": 1.0,
+  "tokens": 1236,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_7981DE93",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Missing number, treated as zero.",
+  "pres": 0.5978494623655914,
+  "tokens": 1654,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_7981DE93",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: Environment columns undefined.",
+  "pres": 0.9377470355731226,
+  "tokens": 1628,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_7981DE93",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: Environment columns undefined.",
+  "pres": 0.9377470355731226,
+  "tokens": 1709,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_7BA509C9",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.532448377581121,
+  "tokens": 772,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_7BA509C9",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Missing # inserted in alignment preamble.",
+  "pres": 0.9910044977511244,
+  "tokens": 848,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_7BA509C9",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Missing # inserted in alignment preamble.",
+  "pres": 1.0,
+  "tokens": 959,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_B3AD614A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.951531370799881,
+  "tokens": 3759,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_B3AD614A",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9606557377049181,
+  "tokens": 3824,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_B5AA97AC",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package pgfkeys Error: I do not know the key '/tikz/pie chart' and I am going",
+  "pres": 0.5134443021766966,
+  "tokens": 1393,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_B3AD614A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9935464505478013,
+  "tokens": 3862,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_B5AA97AC",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.8119551681195517,
+  "tokens": 1000,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_B5AA97AC",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package PGF Math Error: Could not parse input 'val' as a floating point numbe",
+  "pres": 0.9367945823927766,
+  "tokens": 1162,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_CA448641",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `your_image.jpg' not found: using draft settin",
+  "pres": 0.9590288315629742,
+  "tokens": 666,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_CA448641",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `your_image.jpg' not found: using draft settin",
+  "pres": 0.9723926380368099,
+  "tokens": 747,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_CA448641",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `your_image.jpg' not found: using draft settin",
+  "pres": 0.9672006102212052,
+  "tokens": 798,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_EB5256AD",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9899221255153459,
+  "tokens": 2048,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_EB5256AD",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9665492957746479,
+  "tokens": 2184,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_EB5256AD",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 2174,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_EDCF9E23",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Illegal character in array arg.",
+  "pres": 0.7745415318230853,
+  "tokens": 1787,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_EDCF9E23",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: Illegal character in array arg.",
+  "pres": 1.0,
+  "tokens": 1801,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_EDCF9E23",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `figure1.png' not found: using draft setting.",
+  "pres": 1.0,
+  "tokens": 1857,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_206BCFE9",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Missing { inserted.",
+  "pres": 0.9891196834817013,
+  "tokens": 722,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_206BCFE9",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 758,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_206BCFE9",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Parameters must be numbered consecutively.",
+  "pres": 1.0,
+  "tokens": 801,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_78AFEEEA",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 491,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_78AFEEEA",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 532,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_78AFEEEA",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 571,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_B93995DB",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example-figure.png' not found: using draft se",
+  "pres": 0.9986772486772487,
+  "tokens": 606,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_B93995DB",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example-figure.png' not found: using draft se",
+  "pres": 1.0,
+  "tokens": 662,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_B93995DB",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example-figure.png' not found: using draft se",
+  "pres": 1.0,
+  "tokens": 708,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_D645CB20",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 577,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_D645CB20",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 609,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_D645CB20",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 652,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_DC6D5CDE",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 530,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_DC6D5CDE",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 578,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_DC6D5CDE",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 616,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_07163C33",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.7979197622585439,
+  "tokens": 722,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_07163C33",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 767,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_07163C33",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 841,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_29E85F2A",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.7096889524490525,
+  "tokens": 2251,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_29E85F2A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 2318,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_29E85F2A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 2362,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_468922C7",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.582,
+  "tokens": 820,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_468922C7",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.6261585993820803,
+  "tokens": 900,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_468922C7",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9691358024691358,
+  "tokens": 953,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_63573A30",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.8600223964165733,
+  "tokens": 1886,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_63573A30",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9658732434757671,
+  "tokens": 1927,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_63573A30",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 2034,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_6BFC4E2F",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1262,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_6BFC4E2F",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1310,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1381,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_9B08936B",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8510456679470764,
+  "tokens": 1244,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_9B08936B",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9024390243902439,
+  "tokens": 1261,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_9B08936B",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.8993288590604027,
+  "tokens": 1308,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_BC6BCE13",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.7603588210166595,
+  "tokens": 1220,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_BC6BCE13",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 1285,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_BC6BCE13",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9902666102412188,
+  "tokens": 1372,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_C4034915",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.7537339353942341,
+  "tokens": 1464,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_C4034915",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: Can be used only in preamble.",
+  "pres": 0.977236293683873,
+  "tokens": 1619,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_C4034915",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1653,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_5670A521",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.7255493321844033,
+  "tokens": 1142,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_5670A521",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.7594594594594595,
+  "tokens": 1204,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_5670A521",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "You can't use `\\hrule' here except with leaders.",
+  "pres": 0.8530892448512586,
+  "tokens": 1263,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_642CDF1D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9387402933563417,
+  "tokens": 870,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_642CDF1D",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 866,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_642CDF1D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 972,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_B5AA97AC",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package PGF Math Error: Unknown function `value1' (in 'value1').",
+  "pres": 0.9401273885350319,
+  "tokens": 986,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_B5AA97AC",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Missing number, treated as zero.",
+  "pres": 0.8812170860152135,
+  "tokens": 1141,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_B5AA97AC",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Missing number, treated as zero.",
+  "pres": 0.8484149855907781,
+  "tokens": 1222,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_05DF6863",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 436,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_05DF6863",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 516,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_05DF6863",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 561,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_463547F6",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.725,
+  "tokens": 244,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_463547F6",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.725,
+  "tokens": 310,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_463547F6",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 384,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_AF927455",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 180,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_AF927455",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.16,
+  "tokens": 234,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_AF927455",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.16,
+  "tokens": 298,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_D031D93F",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 278,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_D031D93F",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 341,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_D031D93F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 383,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_F3C34CC9",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8657718120805369,
+  "tokens": 330,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_F3C34CC9",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.8657718120805369,
+  "tokens": 382,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_F3C34CC9",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.8657718120805369,
+  "tokens": 426,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_FCF63C1A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 464,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_FCF63C1A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 519,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_FCF63C1A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 574,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_12F18D3F",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.944337811900192,
+  "tokens": 1487,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_12F18D3F",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.8747807786741494,
+  "tokens": 1578,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_12F18D3F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `logo.png' not found: using draft setting.",
+  "pres": 1.0,
+  "tokens": 1655,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_563DB24B",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9913813184253436,
+  "tokens": 1655,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_563DB24B",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 1713,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_563DB24B",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: Unknown option `title' for package `titlesec'.",
+  "pres": 1.0,
+  "tokens": 1823,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_6BFC4E2F",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1327,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_6BFC4E2F",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1375,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1431,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_CA448641",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Command \\proof already defined.",
+  "pres": 0.9783208513992905,
+  "tokens": 1106,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_CA448641",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: Command \\proof already defined.",
+  "pres": 0.9767625049231982,
+  "tokens": 1192,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_CA448641",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: Command \\proof already defined.",
+  "pres": 0.9783208513992905,
+  "tokens": 1315,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_7DA62B51",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Command \\cfttochtsnumberwidth undefined.",
+  "pres": 0.9968023875506289,
+  "tokens": 1694,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_7DA62B51",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.png' not found: using draft setting.",
+  "pres": 0.8878688524590164,
+  "tokens": 1791,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_7DA62B51",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.png' not found: using draft setting.",
+  "pres": 0.8919631093544137,
+  "tokens": 1806,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_4BA73970",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: File `image1' not found.",
+  "pres": 1.0,
+  "tokens": 638,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_4BA73970",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: File `image1' not found.",
+  "pres": 1.0,
+  "tokens": 719,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_4BA73970",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: File `image1' not found.",
+  "pres": 1.0,
+  "tokens": 771,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_1DA1F645",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8333333333333334,
+  "tokens": 227,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_1DA1F645",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.8404255319148937,
+  "tokens": 321,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_1DA1F645",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.8404255319148937,
+  "tokens": 343,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Hard_EDCF9E23",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.8622685185185185,
+  "tokens": 1146,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Hard_EDCF9E23",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: File `figure1' not found.",
+  "pres": 0.9680923285811269,
+  "tokens": 1177,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Hard_EDCF9E23",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: File `figure1' not found.",
+  "pres": 0.9667796610169491,
+  "tokens": 1197,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_9C26A4E8",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "File ended while scanning use of \\CT@rowa.",
+  "pres": 0.7171314741035857,
+  "tokens": 587,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_9C26A4E8",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package xcolor Error: Undefined color `EFEFEF'.",
+  "pres": 0.47658688865764826,
+  "tokens": 620,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_9C26A4E8",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package xcolor Error: Undefined color `EFEFEF'.",
+  "pres": 0.3810623556581986,
+  "tokens": 616,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_AD3376D2",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 231,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_AD3376D2",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 295,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_AD3376D2",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 347,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Simple_73CB0AC7",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.6228373702422145,
+  "tokens": 278,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Simple_73CB0AC7",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.4806201550387597,
+  "tokens": 440,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Simple_73CB0AC7",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.6228373702422145,
+  "tokens": 400,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_A1C48159",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8043478260869565,
+  "tokens": 423,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_A1C48159",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.8043478260869565,
+  "tokens": 522,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_A1C48159",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 517,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_60326D16",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 773,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_60326D16",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 855,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_60326D16",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 914,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_CA87F140",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9963898916967509,
+  "tokens": 300,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_CA87F140",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 373,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_CA87F140",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 425,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_DFE25E18",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 322,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_DFE25E18",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 404,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_DFE25E18",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 456,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_BD0AE14C",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9988165680473373,
+  "tokens": 382,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_BD0AE14C",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9988165680473373,
+  "tokens": 464,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_BD0AE14C",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9988165680473373,
+  "tokens": 516,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_A8805A48",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9663366336633663,
+  "tokens": 385,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_A8805A48",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 466,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_A8805A48",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 518,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_EB5256AD",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Missing \\endcsname inserted.",
+  "pres": 0.9979101358411703,
+  "tokens": 1207,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_EB5256AD",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "You can't use `\\hrule' here except with leaders.",
+  "pres": 0.968068930562595,
+  "tokens": 1273,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_EB5256AD",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "You can't use `\\hrule' here except with leaders.",
+  "pres": 0.9973890339425587,
+  "tokens": 1284,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_2EA676F7",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8605914302957152,
+  "tokens": 1317,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_2EA676F7",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.861631419939577,
+  "tokens": 1409,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_2EA676F7",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.861631419939577,
+  "tokens": 1431,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_4B2FADD0",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 312,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_4B2FADD0",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 394,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_4B2FADD0",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 446,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_9C26A4E8",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9473684210526315,
+  "tokens": 328,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_9C26A4E8",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.706766917293233,
+  "tokens": 425,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_9C26A4E8",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9473684210526315,
+  "tokens": 467,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_7C64AD1A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 276,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_7C64AD1A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 370,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_7C64AD1A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 422,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Average_C4034915",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.7476149176062445,
+  "tokens": 1184,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Average_C4034915",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.7476149176062445,
+  "tokens": 1286,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Average_C4034915",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.7476149176062445,
+  "tokens": 1308,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_DFE25E18",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 322,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_DFE25E18",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 404,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_DFE25E18",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 456,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_7C48EB70",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.24395857307249713,
+  "tokens": 618,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_7C48EB70",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.1314655172413793,
+  "tokens": 544,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_7C48EB70",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.24508670520231213,
+  "tokens": 670,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_6586688A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 434,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_6586688A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 518,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_6586688A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 570,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_463547F6",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.6304347826086957,
+  "tokens": 254,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_463547F6",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.6304347826086957,
+  "tokens": 338,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_463547F6",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.6304347826086957,
+  "tokens": 390,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_BA574527",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.926829268292683,
+  "tokens": 218,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_BA574527",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.926829268292683,
+  "tokens": 294,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_BA574527",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.926829268292683,
+  "tokens": 338,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_EDCF9E23",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.6705202312138728,
+  "tokens": 1263,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_EDCF9E23",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: File `figure1' not found.",
+  "pres": 0.9680923285811269,
+  "tokens": 1177,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_EDCF9E23",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: File `figure1' not found.",
+  "pres": 0.9667796610169491,
+  "tokens": 1197,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_669E061D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 241,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_669E061D",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 323,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_669E061D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 367,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_5670A521",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Something's wrong--perhaps a missing \\item.",
+  "pres": 0.992412746585736,
+  "tokens": 1826,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_5670A521",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: Something's wrong--perhaps a missing \\item.",
+  "pres": 1.0,
+  "tokens": 1903,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_5670A521",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: Something's wrong--perhaps a missing \\item.",
+  "pres": 1.0,
+  "tokens": 1925,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_B82DC40B",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 325,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_B82DC40B",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 423,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_B82DC40B",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 475,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_F81DA5AF",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.6695614415979158,
+  "tokens": 679,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_F81DA5AF",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.6695614415979158,
+  "tokens": 764,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_F81DA5AF",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.6695614415979158,
+  "tokens": 786,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_900C0BFF",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9230769230769231,
+  "tokens": 175,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_900C0BFF",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9230769230769231,
+  "tokens": 235,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_900C0BFF",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9230769230769231,
+  "tokens": 287,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_7C48EB70",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8875739644970414,
+  "tokens": 450,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_7C48EB70",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9681978798586572,
+  "tokens": 536,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_7C48EB70",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.7270531400966184,
+  "tokens": 582,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_99235149",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9963235294117647,
+  "tokens": 324,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_99235149",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 405,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_99235149",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 457,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_F767B506",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.38148406606187485,
+  "tokens": 1598,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_F767B506",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.8617383235385091,
+  "tokens": 1263,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_F767B506",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9807811531308122,
+  "tokens": 1317,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_937FEDC4",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 214,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_937FEDC4",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 313,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_937FEDC4",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 365,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_63573A30",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Use of \\??? doesn't match its definition.",
+  "pres": 0.8758884636413341,
+  "tokens": 1808,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_63573A30",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9931584948688712,
+  "tokens": 1898,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_63573A30",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9863868406125922,
+  "tokens": 1930,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_9C26A4E8",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 311,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_9C26A4E8",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 398,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_9C26A4E8",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 450,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_304FB0BF",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9783715012722646,
+  "tokens": 1186,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_304FB0BF",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9929260450160772,
+  "tokens": 1300,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_304FB0BF",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9929260450160772,
+  "tokens": 1322,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_92B6A240",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Illegal parameter number in definition of \\@themark.",
+  "pres": 0.13602015113350127,
+  "tokens": 392,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_92B6A240",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.15659955257270694,
+  "tokens": 485,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_92B6A240",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.18828451882845187,
+  "tokens": 542,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_3C101A15",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package xcolor Error: Undefined color `navy'.",
+  "pres": 0.88,
+  "tokens": 441,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_3C101A15",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.912621359223301,
+  "tokens": 522,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_3C101A15",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Missing number, treated as zero.",
+  "pres": 0.7913669064748201,
+  "tokens": 564,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_04BDDF5C",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9949238578680203,
+  "tokens": 278,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_04BDDF5C",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9932203389830508,
+  "tokens": 365,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_04BDDF5C",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9932203389830508,
+  "tokens": 417,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_A1C48159",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.9641025641025641,
+  "tokens": 330,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_A1C48159",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 429,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_A1C48159",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 481,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_73F383F8",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 298,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_73F383F8",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 380,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_73F383F8",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 432,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Simple_B88E9D75",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8863636363636364,
+  "tokens": 226,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Simple_B88E9D75",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.8863636363636364,
+  "tokens": 326,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Simple_B88E9D75",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9130434782608695,
+  "tokens": 351,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_A6C221BD",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9166666666666666,
+  "tokens": 206,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_A6C221BD",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9166666666666666,
+  "tokens": 268,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_A6C221BD",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9166666666666666,
+  "tokens": 320,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_65B7D0A2",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Command \\glossaryentryfield undefined.",
+  "pres": 0.9818670248488919,
+  "tokens": 1138,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_65B7D0A2",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9993164730006835,
+  "tokens": 1222,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_65B7D0A2",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9993164730006835,
+  "tokens": 1244,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_9320BE29",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.998019801980198,
+  "tokens": 622,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_9320BE29",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 699,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_9320BE29",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 744,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_72BF5E73",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Lonely \\item--perhaps a missing list environment.",
+  "pres": 0.5864661654135338,
+  "tokens": 235,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_72BF5E73",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.7428571428571429,
+  "tokens": 300,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_72BF5E73",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.7428571428571429,
+  "tokens": 352,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_27266646",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 199,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_27266646",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 269,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_27266646",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 321,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_3C101A15",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package xcolor Error: Undefined color `lightblue'.",
+  "pres": 1.0,
+  "tokens": 629,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_3C101A15",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 637,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_3C101A15",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 659,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_4B2FADD0",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 328,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_4B2FADD0",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 410,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_4B2FADD0",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 462,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_936BFF43",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Command \\bibsetup undefined.",
+  "pres": 0.9030927835051547,
+  "tokens": 1273,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_936BFF43",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9757412398921833,
+  "tokens": 993,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_936BFF43",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9757412398921833,
+  "tokens": 1015,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_56FEE204",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Paragraph ended before \\@array was complete.",
+  "pres": 0.8733821046707935,
+  "tokens": 960,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_56FEE204",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1033,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_56FEE204",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Paragraph ended before \\@array was complete.",
+  "pres": 0.8733821046707935,
+  "tokens": 1091,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_3C101A15",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package xcolor Error: Undefined color `lightblue'.",
+  "pres": 0.6041958041958042,
+  "tokens": 472,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_3C101A15",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 537,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_3C101A15",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 559,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_937FEDC4",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.925,
+  "tokens": 211,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_937FEDC4",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.925,
+  "tokens": 284,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_937FEDC4",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.925,
+  "tokens": 336,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_92B6A240",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.3022670025188917,
+  "tokens": 333,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_92B6A240",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.30423940149625933,
+  "tokens": 417,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_92B6A240",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.2684931506849315,
+  "tokens": 464,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_AFA632BB",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9800362976406534,
+  "tokens": 705,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_AFA632BB",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 767,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_AFA632BB",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 819,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_47FF305F",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `image.jpg' not found: using draft setting.",
+  "pres": 1.0,
+  "tokens": 712,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_47FF305F",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `image.jpg' not found: using draft setting.",
+  "pres": 1.0,
+  "tokens": 800,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_47FF305F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `image.jpg' not found: using draft setting.",
+  "pres": 1.0,
+  "tokens": 845,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_72BF5E73",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.8716216216216216,
+  "tokens": 247,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_72BF5E73",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9065743944636678,
+  "tokens": 351,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_72BF5E73",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9065743944636678,
+  "tokens": 403,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_AFA632BB",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 613,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_AFA632BB",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 683,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_AFA632BB",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 764,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_75257FE7",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 304,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_75257FE7",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 397,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_75257FE7",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 449,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_6EC66C17",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 308,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_6EC66C17",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 389,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_6EC66C17",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 441,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_A8805A48",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9963235294117647,
+  "tokens": 434,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_A8805A48",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 524,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_A8805A48",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 576,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_8C7BBF38",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Can be used only in preamble.",
+  "pres": 0.8040816326530612,
+  "tokens": 354,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_8C7BBF38",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: Can be used only in preamble.",
+  "pres": 0.8347457627118644,
+  "tokens": 424,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_8C7BBF38",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: Can be used only in preamble.",
+  "pres": 0.8242677824267782,
+  "tokens": 448,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_0D9EC8E1",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Command \\maketitle undefined.",
+  "pres": 0.3367496339677892,
+  "tokens": 460,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_0D9EC8E1",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.766295707472178,
+  "tokens": 523,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_0D9EC8E1",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.766295707472178,
+  "tokens": 545,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_6EC66C17",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9138381201044387,
+  "tokens": 300,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_6EC66C17",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9166666666666666,
+  "tokens": 402,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_6EC66C17",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9190600522193212,
+  "tokens": 454,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_AD3376D2",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.5142857142857142,
+  "tokens": 287,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_AD3376D2",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.4639175257731959,
+  "tokens": 375,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_AD3376D2",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.6265060240963856,
+  "tokens": 385,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_27266646",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9615384615384616,
+  "tokens": 194,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_27266646",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9615384615384616,
+  "tokens": 275,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_27266646",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9259259259259259,
+  "tokens": 328,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_669E061D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 207,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_669E061D",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 277,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_669E061D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 329,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_07163C33",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Missing \\begin{document}.",
+  "pres": 0.8035630567276137,
+  "tokens": 1077,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_07163C33",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: Missing \\begin{document}.",
+  "pres": 0.8651252408477842,
+  "tokens": 1136,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_07163C33",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.8216981132075472,
+  "tokens": 1113,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Hard_EDCF9E23",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Command \\rowcolor already defined.",
+  "pres": 0.9908561928512053,
+  "tokens": 1894,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Hard_EDCF9E23",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.9932773109243698,
+  "tokens": 2034,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Hard_EDCF9E23",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.9974895397489539,
+  "tokens": 2047,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_5670A521",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: Something's wrong--perhaps a missing \\item.",
+  "pres": 1.0,
+  "tokens": 2180,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_5670A521",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: Something's wrong--perhaps a missing \\item.",
+  "pres": 0.6437256251433815,
+  "tokens": 2393,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_5670A521",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: Something's wrong--perhaps a missing \\item.",
+  "pres": 0.6346593507087335,
+  "tokens": 2415,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_4B2FADD0",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 324,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_4B2FADD0",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 406,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_4B2FADD0",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 458,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_AD3376D2",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 291,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_AD3376D2",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 370,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_AD3376D2",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 422,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_562D5DF9",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9941656942823804,
+  "tokens": 410,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_562D5DF9",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.5278725824800911,
+  "tokens": 465,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_562D5DF9",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9038901601830663,
+  "tokens": 485,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_04BDDF5C",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9516539440203562,
+  "tokens": 252,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_04BDDF5C",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9948979591836735,
+  "tokens": 306,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_04BDDF5C",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 349,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_A4ECEE25",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 216,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_A4ECEE25",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 298,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_A4ECEE25",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 342,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_669E061D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 225,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_669E061D",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 327,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_669E061D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 371,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_92B6A240",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.12359550561797752,
+  "tokens": 386,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_92B6A240",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.14713896457765668,
+  "tokens": 468,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_92B6A240",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.1937046004842615,
+  "tokens": 534,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_6FF28B86",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.8891891891891892,
+  "tokens": 450,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_6FF28B86",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9592123769338959,
+  "tokens": 512,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_6FF28B86",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9445983379501385,
+  "tokens": 556,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_7BE56753",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.766135354063235,
+  "tokens": 1559,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_7BE56753",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.8039484507814643,
+  "tokens": 1597,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_7BE56753",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.7485320398263977,
+  "tokens": 1679,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_47FF305F",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `graph_example.png' not found: using draft set",
+  "pres": 1.0,
+  "tokens": 601,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_47FF305F",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `graph_example.png' not found: using draft set",
+  "pres": 1.0,
+  "tokens": 683,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_47FF305F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 728,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_A4ECEE25",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 200,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_A4ECEE25",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 293,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_A4ECEE25",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 337,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Average_36D10FB1",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package media9 Error: Line 31: File `example.mp4' not found.",
+  "pres": 0.3484184914841849,
+  "tokens": 757,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Average_36D10FB1",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package media9 Error: Line 31: File `media9/jwplayer.flash.swf' not found.",
+  "pres": 0.3467312348668281,
+  "tokens": 829,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Average_36D10FB1",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package media9 Error: Line 31: File `media9/jwplayer.flash.swf' not found.",
+  "pres": 0.3467312348668281,
+  "tokens": 851,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_40F1D234",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9133858267716536,
+  "tokens": 335,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_40F1D234",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9133858267716536,
+  "tokens": 420,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_40F1D234",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9133858267716536,
+  "tokens": 472,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_47FF305F",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "LaTeX Error: File `sample-image' not found.",
+  "pres": 0.7367953839325344,
+  "tokens": 878,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_47FF305F",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: File `sample-image' not found.",
+  "pres": 0.7367953839325344,
+  "tokens": 963,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_47FF305F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: File `sample-image' not found.",
+  "pres": 0.7367953839325344,
+  "tokens": 1015,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_BA574527",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 222,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_BA574527",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 300,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_BA574527",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 344,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_92B6A240",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.19451371571072318,
+  "tokens": 379,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_92B6A240",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.2394678492239468,
+  "tokens": 469,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_92B6A240",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.24,
+  "tokens": 521,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_A8805A48",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9526184538653366,
+  "tokens": 333,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_A8805A48",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9974811083123426,
+  "tokens": 417,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_A8805A48",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9974811083123426,
+  "tokens": 469,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_A8805A48",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9947368421052631,
+  "tokens": 336,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_A8805A48",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 424,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_A8805A48",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 476,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_1DA1F645",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.7117117117117117,
+  "tokens": 457,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_1DA1F645",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9775112443778111,
+  "tokens": 538,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_1DA1F645",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9775112443778111,
+  "tokens": 560,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_AF927455",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.6774193548387096,
+  "tokens": 186,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_AF927455",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.08888888888888889,
+  "tokens": 265,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_AF927455",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.08888888888888889,
+  "tokens": 317,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_DFE25E18",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 338,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_DFE25E18",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 420,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_DFE25E18",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 472,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_8B41B403",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 726,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_8B41B403",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 776,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_8B41B403",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 818,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_0A9CC44A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.806282722513089,
+  "tokens": 240,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_0A9CC44A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.806282722513089,
+  "tokens": 341,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_0A9CC44A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.806282722513089,
+  "tokens": 363,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_C62B6C15",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 588,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_C62B6C15",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 717,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_C62B6C15",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 738,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_669E061D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.90625,
+  "tokens": 215,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_669E061D",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.90625,
+  "tokens": 287,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_669E061D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.90625,
+  "tokens": 331,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_936BFF43",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Missing number, treated as zero.",
+  "pres": 0.9884169884169884,
+  "tokens": 988,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_936BFF43",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9884169884169884,
+  "tokens": 1098,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_936BFF43",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.987146529562982,
+  "tokens": 1109,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_937FEDC4",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9166666666666666,
+  "tokens": 208,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_937FEDC4",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9166666666666666,
+  "tokens": 280,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_937FEDC4",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9166666666666666,
+  "tokens": 332,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_900C0BFF",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 190,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_900C0BFF",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 260,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_900C0BFF",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.8888888888888888,
+  "tokens": 311,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_882FCC09",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.5030549898167006,
+  "tokens": 403,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_882FCC09",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.2540650406504065,
+  "tokens": 452,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_882FCC09",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9908629441624366,
+  "tokens": 474,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_B82DC40B",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 343,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_B82DC40B",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 439,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_B82DC40B",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 491,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_73F383F8",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 296,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_73F383F8",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 378,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_73F383F8",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 430,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_02E25487",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 227,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_02E25487",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 297,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_02E25487",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 349,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_02E25487",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9428571428571428,
+  "tokens": 207,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_02E25487",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 279,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_02E25487",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 331,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_AFA632BB",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8727272727272727,
+  "tokens": 539,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_AFA632BB",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 609,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_AFA632BB",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 661,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_36D10FB1",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9822646657571623,
+  "tokens": 640,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_36D10FB1",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.987688098495212,
+  "tokens": 713,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_36D10FB1",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9843217450579413,
+  "tokens": 736,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_B917C485",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Missing \\endcsname inserted.",
+  "pres": 0.636604774535809,
+  "tokens": 396,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_B917C485",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Missing \\endcsname inserted.",
+  "pres": 0.6419098143236074,
+  "tokens": 471,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_B917C485",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Missing \\endcsname inserted.",
+  "pres": 0.6419098143236074,
+  "tokens": 493,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_B4F9089B",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.6956521739130435,
+  "tokens": 463,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_B4F9089B",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.8042328042328042,
+  "tokens": 581,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_B4F9089B",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.8042328042328042,
+  "tokens": 603,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_373C17CA",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.930592229347416,
+  "tokens": 2584,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_373C17CA",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9982046678635548,
+  "tokens": 2572,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_373C17CA",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9982046678635548,
+  "tokens": 2594,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_68EB97F6",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9521829521829522,
+  "tokens": 280,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_68EB97F6",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9137931034482759,
+  "tokens": 364,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_68EB97F6",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9137931034482759,
+  "tokens": 416,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_900C0BFF",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9230769230769231,
+  "tokens": 175,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_900C0BFF",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9230769230769231,
+  "tokens": 235,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_900C0BFF",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9230769230769231,
+  "tokens": 287,
+  "finish": "stop",
+  "inf": false
+ }
+]

@@ -1,0 +1,1386 @@
+[
+ {
+  "task": "HARD_02E25487",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1054
+ },
+ {
+  "task": "HARD_02E25487",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 481
+ },
+ {
+  "task": "HARD_02E25487",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 588
+ },
+ {
+  "task": "HARD_04BDDF5C",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 463
+ },
+ {
+  "task": "HARD_04BDDF5C",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 566
+ },
+ {
+  "task": "HARD_04BDDF5C",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 608
+ },
+ {
+  "task": "HARD_07163C33",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 6526
+ },
+ {
+  "task": "HARD_07163C33",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 4184
+ },
+ {
+  "task": "HARD_07163C33",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 9009
+ },
+ {
+  "task": "HARD_12F18D3F",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 18753
+ },
+ {
+  "task": "HARD_12F18D3F",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 15216
+ },
+ {
+  "task": "HARD_12F18D3F",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 9981
+ },
+ {
+  "task": "HARD_27266646",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 442
+ },
+ {
+  "task": "HARD_27266646",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 560
+ },
+ {
+  "task": "HARD_27266646",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 532
+ },
+ {
+  "task": "HARD_36D10FB1",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 10019
+ },
+ {
+  "task": "HARD_36D10FB1",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 18600
+ },
+ {
+  "task": "HARD_36D10FB1",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 13665
+ },
+ {
+  "task": "HARD_373C17CA",
+  "arm": "B1",
+  "compile": false,
+  "error": "LaTeX Error: Unknown option `overwrite' for package `filecontents'.",
+  "finish": "stop",
+  "tokens": 8961
+ },
+ {
+  "task": "HARD_373C17CA",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 5188
+ },
+ {
+  "task": "HARD_373C17CA",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 7202
+ },
+ {
+  "task": "HARD_37C1D9C7",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 2170
+ },
+ {
+  "task": "HARD_37C1D9C7",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 7761
+ },
+ {
+  "task": "HARD_37C1D9C7",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 2918
+ },
+ {
+  "task": "HARD_3C101A15",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 5843
+ },
+ {
+  "task": "HARD_3C101A15",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 2336
+ },
+ {
+  "task": "HARD_3C101A15",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 2281
+ },
+ {
+  "task": "HARD_47FF305F",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 2774
+ },
+ {
+  "task": "HARD_47FF305F",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1990
+ },
+ {
+  "task": "HARD_47FF305F",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 5489
+ },
+ {
+  "task": "HARD_4B2FADD0",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 389
+ },
+ {
+  "task": "HARD_4B2FADD0",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 601
+ },
+ {
+  "task": "HARD_4B2FADD0",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 649
+ },
+ {
+  "task": "HARD_4B8F02E3",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1596
+ },
+ {
+  "task": "HARD_4B8F02E3",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1297
+ },
+ {
+  "task": "HARD_4B8F02E3",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1175
+ },
+ {
+  "task": "HARD_4BA73970",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 3375
+ },
+ {
+  "task": "HARD_4BA73970",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 2890
+ },
+ {
+  "task": "HARD_4BA73970",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 6637
+ },
+ {
+  "task": "HARD_563DB24B",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 7449
+ },
+ {
+  "task": "HARD_563DB24B",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 8605
+ },
+ {
+  "task": "HARD_563DB24B",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 9564
+ },
+ {
+  "task": "HARD_5670A521",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 15636
+ },
+ {
+  "task": "HARD_5670A521",
+  "arm": "RULES",
+  "compile": false,
+  "error": "Misplaced \\omit.",
+  "finish": "stop",
+  "tokens": 14961
+ },
+ {
+  "task": "HARD_5670A521",
+  "arm": "CARD",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "finish": "stop",
+  "tokens": 24865
+ },
+ {
+  "task": "HARD_642CDF1D",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 12189
+ },
+ {
+  "task": "HARD_642CDF1D",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 11507
+ },
+ {
+  "task": "HARD_642CDF1D",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 9768
+ },
+ {
+  "task": "HARD_669E061D",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 345
+ },
+ {
+  "task": "HARD_669E061D",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 604
+ },
+ {
+  "task": "HARD_669E061D",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 543
+ },
+ {
+  "task": "HARD_68EB97F6",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 724
+ },
+ {
+  "task": "HARD_68EB97F6",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 657
+ },
+ {
+  "task": "HARD_68EB97F6",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1168
+ },
+ {
+  "task": "HARD_6BFC4E2F",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 7032
+ },
+ {
+  "task": "HARD_6BFC4E2F",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 14468
+ },
+ {
+  "task": "HARD_6BFC4E2F",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 14598
+ },
+ {
+  "task": "HARD_6EC66C17",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 439
+ },
+ {
+  "task": "HARD_6EC66C17",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 663
+ },
+ {
+  "task": "HARD_6EC66C17",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 818
+ },
+ {
+  "task": "HARD_71DF7898",
+  "arm": "B1",
+  "compile": false,
+  "error": "LaTeX Error: File `example-image-d' not found.",
+  "finish": "stop",
+  "tokens": 9200
+ },
+ {
+  "task": "HARD_71DF7898",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 5296
+ },
+ {
+  "task": "HARD_71DF7898",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 6088
+ },
+ {
+  "task": "HARD_72BF5E73",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 874
+ },
+ {
+  "task": "HARD_72BF5E73",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1217
+ },
+ {
+  "task": "HARD_72BF5E73",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1659
+ },
+ {
+  "task": "HARD_73F383F8",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 469
+ },
+ {
+  "task": "HARD_73F383F8",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 579
+ },
+ {
+  "task": "HARD_73F383F8",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 866
+ },
+ {
+  "task": "HARD_75257FE7",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 4180
+ },
+ {
+  "task": "HARD_75257FE7",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 2713
+ },
+ {
+  "task": "HARD_75257FE7",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 4511
+ },
+ {
+  "task": "HARD_7BE56753",
+  "arm": "B1",
+  "compile": false,
+  "error": "Package caption Error: italic undefined.",
+  "finish": "stop",
+  "tokens": 6965
+ },
+ {
+  "task": "HARD_7BE56753",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 7398
+ },
+ {
+  "task": "HARD_7BE56753",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 16349
+ },
+ {
+  "task": "HARD_7C1CE4D3",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 4149
+ },
+ {
+  "task": "HARD_7C1CE4D3",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 9414
+ },
+ {
+  "task": "HARD_7C1CE4D3",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 6458
+ },
+ {
+  "task": "HARD_7C48EB70",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 973
+ },
+ {
+  "task": "HARD_7C48EB70",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 991
+ },
+ {
+  "task": "HARD_7C48EB70",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 4474
+ },
+ {
+  "task": "HARD_7F3521B7",
+  "arm": "B1",
+  "compile": false,
+  "error": "Package tikz Error: A node must have a (possibly empty) label text.",
+  "finish": "stop",
+  "tokens": 15231
+ },
+ {
+  "task": "HARD_7F3521B7",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 19535
+ },
+ {
+  "task": "HARD_7F3521B7",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 24218
+ },
+ {
+  "task": "HARD_900C0BFF",
+  "arm": "B1",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "finish": "stop",
+  "tokens": 355
+ },
+ {
+  "task": "HARD_900C0BFF",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 498
+ },
+ {
+  "task": "HARD_900C0BFF",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 537
+ },
+ {
+  "task": "HARD_92B6A240",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 6067
+ },
+ {
+  "task": "HARD_92B6A240",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 6021
+ },
+ {
+  "task": "HARD_92B6A240",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 5978
+ },
+ {
+  "task": "HARD_9320BE29",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 727
+ },
+ {
+  "task": "HARD_9320BE29",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1253
+ },
+ {
+  "task": "HARD_9320BE29",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1240
+ },
+ {
+  "task": "HARD_936BFF43",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 9472
+ },
+ {
+  "task": "HARD_936BFF43",
+  "arm": "RULES",
+  "compile": false,
+  "error": "LaTeX Error: Command \\bibindent already defined.",
+  "finish": "stop",
+  "tokens": 9713
+ },
+ {
+  "task": "HARD_936BFF43",
+  "arm": "CARD",
+  "compile": false,
+  "error": "Illegal unit of measure (pt inserted).",
+  "finish": "stop",
+  "tokens": 7495
+ },
+ {
+  "task": "HARD_937FEDC4",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 488
+ },
+ {
+  "task": "HARD_937FEDC4",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 872
+ },
+ {
+  "task": "HARD_937FEDC4",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 721
+ },
+ {
+  "task": "HARD_99235149",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 813
+ },
+ {
+  "task": "HARD_99235149",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 568
+ },
+ {
+  "task": "HARD_99235149",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 942
+ },
+ {
+  "task": "HARD_9B08936B",
+  "arm": "B1",
+  "compile": false,
+  "error": "Package caption Error: itshape undefined.",
+  "finish": "stop",
+  "tokens": 8176
+ },
+ {
+  "task": "HARD_9B08936B",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 10850
+ },
+ {
+  "task": "HARD_9B08936B",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 9398
+ },
+ {
+  "task": "HARD_9C26A4E8",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 738
+ },
+ {
+  "task": "HARD_9C26A4E8",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1003
+ },
+ {
+  "task": "HARD_9C26A4E8",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 5915
+ },
+ {
+  "task": "HARD_9F9EFC83",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 4957
+ },
+ {
+  "task": "HARD_9F9EFC83",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 3890
+ },
+ {
+  "task": "HARD_9F9EFC83",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 4648
+ },
+ {
+  "task": "HARD_A4ECEE25",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 563
+ },
+ {
+  "task": "HARD_A4ECEE25",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 843
+ },
+ {
+  "task": "HARD_A4ECEE25",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 962
+ },
+ {
+  "task": "HARD_A6C221BD",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 299
+ },
+ {
+  "task": "HARD_A6C221BD",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 684
+ },
+ {
+  "task": "HARD_A6C221BD",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 500
+ },
+ {
+  "task": "HARD_A8805A48",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 2754
+ },
+ {
+  "task": "HARD_A8805A48",
+  "arm": "RULES",
+  "compile": false,
+  "error": "Paragraph ended before \\@cline was complete.",
+  "finish": "stop",
+  "tokens": 1862
+ },
+ {
+  "task": "HARD_A8805A48",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1886
+ },
+ {
+  "task": "HARD_AD3376D2",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 474
+ },
+ {
+  "task": "HARD_AD3376D2",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 2029
+ },
+ {
+  "task": "HARD_AD3376D2",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1174
+ },
+ {
+  "task": "HARD_AF927455",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 443
+ },
+ {
+  "task": "HARD_AF927455",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 492
+ },
+ {
+  "task": "HARD_AF927455",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 716
+ },
+ {
+  "task": "HARD_AFA632BB",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1925
+ },
+ {
+  "task": "HARD_AFA632BB",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1841
+ },
+ {
+  "task": "HARD_AFA632BB",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 5485
+ },
+ {
+  "task": "HARD_B4F9089B",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 3238
+ },
+ {
+  "task": "HARD_B4F9089B",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 2942
+ },
+ {
+  "task": "HARD_B4F9089B",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 2309
+ },
+ {
+  "task": "HARD_B82DC40B",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 447
+ },
+ {
+  "task": "HARD_B82DC40B",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 627
+ },
+ {
+  "task": "HARD_B82DC40B",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 505
+ },
+ {
+  "task": "HARD_BA574527",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 613
+ },
+ {
+  "task": "HARD_BA574527",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 653
+ },
+ {
+  "task": "HARD_BA574527",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 759
+ },
+ {
+  "task": "HARD_BC6BCE13",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 4749
+ },
+ {
+  "task": "HARD_BC6BCE13",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 9414
+ },
+ {
+  "task": "HARD_BC6BCE13",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 13628
+ },
+ {
+  "task": "HARD_BD0AE14C",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 859
+ },
+ {
+  "task": "HARD_BD0AE14C",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1619
+ },
+ {
+  "task": "HARD_BD0AE14C",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1509
+ },
+ {
+  "task": "HARD_CA448641",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 4240
+ },
+ {
+  "task": "HARD_CA448641",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 4162
+ },
+ {
+  "task": "HARD_CA448641",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 3289
+ },
+ {
+  "task": "HARD_CC2B1065",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 626
+ },
+ {
+  "task": "HARD_CC2B1065",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1801
+ },
+ {
+  "task": "HARD_CC2B1065",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1419
+ },
+ {
+  "task": "HARD_DC4C4024",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 12790
+ },
+ {
+  "task": "HARD_DC4C4024",
+  "arm": "RULES",
+  "compile": false,
+  "error": "Missing $ inserted.",
+  "finish": "stop",
+  "tokens": 9956
+ },
+ {
+  "task": "HARD_DC4C4024",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 7818
+ },
+ {
+  "task": "HARD_DFE25E18",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 352
+ },
+ {
+  "task": "HARD_DFE25E18",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 466
+ },
+ {
+  "task": "HARD_DFE25E18",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 441
+ },
+ {
+  "task": "HARD_EB5256AD",
+  "arm": "B1",
+  "compile": false,
+  "error": "LaTeX Error: Missing \\begin{document}.",
+  "finish": "stop",
+  "tokens": 18228
+ },
+ {
+  "task": "HARD_EB5256AD",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 16053
+ },
+ {
+  "task": "HARD_EB5256AD",
+  "arm": "CARD",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "finish": "stop",
+  "tokens": 16000
+ },
+ {
+  "task": "HARD_EC6A5265",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 785
+ },
+ {
+  "task": "HARD_EC6A5265",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 1084
+ },
+ {
+  "task": "HARD_EC6A5265",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 741
+ },
+ {
+  "task": "HARD_EDCF9E23",
+  "arm": "B1",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 14173
+ },
+ {
+  "task": "HARD_EDCF9E23",
+  "arm": "RULES",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 15703
+ },
+ {
+  "task": "HARD_EDCF9E23",
+  "arm": "CARD",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 15877
+ },
+ {
+  "task": "HARD_07163C33",
+  "arm": "REPAIR",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 12027
+ },
+ {
+  "task": "HARD_373C17CA",
+  "arm": "REPAIR",
+  "compile": false,
+  "error": "Incomplete \\iffalse; all text was ignored after line 70.",
+  "finish": "stop",
+  "tokens": 4092
+ },
+ {
+  "task": "HARD_71DF7898",
+  "arm": "REPAIR",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 3717
+ },
+ {
+  "task": "HARD_7BE56753",
+  "arm": "REPAIR",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 3728
+ },
+ {
+  "task": "HARD_7F3521B7",
+  "arm": "REPAIR",
+  "compile": false,
+  "error": "Emergency stop.",
+  "finish": "length",
+  "tokens": 17764
+ },
+ {
+  "task": "HARD_900C0BFF",
+  "arm": "REPAIR",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 371
+ },
+ {
+  "task": "HARD_9B08936B",
+  "arm": "REPAIR",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 7144
+ },
+ {
+  "task": "HARD_EB5256AD",
+  "arm": "REPAIR",
+  "compile": true,
+  "error": "",
+  "finish": "stop",
+  "tokens": 17389
+ }
+]

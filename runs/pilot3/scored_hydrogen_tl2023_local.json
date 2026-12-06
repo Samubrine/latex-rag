@@ -1,0 +1,6002 @@
+[
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_087D6CA3",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_087D6CA3",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_087D6CA3",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_563DB24B",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_563DB24B",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_563DB24B",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_6BFC4E2F",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_6BFC4E2F",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_78C3D48A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_78C3D48A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_78C3D48A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_DC4C4024",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.25744258576694073,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_DC4C4024",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9606660924490382,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_DC4C4024",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_206BCFE9",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_206BCFE9",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_206BCFE9",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_95B1C180",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_95B1C180",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_95B1C180",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Average_B81C7A6E",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.6574983628028814,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Average_B81C7A6E",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Average_B81C7A6E",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: File `figure1' not found.",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Average_BC6BCE13",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9692956050571945,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Average_BC6BCE13",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9988009592326139,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Average_BC6BCE13",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_5670A521",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.7980769230769231,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_5670A521",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.7584345479082322,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_5670A521",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.7980769230769231,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_642CDF1D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_642CDF1D",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_642CDF1D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_B5AA97AC",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8569562377531026,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_B5AA97AC",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.8563829787234043,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Codestral_Hard_B5AA97AC",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.8563829787234043,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_B5AA97AC",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9783757808745795,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_B5AA97AC",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9783757808745795,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_B5AA97AC",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9783757808745795,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_EDCF9E23",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.9778362958086461,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_EDCF9E23",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.9778362958086461,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_EDCF9E23",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.9718647764449291,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_2767DA5A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_2767DA5A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_2767DA5A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Hard_642CDF1D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9844664111357676,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Hard_642CDF1D",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9892560308128928,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Hard_642CDF1D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9892560308128928,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Hard_EDCF9E23",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9915544396256563,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Hard_EDCF9E23",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Hard_EDCF9E23",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_468922C7",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_468922C7",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_468922C7",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_6BFC4E2F",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_6BFC4E2F",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_6FF28B86",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9951338199513382,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_6FF28B86",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9825870646766169,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_6FF28B86",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_BC6BCE13",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8139034143340511,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_BC6BCE13",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.7954684629516228,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_BC6BCE13",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9745300181928441,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_45F720F4",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9969897652016857,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_45F720F4",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.996689738188384,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_45F720F4",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_642CDF1D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9647484181982525,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_642CDF1D",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_642CDF1D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_7BA509C9",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_7BA509C9",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_7BA509C9",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_B3AD614A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_B3AD614A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_B3AD614A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_EB5256AD",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_EB5256AD",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_EB5256AD",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_05DF6863",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.869198312236287,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_05DF6863",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.902127659574468,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_05DF6863",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.9045643153526971,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_3091D7CA",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9157303370786517,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_3091D7CA",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9540229885057471,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_3091D7CA",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.9597701149425287,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_38C660F3",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9203539823008849,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_38C660F3",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.896551724137931,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_38C660F3",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9292035398230089,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_3C101A15",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.948905109489051,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_3C101A15",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_3C101A15",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.948905109489051,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_8E7ACF39",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_8E7ACF39",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_8E7ACF39",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_A9B6DB49",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9658119658119658,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_A9B6DB49",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9658119658119658,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_A9B6DB49",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9658119658119658,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_AF927455",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.984375,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_AF927455",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_AF927455",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.984375,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_CC2B1065",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `inline.jpg' not found: using draft setting.",
+  "pres": 0.9712643678160919,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_CC2B1065",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `inline.jpg' not found: using draft setting.",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_CC2B1065",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `inline.jpg' not found: using draft setting.",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_EC6A5265",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_EC6A5265",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_EC6A5265",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Average_DBEA1828",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Average_DBEA1828",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Average_DBEA1828",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_05DF6863",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.902127659574468,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_05DF6863",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.902127659574468,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_05DF6863",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 0.9636363636363636,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_3091D7CA",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9540229885057471,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_3091D7CA",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_3091D7CA",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example.jpg' not found: using draft setting.",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_38C660F3",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9203539823008849,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_38C660F3",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9292035398230089,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_38C660F3",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9292035398230089,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_3C101A15",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.3668639053254438,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_3C101A15",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.7685589519650655,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_3C101A15",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.948905109489051,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_8E7ACF39",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_8E7ACF39",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_8E7ACF39",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_A9B6DB49",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9658119658119658,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_A9B6DB49",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9658119658119658,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_A9B6DB49",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9658119658119658,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_AF927455",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.984375,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_AF927455",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_AF927455",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.984375,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_CC2B1065",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `inline.jpg' not found: using draft setting.",
+  "pres": 0.9712643678160919,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_CC2B1065",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `inline.jpg' not found: using draft setting.",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_CC2B1065",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `inline.jpg' not found: using draft setting.",
+  "pres": 0.9712643678160919,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_EC6A5265",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_EC6A5265",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o_Simple_EC6A5265",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_0B08F108",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9843444227005871,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_0B08F108",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_0B08F108",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_12EE36C2",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9960061443932412,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_12EE36C2",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9960061443932412,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_12EE36C2",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9960061443932412,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_2767DA5A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_2767DA5A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_2767DA5A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_36D10FB1",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.7150480256136607,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_36D10FB1",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.7153762268266085,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_36D10FB1",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package media9 Error: Line 21: File `video.mp4' not found.",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_468922C7",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_468922C7",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_468922C7",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_63573A30",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.4872240138923344,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_63573A30",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.44797616091383163,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_63573A30",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.46033744648703095,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_6BFC4E2F",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9963480128893663,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_6BFC4E2F",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9963480128893663,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9963480128893663,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_BC6BCE13",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9035812672176309,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_BC6BCE13",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_BC6BCE13",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_45F720F4",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9258160237388724,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_45F720F4",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9379611915823995,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_45F720F4",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_5670A521",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.22638391627650786,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_5670A521",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.23512747875354106,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_5670A521",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.23512747875354106,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_642CDF1D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9814302647175029,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_642CDF1D",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `image1.jpg' not found: using draft setting.",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_642CDF1D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `image1.jpg' not found: using draft setting.",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_7981DE93",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.5542299349240781,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_7981DE93",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.4766734279918864,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_7981DE93",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.5979955456570156,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_B3AD614A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_468922C7",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9410589410589411,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_7BA509C9",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.5662650602409639,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_7BA509C9",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.5662650602409639,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_7BA509C9",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.4759036144578313,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_B3AD614A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_B3AD614A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_B5AA97AC",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8195488721804511,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_B5AA97AC",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.6190028222013171,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_B5AA97AC",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.6929547844374343,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_CA448641",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_CA448641",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `your_image.jpg' not found: using draft settin",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_CA448641",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `your_image.jpg' not found: using draft settin",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_EB5256AD",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9118708855383308,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_EB5256AD",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9975005680527153,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_EB5256AD",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9786852142696881,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_EDCF9E23",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.5452312730249693,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_EDCF9E23",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.7557755775577558,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_EDCF9E23",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_206BCFE9",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_206BCFE9",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9970559371933267,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_206BCFE9",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_78AFEEEA",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_78AFEEEA",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_78AFEEEA",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_B93995DB",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_B93995DB",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_B93995DB",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `example-figure.png' not found: using draft se",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_D645CB20",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_D645CB20",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_D645CB20",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_DC6D5CDE",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_DC6D5CDE",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_DC6D5CDE",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_07163C33",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Package natbib Error: Bibliography not compatible with author-year citations.",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_07163C33",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_07163C33",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_29E85F2A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_29E85F2A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_29E85F2A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_468922C7",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9410589410589411,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_468922C7",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9410589410589411,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_63573A30",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9896445563951861,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_63573A30",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9896619167365186,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_63573A30",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9835791817422767,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_6BFC4E2F",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_6BFC4E2F",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_9B08936B",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9941834451901566,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_9B08936B",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9941834451901566,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_9B08936B",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9941834451901566,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_BC6BCE13",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9481292517006803,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_BC6BCE13",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9520137103684662,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_BC6BCE13",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9520137103684662,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_C4034915",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_C4034915",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_C4034915",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_5670A521",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.7980769230769231,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_5670A521",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.7980769230769231,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_5670A521",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.7980769230769231,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_642CDF1D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_642CDF1D",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_642CDF1D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_B5AA97AC",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8420356906807667,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_B5AA97AC",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.8420356906807667,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_B5AA97AC",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9435173299101413,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_05DF6863",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_05DF6863",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_05DF6863",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_463547F6",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.725,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_463547F6",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.725,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_463547F6",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.725,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_AF927455",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.23076923076923078,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_AF927455",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.2857142857142857,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_AF927455",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.2857142857142857,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_D031D93F",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_D031D93F",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_D031D93F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_F3C34CC9",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_F3C34CC9",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_F3C34CC9",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_FCF63C1A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_FCF63C1A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_FCF63C1A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_12F18D3F",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9667294413057125,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_12F18D3F",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.9832860296436455,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_12F18D3F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `logo.png' not found: using draft setting.",
+  "pres": 0.9974473516273133,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_563DB24B",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_563DB24B",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_563DB24B",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_6BFC4E2F",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9366096866096866,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_6BFC4E2F",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_CA448641",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_CA448641",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_CA448641",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_7DA62B51",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8486646884272997,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_7DA62B51",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.7681336593317033,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_7DA62B51",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.8165318171878416,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_4BA73970",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.992226148409894,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_4BA73970",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "LaTeX Error: File `image1' not found.",
+  "pres": 0.992226148409894,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_4BA73970",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: File `image1' not found.",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_1DA1F645",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9519230769230769,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_1DA1F645",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_1DA1F645",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9519230769230769,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Hard_EDCF9E23",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.31535695942475606,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Hard_EDCF9E23",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.41742654508611954,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Hard_EDCF9E23",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.30029296875,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_9C26A4E8",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8738738738738738,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_9C26A4E8",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.8738738738738738,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_9C26A4E8",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.8738738738738738,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_AD3376D2",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_AD3376D2",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_AD3376D2",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Simple_73CB0AC7",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.815068493150685,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Simple_73CB0AC7",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.815068493150685,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Simple_73CB0AC7",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.821917808219178,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_A1C48159",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.899803536345776,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_A1C48159",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.899803536345776,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_A1C48159",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9404517453798767,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_60326D16",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_60326D16",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_60326D16",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_CA87F140",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_CA87F140",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_CA87F140",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_DFE25E18",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_DFE25E18",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_DFE25E18",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_BD0AE14C",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_BD0AE14C",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_BD0AE14C",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_A8805A48",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_A8805A48",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_A8805A48",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_EB5256AD",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9161554192229039,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_EB5256AD",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9161554192229039,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_EB5256AD",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9161554192229039,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_2EA676F7",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_2EA676F7",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_2EA676F7",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_4B2FADD0",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_4B2FADD0",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_4B2FADD0",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_9C26A4E8",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9473684210526315,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_9C26A4E8",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9473684210526315,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_9C26A4E8",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9473684210526315,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_7C64AD1A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_7C64AD1A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_7C64AD1A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Average_C4034915",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.7476149176062445,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Average_C4034915",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.747939262472885,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Average_C4034915",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.7476149176062445,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_DFE25E18",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_DFE25E18",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_DFE25E18",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_7C48EB70",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_7C48EB70",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_7C48EB70",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_6586688A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_6586688A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_6586688A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_463547F6",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.6304347826086957,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_463547F6",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.6304347826086957,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_463547F6",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.6304347826086957,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_BA574527",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.926829268292683,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_BA574527",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.926829268292683,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_BA574527",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.926829268292683,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_EDCF9E23",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.9652914210870989,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_EDCF9E23",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.2974607013301088,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_EDCF9E23",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.2808076119749362,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_669E061D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_669E061D",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_669E061D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_5670A521",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9257800666464707,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_5670A521",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9257800666464707,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-Chat_v3_Hard_5670A521",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9257800666464707,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_B82DC40B",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_B82DC40B",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_B82DC40B",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_F81DA5AF",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.6695614415979158,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_F81DA5AF",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.6695614415979158,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_F81DA5AF",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.6695614415979158,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_900C0BFF",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9230769230769231,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_900C0BFF",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9230769230769231,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_900C0BFF",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9230769230769231,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_7C48EB70",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9681978798586572,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_7C48EB70",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9681978798586572,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_7C48EB70",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9681978798586572,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_99235149",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_99235149",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_99235149",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_F767B506",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9806094182825484,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_F767B506",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.976161369193154,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Hard_F767B506",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9941158253329204,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_937FEDC4",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_937FEDC4",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_937FEDC4",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_63573A30",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.987485779294653,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_63573A30",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9891922639362912,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_63573A30",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9891922639362912,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_9C26A4E8",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_9C26A4E8",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_9C26A4E8",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_304FB0BF",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9980645161290322,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_304FB0BF",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9980645161290322,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_304FB0BF",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9980645161290322,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_92B6A240",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.23094688221709006,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_92B6A240",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.13720316622691292,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_92B6A240",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.23094688221709006,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_3C101A15",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_3C101A15",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_3C101A15",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_04BDDF5C",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_04BDDF5C",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_04BDDF5C",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_A1C48159",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.7589743589743589,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_A1C48159",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.7589743589743589,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_A1C48159",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.7589743589743589,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_73F383F8",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_73F383F8",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_73F383F8",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Simple_B88E9D75",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9130434782608695,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Simple_B88E9D75",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.6666666666666666,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Simple_B88E9D75",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.6666666666666666,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_A6C221BD",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9166666666666666,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_A6C221BD",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9166666666666666,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_A6C221BD",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9166666666666666,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_65B7D0A2",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_65B7D0A2",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_65B7D0A2",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_9320BE29",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_9320BE29",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_9320BE29",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_72BF5E73",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.3482142857142857,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_72BF5E73",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.3611111111111111,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_72BF5E73",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.40414507772020725,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_27266646",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_27266646",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_27266646",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_3C101A15",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_3C101A15",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_3C101A15",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_4B2FADD0",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_4B2FADD0",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_4B2FADD0",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_936BFF43",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9759229534510433,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_936BFF43",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9989047097480832,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Hard_936BFF43",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9989047097480832,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_56FEE204",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9791332263242376,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_56FEE204",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_56FEE204",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_3C101A15",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_3C101A15",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_3C101A15",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_937FEDC4",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.925,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_937FEDC4",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.925,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_937FEDC4",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.925,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_92B6A240",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.22910216718266255,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_92B6A240",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.26973684210526316,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_92B6A240",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.20233463035019456,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_AFA632BB",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_AFA632BB",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_AFA632BB",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_47FF305F",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9824016563146998,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_47FF305F",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_47FF305F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `image.jpg' not found: using draft setting.",
+  "pres": 0.9824016563146998,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_72BF5E73",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.5968109339407744,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_72BF5E73",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.5876993166287016,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_72BF5E73",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.589041095890411,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_AFA632BB",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8352490421455939,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_AFA632BB",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_AFA632BB",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9308176100628931,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_75257FE7",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_75257FE7",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_75257FE7",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_6EC66C17",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_6EC66C17",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_6EC66C17",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_A8805A48",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_A8805A48",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_A8805A48",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_8C7BBF38",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8238805970149253,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_8C7BBF38",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.8238805970149253,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_8C7BBF38",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.8238805970149253,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_0D9EC8E1",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9504587155963303,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_0D9EC8E1",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9504587155963303,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_0D9EC8E1",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9504587155963303,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_6EC66C17",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_6EC66C17",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_6EC66C17",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_AD3376D2",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.5232558139534884,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_AD3376D2",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.5376344086021505,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_AD3376D2",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.5764705882352941,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_27266646",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9615384615384616,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_27266646",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9615384615384616,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-chat_v3_Simple_27266646",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9615384615384616,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_669E061D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_669E061D",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_669E061D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_07163C33",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9702797202797203,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_07163C33",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9702797202797203,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_07163C33",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9702797202797203,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Hard_EDCF9E23",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.4961551320628552,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Hard_EDCF9E23",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.5107185731435432,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Hard_EDCF9E23",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Misplaced \\noalign.",
+  "pres": 0.9353435778486517,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_5670A521",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9688826025459689,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_5670A521",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_5670A521",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_4B2FADD0",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_4B2FADD0",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_4B2FADD0",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_AD3376D2",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9801699716713881,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_AD3376D2",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_AD3376D2",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9971671388101983,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_562D5DF9",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_562D5DF9",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_562D5DF9",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_04BDDF5C",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.967741935483871,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_04BDDF5C",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_04BDDF5C",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_A4ECEE25",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_A4ECEE25",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_A4ECEE25",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_669E061D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_669E061D",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_669E061D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_92B6A240",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.26108374384236455,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_92B6A240",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.21686746987951808,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_92B6A240",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.19393939393939394,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_6FF28B86",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9526462395543176,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_6FF28B86",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9606741573033708,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_6FF28B86",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9606741573033708,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_7BE56753",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.7879648027249503,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_7BE56753",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.7973479388872874,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Hard_7BE56753",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.7870711652962858,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_47FF305F",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_47FF305F",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_47FF305F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_A4ECEE25",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_A4ECEE25",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_A4ECEE25",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Average_36D10FB1",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9177538287010777,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Average_36D10FB1",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9268841394825647,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o_Average_36D10FB1",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.4194088120468489,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_40F1D234",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_40F1D234",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_40F1D234",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_47FF305F",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9144460028050491,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_47FF305F",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9144460028050491,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_47FF305F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9662065683008091,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_BA574527",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_BA574527",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_BA574527",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_92B6A240",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.16243654822335024,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_92B6A240",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.17672413793103448,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_92B6A240",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.18932038834951456,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_A8805A48",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_A8805A48",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_A8805A48",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_A8805A48",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_A8805A48",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_A8805A48",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_1DA1F645",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9775112443778111,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_1DA1F645",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9775112443778111,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_1DA1F645",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9775112443778111,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_AF927455",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.125,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_AF927455",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.125,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_AF927455",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.17391304347826086,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_DFE25E18",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_DFE25E18",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_DFE25E18",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_8B41B403",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_8B41B403",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_8B41B403",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_0A9CC44A",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.7076923076923077,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_0A9CC44A",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.8072289156626506,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_GPT-4o-mini_Simple_0A9CC44A",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.813953488372093,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_C62B6C15",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8980392156862745,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_C62B6C15",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.8980392156862745,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Simple_C62B6C15",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.8980392156862745,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_669E061D",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.90625,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_669E061D",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.90625,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_669E061D",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.90625,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_936BFF43",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Illegal unit of measure (pt inserted).",
+  "pres": 0.8757126567844926,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_936BFF43",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9884169884169884,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Hard_936BFF43",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_937FEDC4",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9166666666666666,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_937FEDC4",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9166666666666666,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_937FEDC4",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9166666666666666,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_900C0BFF",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_900C0BFF",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_900C0BFF",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_882FCC09",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9750747756729811,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_882FCC09",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_882FCC09",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.978,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_B82DC40B",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_B82DC40B",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Claude-3.5-Sonnet_Simple_B82DC40B",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_73F383F8",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_73F383F8",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_73F383F8",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_02E25487",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_02E25487",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_02E25487",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_02E25487",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_02E25487",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_02E25487",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_AFA632BB",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_AFA632BB",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_AFA632BB",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_36D10FB1",
+  "arm": "R0_PLAIN",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 0.5009861932938856,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_36D10FB1",
+  "arm": "R1_ERR",
+  "compile": false,
+  "error": "Package pdftex.def Error: File `audio_icon.png' not found: using draft settin",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_36D10FB1",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_B917C485",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.4,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_B917C485",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.38328530259365995,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Grok-2-1212_Simple_B917C485",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.3633879781420765,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_B4F9089B",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_B4F9089B",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Codestral_Simple_B4F9089B",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_373C17CA",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9924633082110274,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_373C17CA",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9940405244338498,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Deepseek-coder_33b_Average_373C17CA",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9924633082110274,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_68EB97F6",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.9521829521829522,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_68EB97F6",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9521829521829522,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Simple_68EB97F6",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9521829521829522,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_900C0BFF",
+  "arm": "R0_PLAIN",
+  "compile": true,
+  "error": "",
+  "pres": 0.8,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_900C0BFF",
+  "arm": "R1_ERR",
+  "compile": true,
+  "error": "",
+  "pres": 0.9230769230769231,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Simple_900C0BFF",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 0.9230769230769231,
+  "tokens": 0,
+  "finish": "stop",
+  "inf": false
+ }
+]

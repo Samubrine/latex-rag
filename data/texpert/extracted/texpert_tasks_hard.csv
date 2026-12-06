@@ -1,0 +1,3245 @@
+id,class,instruction,verified_latex_code,verified_latex_source_llm
+499898CD,Hard,"Generates a complex table with the following specifications: The table should have 10 rows and 3 columns, with the first row as the header. The table should have alternating row colors, with the first row having a light blue background and the second row having a crimson background. The table should have only vertical lines everywhere.  The table should be positioned at the top of the page. The table should use the font ""Calibri"" and the font size should be 11pt. Each and every cell, including the headers must have a citation. Include a custom bibliography with Arxiv articles at the end.","\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{fontspec}
+\usepackage{float}
+
+% Set font to Calibri
+\setmainfont{Calibri}
+
+% Define custom colors
+\definecolor{lightblue}{rgb}{0.8,0.85,1}
+\definecolor{crimson}{rgb}{0.86,0.08,0.24}
+
+% References directly in the document
+\newcommand{\articleOne}{Author A, ""Title A,"" \textit{arXiv preprint arXiv:1234.5678}, 2023}
+\newcommand{\articleTwo}{Author B, ""Title B,"" \textit{arXiv preprint arXiv:2345.6789}, 2023}
+\newcommand{\articleThree}{Author C, ""Title C,"" \textit{arXiv preprint arXiv:3456.7890}, 2023}
+
+\title{Complex Table with Alternating Row Colors}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section*{Complex Table with Citations}
+
+\begin{table}[H] % Position table at the top of the page
+\centering
+\caption{Example of a Complex Table with Alternating Colors and Citations}
+\renewcommand{\arraystretch}{1.5} % Adjust row height
+\begin{tabular}{|>{\centering\arraybackslash}p{3cm}|>{\centering\arraybackslash}p{5cm}|>{\centering\arraybackslash}p{5cm}|}
+\hline
+\rowcolor{lightblue}
+\textbf{Header 1~\cite{article1}} & \textbf{Header 2~\cite{article2}} & \textbf{Header 3~\cite{article3}} \\ \hline
+\rowcolor{crimson}
+Cell 1.1~\cite{article1} & Cell 1.2~\cite{article2} & Cell 1.3~\cite{article3} \\ \hline
+\rowcolor{lightblue}
+Cell 2.1~\cite{article1} & Cell 2.2~\cite{article2} & Cell 2.3~\cite{article3} \\ \hline
+\rowcolor{crimson}
+Cell 3.1~\cite{article1} & Cell 3.2~\cite{article2} & Cell 3.3~\cite{article3} \\ \hline
+\rowcolor{lightblue}
+Cell 4.1~\cite{article1} & Cell 4.2~\cite{article2} & Cell 4.3~\cite{article3} \\ \hline
+\rowcolor{crimson}
+Cell 5.1~\cite{article1} & Cell 5.2~\cite{article2} & Cell 5.3~\cite{article3} \\ \hline
+\rowcolor{lightblue}
+Cell 6.1~\cite{article1} & Cell 6.2~\cite{article2} & Cell 6.3~\cite{article3} \\ \hline
+\rowcolor{crimson}
+Cell 7.1~\cite{article1} & Cell 7.2~\cite{article2} & Cell 7.3~\cite{article3} \\ \hline
+\rowcolor{lightblue}
+Cell 8.1~\cite{article1} & Cell 8.2~\cite{article2} & Cell 8.3~\cite{article3} \\ \hline
+\rowcolor{crimson}
+Cell 9.1~\cite{article1} & Cell 9.2~\cite{article2} & Cell 9.3~\cite{article3} \\ \hline
+\end{tabular}
+\label{tab:complex}
+\end{table}
+
+\section*{References}
+\begin{enumerate}
+    \item \articleOne
+    \item \articleTwo
+    \item \articleThree
+\end{enumerate}
+
+\end{document}",Manual
+FC3CAD6C,Hard,"Design a LaTeX code snippet with alternate headers saying 'Restricted' and 'Confidential' on even and odd pages respectively. Add a complex table in which each and every cell including figures cites a reference. Add these many number of custom book only references in the bibliography by yourself. Make sure to include atleast 6 pages in the document. Also add a couple of appendices, each one containing a table and figure with bold captions for both. Follow best practices in formatting and include all necessary packages.","\documentclass[a4paper,12pt,twoside]{article}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{booktabs}
+\usepackage{datetime}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{appendix}
+
+% Set up dynamic header and footer
+\pagestyle{fancy}
+\fancyhf{}
+
+% Define header styles
+\fancyhead[LE]{\scshape Restricted} % Left header on even pages
+\fancyhead[RO]{\textit{Confidential}} % Right header on odd pages
+
+% Define footer styles
+\fancyfoot[RO]{\thepage} % Page number on odd pages
+\fancyfoot[LE]{\thepage} % Page number on even pages
+
+% Set hyperref colors and properties
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    filecolor=blue,
+    urlcolor=blue
+}
+
+\title{Document Title}
+\date{}
+
+\begin{document}
+\maketitle
+
+% Add content to ensure at least 6 pages
+\section*{Introduction}
+This document demonstrates a LaTeX layout with alternate headers, a complex table with citations, and appendices. The table below integrates references in every cell, including figures.
+
+\section*{Complex Table with Citations}
+\begin{table}[h!]
+\centering
+\caption{Complex Table with Citations in Every Cell}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|p{4cm}|p{5cm}|p{4cm}|}
+\hline
+\textbf{Experiment}\cite{book1} & \textbf{Citations}\cite{book2} & \textbf{Figures with Captions}\cite{book3} \\ \hline
+Test 1\cite{book4} & \cite{book5} & 
+\begin{minipage}{4cm}
+\centering
+\includegraphics[width=3cm]{figure1.png} \\
+\captionsetup{font=small}
+\caption*{\cite{book6}}
+\end{minipage} \\ \hline
+Test 2\cite{book7} & \cite{book8} & 
+\begin{minipage}{4cm}
+\centering
+\includegraphics[width=3cm]{figure2.png} \\
+\captionsetup{font=small}
+\caption*{\cite{book9}}
+\end{minipage} \\ \hline
+
+\end{tabular}
+\end{table}
+
+% Add dummy content to ensure 6 pages
+\newpage
+\section*{Dummy Section 1}
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+\newpage
+\section*{Dummy Section 2}
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+\newpage
+\section*{Dummy Section 3}
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+
+\newpage
+\section*{Dummy Section 4}
+Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+% Appendices
+\newpage
+\begin{appendices}
+\section*{Appendix A}
+\begin{table}[h!]
+\centering
+\caption{\textbf{Table in Appendix A}}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|p{4cm}|p{4cm}|}
+\hline
+\textbf{Column 1} & \textbf{Column 2} \\ \hline
+Data 1 & Data 2 \\ \hline
+Data 3 & Data 4 \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=5cm]{figure4.png}
+\captionsetup{font=bf}
+\caption{\textbf{Figure in Appendix A}}
+\end{figure}
+
+\section*{Appendix B}
+\begin{table}[h!]
+\centering
+\caption{\textbf{Table in Appendix B}}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|p{4cm}|p{4cm}|}
+\hline
+\textbf{Column 1} & \textbf{Column 2} \\ \hline
+Data 5 & Data 6 \\ \hline
+Data 7 & Data 8 \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=5cm]{figure5.png}
+\captionsetup{font=bf}
+\caption{\textbf{Figure in Appendix B}}
+\end{figure}
+\end{appendices}
+
+% Bibliography
+\newpage
+\begin{thebibliography}{99}
+\bibitem{book1} Author 1, \textit{Title of Book 1}, Publisher, Year.
+\bibitem{book2} Author 2, \textit{Title of Book 2}, Publisher, Year.
+\bibitem{book3} Author 3, \textit{Title of Book 3}, Publisher, Year.
+\bibitem{book4} Author 4, \textit{Title of Book 4}, Publisher, Year.
+\bibitem{book5} Author 5, \textit{Title of Book 5}, Publisher, Year.
+\bibitem{book6} Author 6, \textit{Title of Book 6}, Publisher, Year.
+\bibitem{book7} Author 7, \textit{Title of Book 6}, Publisher, Year.
+\bibitem{book8} Author 8, \textit{Title of Book 6}, Publisher, Year.
+\bibitem{book9} Author 9, \textit{Title of Book 6}, Publisher, Year.
+\end{thebibliography}
+
+\end{document}",Manual
+C98A3830,Hard,"Design a LaTeX subsection featuring multi-row tables with cross-references to a composite figure panel below. The first table must display nested lists within its cells, where the second-level list items include inline equations, citations, and hyperlinks. The composite figure panel should feature subfigures arranged in an  grid, with captions cross-referencing both tables. Footnotes must be included in both the figure captions and table footers, synchronized to references within the main text.","\documentclass[a4paper,12pt]{article}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{multirow}
+\usepackage{footmisc}
+
+% Set up hyperref properties
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    filecolor=blue,
+    urlcolor=blue
+}
+
+\title{Document Title}
+\date{}
+
+\begin{document}
+\maketitle
+
+\subsection*{Multi-Row Tables and Composite Figure Panel}
+
+This subsection features multi-row tables with nested lists, inline equations, citations, and hyperlinks. Below the tables is a composite figure panel with subfigures arranged in a grid, captions cross-referencing the tables, and synchronized footnotes.
+
+\begin{table}[h!]
+\centering
+\caption{Table with Nested Lists and Inline Elements}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|p{5cm}|p{5cm}|}
+\hline
+\textbf{Column 1} & \textbf{Column 2} \\ \hline
+\begin{itemize}
+    \item First-level item
+    \begin{itemize}
+        \item Second-level item with equation: \(E = mc^2\)
+        \item Second-level item with citation: \cite{reference1}
+        \item Second-level item with hyperlink: \href{https://example.com}{Example}
+    \end{itemize}
+\end{itemize} & 
+\begin{itemize}
+    \item First-level item
+    \begin{itemize}
+        \item Second-level item with equation: \(F = ma\)
+        \item Second-level item with citation: \cite{reference2}
+        \item Second-level item with hyperlink: \href{https://example.org}{Example}
+    \end{itemize}
+\end{itemize} \\ \hline
+\end{tabular}
+\footnote{Footnote for Table 1, referenced in the main text.}
+\end{table}
+
+\begin{table}[h!]
+\centering
+\caption{Second Table with Cross-References}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|p{5cm}|p{5cm}|}
+\hline
+\textbf{Column 1} & \textbf{Column 2} \\ \hline
+Cross-reference to Table 1 & Cross-reference to Figure \ref{fig:composite} \\ \hline
+\end{tabular}
+\footnote{Footnote for Table 2, synchronized with the main text.}
+\end{table}
+
+\begin{figure}[h!]
+\centering
+\begin{subfigure}{0.45\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure1.png}
+\caption{Subfigure 1, referencing Table 1}
+\label{fig:sub1}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.45\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure2.png}
+\caption{Subfigure 2, referencing Table 2}
+\label{fig:sub2}
+\end{subfigure}
+\caption{Composite Figure Panel with Subfigures}
+\label{fig:composite}
+\footnote{Footnote for the composite figure, synchronized with the main text.}
+\end{figure}
+
+\noindent Detailed references and bibliographic data are provided below.
+
+\begin{thebibliography}{99}
+\bibitem{reference1} Author 1, Title of Work, Journal/Publisher, Year.
+\bibitem{reference2} Author 2, Title of Work, Journal/Publisher, Year.
+\end{thebibliography}
+
+\end{document}",Manual
+1D3ECE2D,Hard,"Your task is to build a document that starts with no title page and title, but includes an abstract, keywords and a list of equations. The content should have a section with a series of mathematical equations involving integrals, fractions, and limits. Then, create a table which must display nested lists within its cells, where the second-level list items include inline equations, citations, and hyperlinks. Finally, include subfigures in a 2x1 grid with bold and underlined captions. Add citations with the use of a custom bibliography style.","\documentclass[a4paper,12pt]{article}
+\usepackage{amsmath} % For mathematical equations
+\usepackage{graphicx} % For including figures
+\usepackage{array} % For table formatting
+\usepackage{caption} % For customizing captions
+\usepackage{subcaption} % For subfigures
+\usepackage{hyperref} % For hyperlinks
+\usepackage{natbib} % For custom bibliography style
+
+% Custom bibliography style
+\bibliographystyle{plainnat}
+
+% Begin document
+\begin{document}
+
+% Abstract and Keywords
+\begin{abstract}
+This document presents a series of mathematical equations involving integrals, fractions, and limits. It also includes a table with nested lists containing inline equations, citations, and hyperlinks. Finally, subfigures are arranged in a 2x1 grid with bold and underlined captions.
+\end{abstract}
+
+\noindent \textbf{Keywords:} Equations, Integrals, Limits, Nested Lists, Subfigures
+
+% List of Equations
+\section*{List of Equations}
+\begin{itemize}
+    \item Equation 1: Integral of a function
+    \item Equation 2: Fraction with limits
+    \item Equation 3: Combined integral and limit
+\end{itemize}
+
+% Section with Mathematical Equations
+\section{Mathematical Equations}
+This section presents a series of mathematical equations.
+
+\begin{equation}
+\int_{0}^{\infty} e^{-x^2} \, dx = \frac{\sqrt{\pi}}{2}
+\end{equation}
+
+\begin{equation}
+\lim_{n \to \infty} \left(1 + \frac{1}{n}\right)^n = e
+\end{equation}
+
+\begin{equation}
+\frac{d}{dx} \int_{a}^{x} f(t) \, dt = f(x)
+\end{equation}
+
+% Table with Nested Lists
+\section{Table with Nested Lists}
+\begin{table}[h!]
+\centering
+\caption{Nested Lists with Inline Equations, Citations, and Hyperlinks}
+\begin{tabular}{|p{5cm}|p{5cm}|}
+\hline
+\textbf{Col 1} & \textbf{Col 2} \\ \hline
+Item 1 & 
+\begin{itemize}
+    \item Inline equation: \( E = mc^2 \)
+    \begin{itemize}
+        \item Citation: \cite{reference2}
+        \item Hyperlink: \url{https://www.example.com} 
+    \end{itemize}
+    
+\end{itemize} \\ \hline
+Item 2 & 
+\begin{itemize}
+    \item Inline equation: \( \int_{a}^{b} f(x) \, dx \)
+        \begin{itemize}
+        \item Citation: \cite{reference1}
+        \item Hyperlink: \url{https://www.example.com} 
+    \end{itemize}
+\end{itemize} \\ \hline
+\end{tabular}
+\end{table}
+
+% Subfigures in a 2x1 Grid
+\section{Subfigures}
+\begin{figure}[h!]
+\centering
+\begin{subfigure}{0.45\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure1.png}
+\caption*{\textbf{\underline{Figure 1: Caption for Subfigure 1}}}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.45\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figure2.png}
+\caption*{\textbf{\underline{Figure 2: Caption for Subfigure 2}}}
+\end{subfigure}
+\caption{Bold and Underlined Captions for Subfigures}
+\end{figure}
+
+% Bibliography
+\section*{References}
+\bibitem{reference1} Author 1, Title of Work, Journal/Publisher, Year.
+\bibitem{reference2} Author 2, Title of Work, Journal/Publisher, Year.
+
+\end{document}",Manual
+D4F4A8D8,Hard,"Design a equation environment where equations are in subsections. Also, include headers and footers where headers show the current section and equation count, and footers display the page number alongside a small numbered coeeficient representing the complexity or importance of equations on that page.","\documentclass[10pt]{article}
+\usepackage{amsmath} % For equations
+\usepackage{ocgx2} % For toggle mechanism
+\usepackage{fancyhdr} % For headers and footers
+\usepackage{lastpage} % For total page count
+\usepackage{lipsum} % For sample text
+
+% Page setup
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\leftmark} % Current section
+\fancyhead[R]{Equation Count: \theequation} % Equation count
+\fancyfoot[C]{\thepage\ / \pageref{LastPage} \quad (Complexity: \thefootcoeff)} % Page number and complexity coefficient
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Custom footer coefficient
+\newcounter{footcoeff}
+\setcounter{footcoeff}{1} % Default complexity coefficient
+
+% Toggle mechanism for equations
+\newcommand{\toggleq}[1]{%
+  \begin{ocg}{Equation Layer \theequation}{eq\theequation}{1}
+    #1
+  \end{ocg}%
+  \stepcounter{equation}%
+}
+
+\begin{document}
+
+\section{Introduction}
+\lipsum[1] % Sample text
+
+% Equations with toggle mechanism
+\subsection{Equations}
+\begin{itemize}
+  \item \textbf{Equation 1:} \toggleq{$E = mc^2$}
+  \item \textbf{Equation 2:} \toggleq{$F = ma$}
+  \item \textbf{Equation 3:} \toggleq{$V = IR$}
+\end{itemize}
+
+% Change complexity coefficient for this page
+\setcounter{footcoeff}{3} % Set complexity coefficient for this page
+
+\section{Advanced Concepts}
+\lipsum[2] % Sample text
+
+% More equations
+\subsection{Equations}
+\begin{itemize}
+  \item \textbf{Equation 4:} \toggleq{$\nabla \cdot \mathbf{E} = \frac{\rho}{\epsilon_0}$}
+  \item \textbf{Equation 5:} \toggleq{$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0 \epsilon_0 \frac{\partial \mathbf{E}}{\partial t}$}
+\end{itemize}
+
+% Change complexity coefficient for this page
+\setcounter{footcoeff}{5} % Set complexity coefficient for this page
+
+\end{document}",Manual
+5670A521,Hard,"Design a section for a scientific document featuring a table that extends across multiple pages. The section should open with a prominently formatted title that switches styles—such as italics for odd pages and bold for even pages—to create visual distinction. Inside the section, construct a table where every cell includes either bulleted or numbered lists. Enhance the table’s readability by applying alternating colors to rows and columns, and emphasize rows containing 'critical' data by enclosing them with thick borders. This approach ensures clarity while maintaining a structured and visually engaging layout.","\documentclass[12pt]{article}
+\usepackage[table,xcdraw]{xcolor}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{geometry}
+\usepackage{lipsum} % For dummy text
+
+% Page setup
+\geometry{a4paper, margin=1in}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\textit{\leftmark}} % Italics on even pages
+\fancyhead[RO]{\textbf{\leftmark}} % Bold on odd pages
+\fancyfoot[C]{\thepage}
+
+% Custom colors for alternating rows and columns
+\definecolor{rowcolor1}{RGB}{230, 230, 230}
+\definecolor{rowcolor2}{RGB}{255, 255, 255}
+\definecolor{colcolor1}{RGB}{240, 240, 255}
+\definecolor{colcolor2}{RGB}{255, 240, 240}
+\definecolor{criticalcolor}{RGB}{255, 200, 200}
+
+% Section title
+\title{\textbf{\textit{Scientific Document: Table Section}}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section*{Prominently Styled Section Title}
+\addcontentsline{toc}{section}{Prominently Styled Section Title}
+
+% Table spanning multiple pages
+\begin{longtable}{|>{\columncolor{colcolor1}}p{3cm}|>{\columncolor{colcolor2}}p{3cm}|>{\columncolor{colcolor1}}p{3cm}|>{\columncolor{colcolor2}}p{3cm}|}
+\hline
+\rowcolor{rowcolor1}
+\textbf{Column 1} & \textbf{Column 2} & \textbf{Column 3} & \textbf{Column 4} \\
+\hline
+\endfirsthead
+
+\hline
+\rowcolor{rowcolor1}
+\textbf{Column 1} & \textbf{Column 2} & \textbf{Column 3} & \textbf{Column 4} \\
+\hline
+\endhead
+
+\hline
+\endfoot
+
+% Table content with alternating row colors and bulleted/numbered lists
+\rowcolor{rowcolor2}
+\begin{itemize}[leftmargin=*]
+    \item Item 1
+    \item Item 2
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number 1
+    \item Number 2
+\end{enumerate} &
+\begin{itemize}[leftmargin=*]
+    \item Item A
+    \item Item B
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number A
+    \item Number B
+\end{enumerate} \\
+\hline
+
+\rowcolor{rowcolor1}
+\begin{itemize}[leftmargin=*]
+    \item Item 3
+    \item Item 4
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number 3
+    \item Number 4
+\end{enumerate} &
+\begin{itemize}[leftmargin=*]
+    \item Item C
+    \item Item D
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number C
+    \item Number D
+\end{enumerate} \\
+\hline
+
+% Critical row with thick borders and special color
+\rowcolor{criticalcolor}
+\multicolumn{4}{|c|}{\textbf{Critical Data}} \\
+\hline
+\rowcolor{criticalcolor}
+\begin{itemize}[leftmargin=*]
+    \item Critical Item 1
+    \item Critical Item 2
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Critical Number 1
+    \item Critical Number 2
+\end{enumerate} &
+\begin{itemize}[leftmargin=*]
+    \item Critical Item A
+    \item Critical Item B
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Critical Number A
+    \item Critical Number B
+\end{enumerate} \\
+\hline
+
+\rowcolor{rowcolor2}
+\begin{itemize}[leftmargin=*]
+    \item Item 5
+    \item Item 6
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number 5
+    \item Number 6
+\end{enumerate} &
+\begin{itemize}[leftmargin=*]
+    \item Item E
+    \item Item F
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number E
+    \item Number F
+\end{enumerate} \\
+\hline
+
+\rowcolor{rowcolor1}
+\begin{itemize}[leftmargin=*]
+    \item Item 7
+    \item Item 8
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number 7
+    \item Number 8
+\end{enumerate} &
+\begin{itemize}[leftmargin=*]
+    \item Item G
+    \item Item H
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number G
+    \item Number H
+\end{enumerate} \\
+\hline
+\end{longtable}
+
+\end{document}",Manual
+163F2DD9,Hard,"Design a table that combines scientific data with inline equations, references to figures, and custom cell formatting. The table must contain three columns: the first for experiment IDs, the second for descriptions with inline equations, and the third for data values that use color-coded backgrounds based on their own values. At the bottom of the table, include a row that calculates the average of the numerical values in the last column, formatted as bold and centered text.","\documentclass[a4paper,12pt]{article}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{hyperref}
+\usepackage{xfp} % For \fpeval for dynamic calculations
+
+% Define custom colors for cell backgrounds
+\definecolor{lightgreen}{rgb}{0.8, 1, 0.8}
+\definecolor{lightyellow}{rgb}{1, 1, 0.8}
+\definecolor{lightred}{rgb}{1, 0.8, 0.8}
+
+% Function to determine cell color based on value
+\newcommand{\customcellcolor}[1]{%
+    \ifdim #1pt < 30pt \cellcolor{lightred}%
+    \else \ifdim #1pt < 60pt \cellcolor{lightyellow}%
+    \else \cellcolor{lightgreen}%
+    \fi\fi
+    #1%
+}
+
+% Set up hyperref properties
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    filecolor=blue,
+    urlcolor=blue
+}
+
+\begin{document}
+
+\section*{Scientific Data Table with Inline Equations and Custom Formatting}
+
+\begin{table}[h!]
+\centering
+\caption{Scientific Data with Inline Equations, Figure References, and Color-Coded Values}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|c|p{6cm}|c|}
+\hline
+\textbf{Experiment ID} & \textbf{Description with Inline Equations} & \textbf{Data Value} \\ \hline
+1 & Experiment 1: \( E = mc^2 \). See Figure \ref{fig:example1} & \customcellcolor{45} \\ \hline
+2 & Experiment 2: \( F = ma \). See Figure \ref{fig:example2} & \customcellcolor{75} \\ \hline
+3 & Experiment 3: \( \int_{a}^{b} f(x) \, dx \). See Figure \ref{fig:example3} & \customcellcolor{25} \\ \hline
+4 & Experiment 4: \( \frac{\partial f}{\partial x} \). See Figure \ref{fig:example4} & \customcellcolor{65} \\ \hline
+\multicolumn{2}{|r|}{\textbf{Average}} & \textbf{\customcellcolor{\fpeval{(45+75+25+65)/4}}} \\ \hline
+\end{tabular}
+\end{table}
+
+\noindent The table above combines scientific data with inline equations, figure references, and custom cell formatting. The average of the numerical values in the last column is calculated and displayed in bold, centered text.
+
+% Placeholder figure labels for referencing
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.3\textwidth]{example1.png}
+\caption{Example Figure 1}
+\label{fig:example1}
+\end{figure}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.3\textwidth]{example2.png}
+\caption{Example Figure 2}
+\label{fig:example2}
+\end{figure}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.3\textwidth]{example3.png}
+\caption{Example Figure 3}
+\label{fig:example3}
+\end{figure}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.3\textwidth]{example4.png}
+\caption{Example Figure 4}
+\label{fig:example4}
+\end{figure}
+
+\end{document}",Manual
+4B4A7659,Hard,"Create LaTeX code for a document section titled ""Advanced Statistical Modeling"" that showcases statistical concepts with correct formatting. The section should begin with a centered, bold title spanning both columns if the document uses two columns, or centered if it is a single column document. The content should be divided into distinct subsections, each with a specific formatting style. Make sure to include a figure in each subsection.","\documentclass[twocolumn]{article}
+\usepackage{graphicx} % For including figures
+\usepackage{lipsum}   % For placeholder text
+\usepackage{amsmath}  % For mathematical formatting
+\usepackage{titlesec} % For custom subsection formatting
+\usepackage{fontspec} % For custom fonts (optional)
+
+\title{Advanced Statistical Modeling}
+\author{Your Name}
+\date{\today}
+
+% Customize subsection formatting
+\titleformat{\subsection}
+  {\normalfont\large\bfseries\itshape} % Format: large, bold, italic
+  {\thesubsection}{1em}{}              % Label and spacing
+
+\begin{document}
+
+\maketitle
+
+% Main section title spanning both columns
+\twocolumn[
+  \begin{@twocolumnfalse}
+    \begin{center}
+      {\bfseries\Huge Advanced Statistical Modeling} % Bold and large title
+    \end{center}
+    \vspace{1em} % Add some vertical space
+  \end{@twocolumnfalse}
+]
+
+% First subsection
+\subsection{Linear Regression}
+Linear regression is a fundamental statistical method used to model the relationship between a dependent variable and one or more independent variables. The goal is to find the best-fitting straight line through the data points.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\linewidth]{linear_regression.png} % Replace with your figure file
+    \caption{An example of linear regression.}
+    \label{fig:linear_regression}
+\end{figure}
+
+\lipsum[1] % Placeholder text
+
+% Second subsection
+\subsection{Logistic Regression}
+Logistic regression is used for binary classification problems. It models the probability of a binary outcome based on one or more predictor variables.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\linewidth]{logistic_regression.png} % Replace with your figure file
+    \caption{An example of logistic regression.}
+    \label{fig:logistic_regression}
+\end{figure}
+
+\lipsum[2] % Placeholder text
+
+% Third subsection
+\subsection{Bayesian Inference}
+Bayesian inference is a method of statistical inference that updates the probability for a hypothesis as more evidence or information becomes available.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\linewidth]{bayesian_inference.png} % Replace with your figure file
+    \caption{An example of Bayesian inference.}
+    \label{fig:bayesian_inference}
+\end{figure}
+
+\lipsum[3] % Placeholder text
+
+\end{document}",Manual
+FEF4CC49,Hard,"Generate a LaTeX code snippet that uses letter size. Then, add alternate headers saying 'Restricted' and 'Confidential' on odd and even pages respectively. The footers should have page numbers aligned to left and right on alternate pages. Make sure to include atleast 4 pages in the document. End with a table in the appendix.","\documentclass[letterpaper,12pt,twoside]{article}
+\usepackage{fancyhdr}
+\usepackage{lipsum} % For dummy text
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{booktabs}
+
+% Set up dynamic header and footer
+\pagestyle{fancy}
+\fancyhf{} % Clear default header and footer
+
+% Define headers
+\fancyhead[RO]{\textbf{Restricted}} % Right header on odd pages
+\fancyhead[LE]{\textbf{Confidential}} % Left header on even pages
+
+% Define footers
+\fancyfoot[RO]{\thepage} % Page number on right for odd pages
+\fancyfoot[LE]{\thepage} % Page number on left for even pages
+
+\title{Sample Document}
+\date{}
+
+\begin{document}
+\maketitle
+
+% Add content to create at least 4 pages
+\section*{Introduction}
+\lipsum[1-3] % Dummy text for content
+
+\section*{Methodology}
+\lipsum[4-6] % Dummy text for content
+
+\section*{Results}
+\lipsum[7-9] % Dummy text for content
+
+\section*{Discussion}
+\lipsum[10-12] % Dummy text for content
+
+% Appendix with a table
+\appendix
+\section*{Appendix}
+\begin{table}[h!]
+\centering
+\caption{Sample Table in Appendix}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|p{4cm}|p{4cm}|}
+\hline
+\textbf{Column 1} & \textbf{Column 2} \\ \hline
+Data 1 & Data A \\ \hline
+Data 2 & Data B \\ \hline
+Data 3 & Data C \\ \hline
+\end{tabular}
+\end{table}
+
+\end{document}",Manual
+B5AA97AC,Hard,"Design a scientific document with a table of contents, figures list, and tables list. Insert a three-column table with headers and centered content, ensuring the text in each row is alternatingly is bold and italic. Include a page break, then add a pie chart. The pie chart should be based on values from the above table's first column only!","\documentclass[a4paper,12pt]{article}
+\usepackage{graphicx} % For including images and charts
+\usepackage{array} % For table formatting
+\usepackage{booktabs} % For better table lines
+\usepackage{geometry} % For better page layout
+\usepackage{fancyhdr} % For headers and footers
+\usepackage{lastpage} % For total page count
+\usepackage{hyperref} % For clickable links in the table of contents
+\usepackage{pgf-pie} % For creating pie charts
+\usepackage{etoolbox} % For conditional logic in tables
+
+% Set up hyperref properties
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    filecolor=blue,
+    urlcolor=blue
+}
+
+% Page style for headers and footers
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\leftmark} % Section name in the header
+\fancyfoot[C]{\thepage\ of \pageref{LastPage}} % Page number in the footer
+
+\title{Scientific Document}
+\author{Author Name}
+\date{\today}
+
+% Define a counter for alternating row styles
+\newcounter{tablerow}
+\setcounter{tablerow}{0}
+
+% Command to alternate bold and italic styles
+\newcommand{\rowstyle}[1]{\ifodd\value{tablerow}\textbf{#1}\else\textit{#1}\fi\stepcounter{tablerow}}
+
+\begin{document}
+
+\maketitle
+
+% Table of Contents, List of Figures, and List of Tables
+\tableofcontents
+\listoffigures
+\listoftables
+
+\newpage
+
+% Three-column table with alternating bold and italic text for all columns
+\section{Data Table}
+\begin{table}[h!]
+    \centering
+    \caption{Three-Column Table with Alternating Text Styles}
+    \label{tab:data}
+    \begin{tabular}{|c|c|c|}
+        \hline
+        \textbf{Column 1} & \textbf{Column 2} & \textbf{Column 3} \\ \hline
+        \rowstyle{10} & \rowstyle{A} & \rowstyle{X} \\ \hline
+        \rowstyle{20} & \rowstyle{B} & \rowstyle{Y} \\ \hline
+        \rowstyle{30} & \rowstyle{C} & \rowstyle{Z} \\ \hline
+        \rowstyle{40} & \rowstyle{D} & \rowstyle{W} \\ \hline
+    \end{tabular}
+\end{table}
+
+% Page break
+\newpage
+
+% Pie chart based on the first column of the table
+\section{Pie Chart}
+\begin{figure}[h!]
+    \centering
+    \begin{tikzpicture}
+        \pie[text=legend]{
+            10/10,
+            20/20,
+            30/30,
+            40/40
+        }
+    \end{tikzpicture}
+    \caption{Pie Chart Based on Column 1 of the Table}
+    \label{fig:piechart}
+\end{figure}
+
+\end{document}",Manual
+1D87854C,Hard,"Develop a sophisticated scientific figure that brings together multiple individual figures, each styled distinctly and cross-referenced, all organized within a cohesive grid layout. Add footnotes that point to each figure. Include a table that connects to these figures and ties them to specific subsections in the methodology. Below the table, insert an equation with a label. Maintain consistent spacing between the sub-figures to ensure a clean and organized appearance. Each figure should be referenced in the document text, with figure numbers dynamically updating if any figures are added or removed. Utilize external packages for styling and managing figures, one for handling tables, and another for creating interactive, clickable references within the captions.","\documentclass{article}
+\usepackage{graphicx} % For managing images
+\usepackage{subcaption} % For creating subfigures
+\usepackage{caption} % For customizing captions
+\usepackage{tikz} % For plotting graphs and drawing
+\usepackage{hyperref} % For hyperlinks and cross-references
+\usepackage{geometry} % For page layout control
+\usepackage{longtable} % For long tables and references
+\geometry{a4paper, margin=1in} % Set page margins
+
+\begin{document}
+
+\begin{figure}[h]
+    \centering
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{chart1.jpg}
+        \caption[Sub-figure 1]{This is the first sub-figure. It shows the trend of data over time. Note how the data fluctuates significantly. \textit{See Equation~\ref{eqn:example} for detailed description of the model.}}
+        \label{fig:sub1}
+    \end{minipage} \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{graph1.png}
+        \caption[Sub-figure 2]{This graph represents the data points in a scatter plot. Each point is color-coded based on a third variable. \textit{See Section~\ref{sec:method} for the methodology used.}}
+        \label{fig:sub2}
+    \end{minipage}
+
+    \vskip 0.5cm
+
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{chart2.png}
+        \caption[Sub-figure 3]{This bar chart compares the performance of different test groups. The bars are labeled according to test conditions. The full description is explained in Section~\ref{sec:comparison}.}
+        \label{fig:sub3}
+    \end{minipage} \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{image1.jpg}
+        \caption[Sub-figure 4]{An image of the experimental setup. Details of this setup can be found in the method section. A detailed breakdown of the equipment used is available in the supplementary material.}
+        \label{fig:sub4}
+    \end{minipage}
+    \vskip 0.5cm
+
+    \footnote{}{This figure showcases various experimental results, including statistical analysis and visual data presentation. Each sub-figure highlights different aspects of the experiment, such as data trends, statistical differences, and experimental setup. Refer to the following figures for more detailed visual breakdowns: Figure~\ref{fig:sub1}, Figure~\ref{fig:sub2}, and Figure~\ref{fig:sub3}.}
+    \label{fig:main}
+\end{figure}
+
+\begin{longtable}{|c|l|r|}
+    \caption{List of Figures in this Section} \\
+    \hline
+    \textbf{Figure Number} & \textbf{Description} & \textbf{Reference} \\
+    \hline
+    \endfirsthead
+    \hline
+    \textbf{Figure Number} & \textbf{Description} & \textbf{Reference} \\
+    \hline
+    \endhead
+    \hline
+    \ref{fig:sub1} & Data Trend Over Time & Section~\ref{sec:data} \\
+    \hline
+    \ref{fig:sub2} & Scatter Plot of Experimental Results & Section~\ref{sec:scatter} \\
+    \hline
+    \ref{fig:sub3} & Comparison of Test Groups & Section~\ref{sec:comparison} \\
+    \hline
+    \ref{fig:sub4} & Experimental Setup Image & Section~\ref{sec:setup} \\
+    \hline
+\end{longtable}
+
+\begin{equation}
+    y = mx + b
+    \label{eqn:example}
+\end{equation}
+
+\section{Methodology} \label{sec:method}
+This section discusses the methodology used in conducting the experiments...
+\subsection{Subsection 1 - Data}\label{sec:data}
+...
+\subsection{Subsection 2 - Scatter}\label{sec:scatter}
+...
+\subsection{Subsection 3 - Comparison}\label{sec:comparison}
+...
+\subsection{Subsection 4 - Setup}\label{sec:setup}
+...
+
+\section{Comparison of Test Results} \label{sec:test}
+This section presents the detailed comparison between the different test conditions...
+
+\end{document}",Manual
+F5AA57C3,Hard,"Create a technical report with a custom title page, table of contents, list of figures and an appendix. The footer alternates between centered page numbers on odd pages and a custom text block (""Confidential: Do Not Distribute"") on even pages. The core of the document should consist of a 2x2 grid containing figures. Every figure must include a bolded caption that contains nested citations, and at least one caption should include a hyperlink to a later section.","\documentclass[a4paper,12pt]{report}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{hyperref}
+\usepackage{geometry}
+\usepackage{multirow}
+\usepackage{datetime}
+
+% Set up dynamic footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[CO]{\centering \thepage} % Centered page number on odd pages
+\fancyfoot[CE]{\centering Confidential: Do Not Distribute} % Custom text on even pages
+
+% Set hyperref properties
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    filecolor=blue,
+    urlcolor=blue
+}
+
+% Custom title page
+\title{
+    \vspace{2cm}
+    \textbf{Technical Report} \\
+    \vspace{0.5cm}
+    \large{A Comprehensive Analysis}
+}
+\author{
+    Author Name \\
+    \vspace{0.2cm}
+    \textit{Organization Name}
+}
+\date{\today}
+
+\begin{document}
+
+% Title page
+\maketitle
+\thispagestyle{empty} % Remove footer from title page
+
+% Table of Contents
+\tableofcontents
+\newpage
+
+% List of Figures
+\listoffigures
+\newpage
+
+% Core content: 2x2 grid of figures
+\section{Core Content}
+\begin{figure}[h!]
+    \centering
+    \begin{tabular}{cc}
+        \includegraphics[width=0.4\textwidth]{figure1.png} &
+        \includegraphics[width=0.4\textwidth]{figure2.png} \\
+        \parbox{0.4\textwidth}{\centering\textbf{Figure 1: \cite{ref1} and \cite{ref2} \\ (a) Nested citation 1; (b) Nested citation 2}} &
+        \parbox{0.4\textwidth}{\centering\textbf{Figure 2: \cite{ref3} \\ (a) Nested citation 3; (b) \hyperlink{sec:appendix}{Link to Appendix}}} \\
+        \includegraphics[width=0.4\textwidth]{figure3.png} &
+        \includegraphics[width=0.4\textwidth]{figure4.png} \\
+        \parbox{0.4\textwidth}{\centering\textbf{Figure 3: \cite{ref4} \\ (a) Nested citation 4; (b) Nested citation 5}} &
+        \parbox{0.4\textwidth}{\centering\textbf{Figure 4: \cite{ref5} \\ (a) Nested citation 6; (b) Nested citation 7}} \\
+    \end{tabular}
+\end{figure}
+
+% Appendix
+\newpage
+\section*{Appendix}
+\label{sec:appendix}
+\addcontentsline{toc}{section}{Appendix}
+This section contains additional information and supplementary data.
+
+% Bibliography
+\newpage
+\begin{thebibliography}{99}
+    \bibitem{ref1} Author 1, Title of Work, Journal/Publisher, Year.
+    \bibitem{ref2} Author 2, Title of Work, Journal/Publisher, Year.
+    \bibitem{ref3} Author 3, Title of Work, Journal/Publisher, Year.
+    \bibitem{ref4} Author 4, Title of Work, Journal/Publisher, Year.
+    \bibitem{ref5} Author 5, Title of Work, Journal/Publisher, Year.
+\end{thebibliography}
+
+\end{document}",Manual
+1B1640C3,Hard,"Create LaTeX code that typesets a two-column document section showcasing diverse mathematical concepts. The section should begin with a centered, bold title spanning both columns: ""Mathematical Explorations"". Below this title, the content should be divided into two columns. The left column should present a complex multi-line equation involving integrals, limits, summations, fractions, and trigonometric functions, all within a numbered equation environment. This equation should be preceded by a short paragraph explaining its context. In the right column, display a table with cells including fractions, square roots, and Greek letters. Below the matrix, include a short explanation of its significance. Ensure proper handling of Unicode characters and provide a mechanism to include a small, captioned image (of a fractal) within the left column, either above or below the equation, ensuring it doesn't disrupt the flow of the text. The image caption should be in a smaller font size than the main text.","\documentclass[twocolumn]{article}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{unicode-math}
+\usepackage{geometry}
+
+\geometry{a4paper, margin=1in}
+
+\title{\textbf{\Large Mathematical Explorations}}
+\date{}
+
+\begin{document}
+
+\twocolumn[
+\begin{@twocolumnfalse}
+\begin{center}
+\textbf{\Large Mathematical Explorations}
+\end{center}
+\vspace{1em}
+\end{@twocolumnfalse}
+]
+
+% Left column
+\noindent
+\textbf{Context of the Equation:}  
+In this section, we explore a complex equation involving integrals, limits, summations, fractions, and trigonometric functions. The equation represents the Fourier transform of a damped harmonic oscillator, which is widely used in signal processing and physics.
+
+\begin{equation}
+\mathcal{F}(\omega) = \lim_{T \to \infty} \int_{-T}^{T} e^{-i\omega t} \left( \sum_{n=0}^{\infty} \frac{(-1)^n}{(2n)!} \left( \frac{t}{\tau} \right)^{2n} \right) \cos(\omega_0 t) \, dt
+\label{eq:fourier}
+\end{equation}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.8\linewidth]{fractal.png}
+\captionsetup{font=small}
+\caption{A visually captivating fractal image, illustrating the complexity and beauty of mathematical patterns.}
+\label{fig:fractal}
+\end{figure}
+
+% Right column
+\noindent
+\textbf{Mathematical Table:}  
+The following table showcases various mathematical expressions involving fractions, square roots, and Greek letters:
+
+\renewcommand{\arraystretch}{1.5}
+\begin{center}
+\begin{tabular}{|c|c|}
+\hline
+$\frac{1}{2}$ & $\sqrt{2}$ \\
+\hline
+$\alpha + \beta$ & $\frac{\pi}{4}$ \\
+\hline
+$\gamma \cdot \delta$ & $\sqrt{\frac{3}{2}}$ \\
+\hline
+$\sum_{k=1}^{n} k^2$ & $\frac{\sqrt{5} - 1}{2}$ \\
+\hline
+\end{tabular}
+\end{center}
+
+\noindent
+This table highlights the interplay between different mathematical concepts, such as fractions, roots, and Greek symbols, which are fundamental in various fields of science and engineering.
+
+\end{document}",Manual
+A6F96BAB,Hard,"Create a table with 2 rows and 6 columns. Each cell should have a distinctly different colour. Each and every cell should have a figure with a caption in bold, with a space of 6cm from the image. Make sure to add a caption to the table and that the table spans multiple pages.","\documentclass{article}
+\usepackage[x11names]{xcolor}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{colortbl}
+\usepackage{caption}
+
+\begin{document}
+
+\begin{longtable}{|c|c|c|c|c|c|}
+\caption{A table with distinctly colored cells, figures, and captions spanning multiple pages.} \\
+\hline
+\cellcolor{LavenderBlush1}\parbox[c][6cm][c]{\linewidth}{\centering \textbf{Figure 1}\\\vspace{6cm}\\\includegraphics[width=0.15\textwidth]{example-image-a}} &
+\cellcolor{Honeydew2}\parbox[c][6cm][c]{\linewidth}{\centering \textbf{Figure 2}\\\vspace{6cm}\\\includegraphics[width=0.15\textwidth]{example-image-b}} &
+\cellcolor{LightCyan1}\parbox[c][6cm][c]{\linewidth}{\centering \textbf{Figure 3}\\\vspace{6cm}\\\includegraphics[width=0.15\textwidth]{example-image-c}} &
+\cellcolor{MistyRose1}\parbox[c][6cm][c]{\linewidth}{\centering \textbf{Figure 4}\\\vspace{6cm}\\\includegraphics[width=0.15\textwidth]{example-image-a}} &
+\cellcolor{PapayaWhip}\parbox[c][6cm][c]{\linewidth}{\centering \textbf{Figure 5}\\\vspace{6cm}\\\includegraphics[width=0.15\textwidth]{example-image-b}} &
+\cellcolor{PaleGreen1}\parbox[c][6cm][c]{\linewidth}{\centering \textbf{Figure 6}\\\vspace{6cm}\\\includegraphics[width=0.15\textwidth]{example-image-c}} \\
+\hline
+\cellcolor{PeachPuff1}\parbox[c][6cm][c]{\linewidth}{\centering \textbf{Figure 7}\\\vspace{6cm}\\\includegraphics[width=0.15\textwidth]{example-image-a}} &
+\cellcolor{Seashell1}\parbox[c][6cm][c]{\linewidth}{\centering \textbf{Figure 8}\\\vspace{6cm}\\\includegraphics[width=0.15\textwidth]{example-image-b}} &
+\cellcolor{Thistle1}\parbox[c][6cm][c]{\linewidth}{\centering \textbf{Figure 9}\\\vspace{6cm}\\\includegraphics[width=0.15\textwidth]{example-image-c}} &
+\cellcolor{Wheat1}\parbox[c][6cm][c]{\linewidth}{\centering \textbf{Figure 10}\\\vspace{6cm}\\\includegraphics[width=0.15\textwidth]{example-image-a}} &
+\cellcolor{AliceBlue}\parbox[c][6cm][c]{\linewidth}{\centering \textbf{Figure 11}\\\vspace{6cm}\\\includegraphics[width=0.15\textwidth]{example-image-b}} &
+\cellcolor{LemonChiffon1}\parbox[c][6cm][c]{\linewidth}{\centering \textbf{Figure 12}\\\vspace{6cm}\\\includegraphics[width=0.15\textwidth]{example-image-c}} \\
+\hline
+\end{longtable}
+
+\end{document}",Manual
+6BC0E705,Hard,"Create a layout for a scientific document section that integrates an advanced bibliographic table cross-referenced with figures and a dynamic header-footer structure. The header should display the section title on the left for even pages and the document title on the right for odd pages, with alternating small caps and italic styles. The footer must contain page numbers aligned to the right on odd pages and a centered timestamp on even pages. The table should summarize experimental data with one column dedicated to inline citations of references, linked to a bibliography, and another column containing embedded figures, each figure paired with captions featuring nested sublists.","\documentclass[a4paper,12pt]{article}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{booktabs}
+\usepackage{datetime}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{enumitem} % For nested sublists
+
+% Set up dynamic header and footer
+\pagestyle{fancy}
+\fancyhf{}
+
+% Define header styles
+\fancyhead[LE]{\scshape Section Title} % Left header on even pages
+\fancyhead[RO]{\textit{Document Title}} % Right header on odd pages
+
+% Define footer styles
+\fancyfoot[RO]{\thepage} % Page number on odd pages
+\fancyfoot[CE]{\today\ \currenttime} % Timestamp on even pages
+
+% Set hyperref colors and properties
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    filecolor=blue,
+    urlcolor=blue
+}
+
+\title{Document Title}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Scientific Data and Bibliographic Integration}
+
+This section presents a comprehensive layout integrating experimental data, bibliographic references, and visual aids. The table below summarizes key results, with inline citations linked to a bibliography and figures illustrating significant findings.
+
+\begin{table}[h!]
+\centering
+\caption{Experimental Results with Inline Citations and Embedded Figures}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|p{4cm}|p{4cm}|p{6cm}|}
+\hline
+\textbf{Experiment} & \textbf{Citations} & \textbf{Figures with Captions} \\ \hline
+Test 1 & \cite{reference1} & 
+\begin{minipage}{6cm}
+\centering
+\includegraphics[width=4cm]{figure1.png} \\
+\captionsetup{font=small}
+\caption*{
+\begin{itemize}[left=0pt]
+    \item (a) Nested Sublist Item 1
+    \item (b) Nested Sublist Item 2
+\end{itemize}
+}
+\end{minipage} \\ \hline
+Test 2 & \cite{reference2} & 
+\begin{minipage}{6cm}
+\centering
+\includegraphics[width=4cm]{figure2.png} \\
+\captionsetup{font=small}
+\caption*{
+\begin{itemize}[left=0pt]
+    \item (a) Nested Sublist A
+    \item (b) Nested Sublist B
+\end{itemize}
+}
+\end{minipage} \\ \hline
+\end{tabular}
+\end{table}
+
+\noindent Detailed references and bibliographic data are provided below.
+
+\newpage
+\begin{thebibliography}{99}
+\bibitem{reference1} Author 1, Title of Work, Journal/Publisher, Year.
+\bibitem{reference2} Author 2, Title of Work, Journal/Publisher, Year.
+\end{thebibliography}
+
+\end{document}",Manual
+7F3521B7,Hard,Design a document section that  generates a category theory diagram with automated functor composition. The diagram node should generate tensor calculations alongside. Implement synchronized theorem environments where each proof step creates corresponding spectral sequences.,"\documentclass{article}
+\usepackage{amsmath, amsthm}
+\usepackage{tikz-cd}
+\usepackage{amsfonts}
+\usepackage{graphicx}
+
+% Define a theorem environment with synchronized proof steps
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+
+\begin{document}
+
+\section{Category Theory and Functor Composition}
+
+We now define the category theory diagram for the functor composition.
+
+\begin{theorem}[Functor Composition]
+Consider two functors \( F: \mathcal{C} \to \mathcal{D} \) and \( G: \mathcal{D} \to \mathcal{E} \). The composition \( G \circ F \) is a well-defined functor from \( \mathcal{C} \) to \( \mathcal{E} \). The diagram below depicts the composition process:
+
+\[
+\begin{tikzcd}
+\mathcal{C} \arrow[r,""F""] \arrow[dr,""G \circ F""'] & \mathcal{D} \arrow[d,""G""] \\
+& \mathcal{E}
+\end{tikzcd}
+\]
+
+\end{theorem}
+
+\begin{proof}
+\begin{itemize}
+  \item The functor \( F \) maps objects and morphisms in \( \mathcal{C} \) to \( \mathcal{D} \).
+  \item The functor \( G \) maps objects and morphisms in \( \mathcal{D} \) to \( \mathcal{E} \).
+  \item The composition \( G \circ F \) follows the functoriality conditions, preserving composition and identities.
+\end{itemize}
+\end{proof}
+
+\subsection{Tensor Calculations}
+
+The functors in the diagram above may also involve tensor product operations. Consider the following tensor calculation:
+
+\[
+\otimes: \mathcal{D} \times \mathcal{D} \to \mathcal{D}
+\]
+
+This operation satisfies the following properties:
+
+\[
+(A \otimes B) \otimes C \cong A \otimes (B \otimes C)
+\]
+
+\begin{theorem}[Tensor Calculations]
+For objects \( A, B, C \in \mathcal{D} \), the tensor product operation satisfies the associativity law:
+\[
+(A \otimes B) \otimes C \cong A \otimes (B \otimes C)
+\]
+\end{theorem}
+
+\begin{proof}
+\begin{itemize}
+  \item The associativity of the tensor product is defined by the natural isomorphism \( \alpha_{A,B,C}: (A \otimes B) \otimes C \to A \otimes (B \otimes C) \).
+  \item The proof follows from the universal property of the tensor product.
+\end{itemize}
+\end{proof}
+
+\subsection{Synchronized Spectral Sequences}
+
+Consider the spectral sequence associated with a filtered complex. Each step of the proof corresponds to a different page of the spectral sequence.
+
+\begin{theorem}[Spectral Sequences]
+Let \( E^r_{p,q} \) denote the terms of a spectral sequence. The steps of the proof will correspond to different pages of the spectral sequence.
+
+\begin{itemize}
+  \item Step 1: \( E^1_{p,q} \) is the first page of the spectral sequence.
+  \item Step 2: \( E^2_{p,q} \) is the next page, and so on.
+\end{itemize}
+
+\[
+E^r_{p,q} \Rightarrow E^{r+1}_{p,q}
+\]
+
+\end{theorem}
+
+\begin{proof}
+Each step of the proof corresponds to the differential and the filtration terms, which evolve at each stage of the spectral sequence.
+\end{proof}
+
+\end{document}",Manual
+EB5256AD,Hard,"Create a section for a scientific document that has a section with a table. The section must begin with a prominently styled title that alternates formatting styles (e.g., italics, bold) on odd and even pages. Within the section, include a table that spans multiple pages, where each table cell contains bulleted or numbered lists. The table should have alternating row and column colors, with thick borders around specific rows designated as ""critical"" data.","\documentclass[12pt]{article}
+\usepackage[table,xcdraw]{xcolor}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{geometry}
+\usepackage{lipsum} % For dummy text
+
+% Page setup
+\geometry{a4paper, margin=1in}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\textit{\leftmark}} % Italics on even pages
+\fancyhead[RO]{\textbf{\leftmark}} % Bold on odd pages
+\fancyfoot[C]{\thepage}
+
+% Custom colors for alternating rows and columns
+\definecolor{rowcolor1}{RGB}{230, 230, 230}
+\definecolor{rowcolor2}{RGB}{255, 255, 255}
+\definecolor{colcolor1}{RGB}{240, 240, 255}
+\definecolor{colcolor2}{RGB}{255, 240, 240}
+\definecolor{criticalcolor}{RGB}{255, 200, 200}
+
+% Section title
+\title{\textbf{\textit{Scientific Document: Table Section}}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section*{Prominently Styled Section Title}
+\addcontentsline{toc}{section}{Prominently Styled Section Title}
+
+% Table spanning multiple pages
+\begin{longtable}{|>{\columncolor{colcolor1}}p{3cm}|>{\columncolor{colcolor2}}p{3cm}|>{\columncolor{colcolor1}}p{3cm}|>{\columncolor{colcolor2}}p{3cm}|}
+\hline
+\rowcolor{rowcolor1}
+\textbf{Column 1} & \textbf{Column 2} & \textbf{Column 3} & \textbf{Column 4} \\
+\hline
+\endfirsthead
+
+\hline
+\rowcolor{rowcolor1}
+\textbf{Column 1} & \textbf{Column 2} & \textbf{Column 3} & \textbf{Column 4} \\
+\hline
+\endhead
+
+\hline
+\endfoot
+
+% Table content with alternating row colors and bulleted/numbered lists
+\rowcolor{rowcolor2}
+\begin{itemize}[leftmargin=*]
+    \item Item 1
+    \item Item 2
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number 1
+    \item Number 2
+\end{enumerate} &
+\begin{itemize}[leftmargin=*]
+    \item Item A
+    \item Item B
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number A
+    \item Number B
+\end{enumerate} \\
+\hline
+
+\rowcolor{rowcolor1}
+\begin{itemize}[leftmargin=*]
+    \item Item 3
+    \item Item 4
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number 3
+    \item Number 4
+\end{enumerate} &
+\begin{itemize}[leftmargin=*]
+    \item Item C
+    \item Item D
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number C
+    \item Number D
+\end{enumerate} \\
+\hline
+
+% Critical row with thick borders and special color
+\rowcolor{criticalcolor}
+\multicolumn{4}{|c|}{\textbf{Critical Data}} \\
+\hline
+\rowcolor{criticalcolor}
+\begin{itemize}[leftmargin=*]
+    \item Critical Item 1
+    \item Critical Item 2
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Critical Number 1
+    \item Critical Number 2
+\end{enumerate} &
+\begin{itemize}[leftmargin=*]
+    \item Critical Item A
+    \item Critical Item B
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Critical Number A
+    \item Critical Number B
+\end{enumerate} \\
+\hline
+
+\rowcolor{rowcolor2}
+\begin{itemize}[leftmargin=*]
+    \item Item 5
+    \item Item 6
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number 5
+    \item Number 6
+\end{enumerate} &
+\begin{itemize}[leftmargin=*]
+    \item Item E
+    \item Item F
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number E
+    \item Number F
+\end{enumerate} \\
+\hline
+
+\rowcolor{rowcolor1}
+\begin{itemize}[leftmargin=*]
+    \item Item 7
+    \item Item 8
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number 7
+    \item Number 8
+\end{enumerate} &
+\begin{itemize}[leftmargin=*]
+    \item Item G
+    \item Item H
+\end{itemize} &
+\begin{enumerate}[leftmargin=*]
+    \item Number G
+    \item Number H
+\end{enumerate} \\
+\hline
+\end{longtable}
+
+\end{document}",Manual
+D6998F66,Hard,"Create a document with a 3x3 grid containing a separate header row. The header row should have names of scientists. Each cell in the table should have an equation associated with the scientist in the header of that column. Additionally, display the images of these 3 scientists at the bottom side by side with italicised captions. Make sure everything is aligned visisbly.","\documentclass[a4paper,12pt]{article}
+\usepackage{graphicx} % For including images
+\usepackage{array} % For better table control
+\usepackage{amsmath} % For mathematical equations
+\usepackage{caption} % For custom captions
+\usepackage{float} % For precise placement of figures
+
+\title{Scientific Contributions}
+\date{}
+
+\begin{document}
+\maketitle
+
+% Create the 3x3 grid with a header row
+\begin{table}[h!]
+\centering
+\caption{Equations Associated with Scientists}
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Albert Einstein} & \textbf{Isaac Newton} & \textbf{Nikola Tesla} \\ \hline
+$E = mc^2$ & $F = ma$ & $V = IR$ \\ \hline
+$\Delta x \Delta p \geq \frac{\hbar}{2}$ & $F = G \frac{m_1 m_2}{r^2}$ & $P = IV$ \\ \hline
+$R_{\mu\nu} - \frac{1}{2} R g_{\mu\nu} = \kappa T_{\mu\nu}$ & $\nabla \cdot \mathbf{E} = \frac{\rho}{\epsilon_0}$ & $\mathbf{F} = q(\mathbf{E} + \mathbf{v} \times \mathbf{B})$ \\ \hline
+\end{tabular}
+\end{table}
+
+% Display images of the scientists side by side with captions
+\begin{figure}[h!]
+\centering
+\begin{minipage}{0.3\textwidth}
+\centering
+\includegraphics[width=0.8\linewidth]{einstein.jpg} \\
+\captionsetup{font=it}
+\caption*{Albert Einstein}
+\end{minipage}
+\hfill
+\begin{minipage}{0.3\textwidth}
+\centering
+\includegraphics[width=0.8\linewidth]{newton.jpg} \\
+\captionsetup{font=it}
+\caption*{Isaac Newton}
+\end{minipage}
+\hfill
+\begin{minipage}{0.3\textwidth}
+\centering
+\includegraphics[width=0.8\linewidth]{tesla.jpg} \\
+\captionsetup{font=it}
+\caption*{Nikola Tesla}
+\end{minipage}
+\end{figure}
+
+\end{document}",Manual
+B3AD614A,Hard,"Create a LaTeX code snippet that generates a complex table with the following specifications: The table should have 15 rows and 10 columns, with the first row as the header. The table should have a caption that spans across two columns, and the caption should be centered and in bold font. The table should have alternating row colors, with the first row having a light gray background and the second row having a white background. The table should also have vertical lines separating the columns, but no horizontal lines. The first column should have a width of 2cm, and the remaining columns should have equal widths. The table should be positioned at the top of the page, and it should have a footer that displays the page number in the center. The table should also have a header that displays the text ""Table 1: Complex Table"" on the first page, and the text ""Continued from previous page"" on subsequent pages. The table should use the font ""Times New Roman"" and the font size should be 10pt.","\documentclass[10pt]{article}
+\usepackage{graphicx}
+\usepackage[table,xcdraw]{xcolor}
+\usepackage{fancyhdr}
+\usepackage{longtable}
+\usepackage{lipsum} % for generating sample text
+\usepackage{array} % for column width customization
+
+% Set font to Times New Roman
+\renewcommand{\rmdefault}{ptm}
+
+% Page setup
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage}
+
+\begin{document}
+
+% Start table
+\begin{longtable}[t]{|>{\raggedright\arraybackslash}p{2cm}|*{9}{>{\centering\arraybackslash}p{\dimexpr (\linewidth-2cm-20\tabcolsep-9\arrayrulewidth)/9}|}}
+
+% Header for the first page
+\caption{\textbf{Complex Table}} \\
+\hline
+\rowcolor{gray!20} % light gray for the first row
+\textbf{Header 1} & \textbf{Header 2} & \textbf{Header 3} & \textbf{Header 4} & \textbf{Header 5} & \textbf{Header 6} & \textbf{Header 7} & \textbf{Header 8} & \textbf{Header 9} & \textbf{Header 10} \\
+\hline
+\endfirsthead
+
+% Header for subsequent pages
+\multicolumn{10}{c}{\textbf{Continued from previous page}} \\
+\hline
+\rowcolor{gray!20} % light gray for the first row
+\textbf{Header 1} & \textbf{Header 2} & \textbf{Header 3} & \textbf{Header 4} & \textbf{Header 5} & \textbf{Header 6} & \textbf{Header 7} & \textbf{Header 8} & \textbf{Header 9} & \textbf{Header 10} \\
+\hline
+\endhead
+
+% Footer
+\hline
+\endfoot
+
+% Content rows with alternating row colors
+\rowcolor{white} Row 1 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\rowcolor{gray!10} Row 2 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\rowcolor{white} Row 3 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\rowcolor{gray!10} Row 4 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\rowcolor{white} Row 5 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\rowcolor{gray!10} Row 6 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\rowcolor{white} Row 7 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\rowcolor{gray!10} Row 8 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\rowcolor{white} Row 9 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\rowcolor{gray!10} Row 10 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\rowcolor{white} Row 11 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\rowcolor{gray!10} Row 12 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\rowcolor{white} Row 13 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\rowcolor{gray!10} Row 14 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\rowcolor{white} Row 15 & Data & Data & Data & Data & Data & Data & Data & Data & Data \\
+\hline
+\end{longtable}
+
+\end{document}",Manual
+18CDCAB3,Hard,"Develop a document containing a large title, followed by a section for mathematical background with equations. The equations should be placed within a multi-column table with alternating row colors. Define your own row colours. Include a figure with a caption below this. Add URLs to software packages as footnotes on second page. Make sure to follow all instructions.","\documentclass[a4paper,12pt]{article}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{hyperref}
+\usepackage{datetime}
+
+% Define custom row colors
+\definecolor{rowcolor1}{RGB}{230, 230, 250}
+\definecolor{rowcolor2}{RGB}{245, 245, 220}
+
+% Set up dynamic header and footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\footnotesize Software Packages: \url{https://www.latex-project.org/}, \url{https://www.ctan.org/}}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Title and author
+\title{\Huge \textbf{Scientific Document with Mathematical Background}}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Mathematical Background}
+
+This section provides the mathematical background for the study. The equations are presented in a multi-column table with alternating row colors.
+
+\begin{table}[h!]
+\centering
+\caption{Mathematical Equations}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|p{6cm}|p{6cm}|}
+\hline
+\rowcolor{rowcolor1}
+\textbf{Equation} & \textbf{Description} \\ \hline
+\rowcolor{rowcolor2}
+\( E = mc^2 \) & Einstein's mass-energy equivalence formula. \\ \hline
+\rowcolor{rowcolor1}
+\( \nabla \cdot \mathbf{E} = \frac{\rho}{\epsilon_0} \) & Gauss's law for electricity. \\ \hline
+\rowcolor{rowcolor2}
+\( \nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0 \epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \) & Ampère's law with Maxwell's addition. \\ \hline
+\rowcolor{rowcolor1}
+\( \frac{d}{dx} \left( x^n \right) = nx^{n-1} \) & Power rule for differentiation. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.6\textwidth]{example_figure.png}
+\caption{An example figure illustrating the mathematical concepts discussed.}
+\end{figure}
+
+\end{document}",Manual
+7D2F1053,Hard,"You need to create a formal article with a title page that has author names, abstract and keywords, table of contents, and several sections. Insert mathematical symbols (e.g., summation, fraction, integral) within equations. Each equation should be accompanied with a caption. Add a longtable that spans pages and uses alternating row colors, and then cite two references in-text. On every page except the first, add a software mentioning footnote. Headers should show author names. End the document with an appendix and bibliography.","\documentclass[a4paper,12pt]{article}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{booktabs}
+\usepackage{datetime}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{longtable}
+\usepackage[table]{xcolor}
+\usepackage{geometry}
+
+% Set up dynamic header and footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\scshape Author Names} % Author names in header
+\fancyfoot[C]{\footnotesize Software Mentioning Footnote} % Software footnote on every page except the first
+
+% Set hyperref colors and properties
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    filecolor=blue,
+    urlcolor=blue
+}
+
+% Title page details
+\title{Formal Article Title}
+\author{Author Names}
+\date{\today}
+
+\begin{document}
+
+% Title page
+\maketitle
+\begin{abstract}
+This is the abstract of the article. It provides a brief summary of the content, including the main objectives, methods, and findings.
+\end{abstract}
+\textbf{Keywords:} Keyword1, Keyword2, Keyword3
+
+% Table of contents
+\tableofcontents
+\newpage
+
+% Sections
+\section{Introduction}
+This is the introduction section. It provides an overview of the topic and sets the context for the article.
+
+\section{Mathematical Equations}
+This section includes mathematical equations with captions.
+
+\begin{equation}
+\sum_{i=1}^{n} i = \frac{n(n+1)}{2}
+\caption{Summation of the first \( n \) natural numbers}
+\end{equation}
+
+\begin{equation}
+\int_{a}^{b} f(x) \, dx = F(b) - F(a)
+\caption{Fundamental theorem of calculus}
+\end{equation}
+
+\section{Longtable with Alternating Row Colors}
+This section includes a longtable that spans multiple pages with alternating row colors.
+
+\rowcolors{2}{gray!20}{white}
+\begin{longtable}{|p{4cm}|p{4cm}|p{4cm}|}
+\caption{Longtable with Alternating Row Colors} \\
+\hline
+\textbf{Column 1} & \textbf{Column 2} & \textbf{Column 3} \\ \hline
+\endfirsthead
+\hline
+\textbf{Column 1} & \textbf{Column 2} & \textbf{Column 3} \\ \hline
+\endhead
+Row 1, Col 1 & Row 1, Col 2 & Row 1, Col 3 \\ \hline
+Row 2, Col 1 & Row 2, Col 2 & Row 2, Col 3 \\ \hline
+Row 3, Col 1 & Row 3, Col 2 & Row 3, Col 3 \\ \hline
+Row 4, Col 1 & Row 4, Col 2 & Row 4, Col 3 \\ \hline
+Row 5, Col 1 & Row 5, Col 2 & Row 5, Col 3 \\ \hline
+Row 6, Col 1 & Row 6, Col 2 & Row 6, Col 3 \\ \hline
+Row 7, Col 1 & Row 7, Col 2 & Row 7, Col 3 \\ \hline
+Row 8, Col 1 & Row 8, Col 2 & Row 8, Col 3 \\ \hline
+Row 9, Col 1 & Row 9, Col 2 & Row 9, Col 3 \\ \hline
+Row 10, Col 1 & Row 10, Col 2 & Row 10, Col 3 \\ \hline
+\end{longtable}
+
+\section{In-Text Citations}
+This section includes in-text citations. For example, \cite{reference1} discusses the topic in detail, while \cite{reference2} provides additional insights.
+
+% Appendix
+\appendix
+\section{Appendix}
+This is the appendix section. It includes supplementary material related to the article.
+
+% Bibliography
+\begin{thebibliography}{99}
+\bibitem{reference1} Author 1, Title of Work, Journal/Publisher, Year.
+\bibitem{reference2} Author 2, Title of Work, Journal/Publisher, Year.
+\end{thebibliography}
+
+\end{document}",Manual
+F094789B,Hard,"Create a figure environment that contains three images placed side-by-side, with a gap of 1cm between each image. Each image should have a caption that consists of two parts: a title that is typeset in a large font size and is placed above the image, and a description that is typeset in a smaller font size and is placed below the image. The title and description should be separated by a horizontal line. The captions should be placed within a minipage environment that allows them to be typeset with a specific width. The figure environment should be placed within a floating environment that allows it to be positioned at the top or bottom of a page. The figure environment should also have a label that can be referenced elsewhere in the document. Use a package that provides support for placing multiple images within a single figure environment, and another package that provides advanced caption formatting options.","\documentclass{article}
+\usepackage{graphicx}  % For including images
+\usepackage{caption}   % For advanced caption formatting
+\usepackage{subcaption} % For placing multiple images side by side
+
+\begin{document}
+
+\begin{figure}[htbp]
+\centering
+\begin{minipage}[b]{0.2\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{image1.jpg} % Replace with your image file
+    \caption{%
+        \huge Title of Image 1 \\ \hrule
+        \small Description of Image 1
+    }
+    \label{fig:image1}
+\end{minipage}\hspace{1cm}
+\begin{minipage}[b]{0.2\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{image2.jpg} % Replace with your image file
+    \caption{%
+        \huge Title of Image 2 \\ \hrule
+        \small Description of Image 2
+    }
+    \label{fig:image2}
+\end{minipage}\hspace{1cm}
+\begin{minipage}[b]{0.2\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{image3.jpg} % Replace with your image file
+    \caption{%
+        \huge Title of Image 3 \\ \hrule
+        \small Description of Image 3
+    }
+    \label{fig:image3}
+\end{minipage}
+\caption{A set of three images with separate titles and descriptions.}
+\label{fig:three_images}
+\end{figure}
+
+\end{document}",Manual
+7BA509C9,Hard,"Design a table where each cell switches between odd-even formats based on an ascending cyclic pattern (first cell using format A, second using format B, third using format A, fourth returning to format B, and so on). Each cell should vary in colour and boldness of text with regard to this rule. Add an appendix too, with a simple bold titled section that has a software URL reference to github.","\documentclass[a4paper,12pt]{article}
+\usepackage[table]{xcolor} % For cell coloring
+\usepackage{hyperref} % For URL references
+\usepackage{array} % For table formatting
+\usepackage{graphicx} % For appendix formatting (if needed)
+
+% Define custom styles for odd and even cells
+\newcommand{\formatA}{\cellcolor{blue!20}\bfseries} % Format A: Bold and light blue
+\newcommand{\formatB}{\cellcolor{green!20}\itshape} % Format B: Italic and light green
+
+\title{Table with Odd-Even Formatting}
+\date{}
+
+\begin{document}
+\maketitle
+
+% Create the table with alternating formats
+\begin{table}[h!]
+\centering
+\caption{Table with Alternating Odd-Even Formats}
+\begin{tabular}{|>{\formatA}c|>{\formatB}c|>{\formatA}c|>{\formatB}c|}
+\hline
+\textbf{Cell 1} & \textbf{Cell 2} & \textbf{Cell 3} & \textbf{Cell 4} \\ \hline
+Row 1, Col 1 & Row 1, Col 2 & Row 1, Col 3 & Row 1, Col 4 \\ \hline
+Row 2, Col 1 & Row 2, Col 2 & Row 2, Col 3 & Row 2, Col 4 \\ \hline
+Row 3, Col 1 & Row 3, Col 2 & Row 3, Col 3 & Row 3, Col 4 \\ \hline
+\end{tabular}
+\end{table}
+
+% Add the appendix
+\newpage
+\section*{Appendix}
+\subsection*{\textbf{Software Reference}}
+The software used in this project is available on GitHub: \\
+\url{https://github.com/example/repository}
+
+\end{document}",Manual
+936BFF43,Hard,"Design a structured bibliography listing where each reference switches between three distinct citation formats based on an ascending cyclic pattern (first entry using format A, second using format B, third using format C, fourth returning to format A, and so on). Entries that contain more than three authors should be indented progressively deeper based on the total author count. Keywords in the titles should appear in a distinctive italic font. Add an appendix too, with a simple bold titled section.","\documentclass[a4paper,12pt]{article}
+\usepackage{etoolbox} % For conditional formatting
+\usepackage{hyperref} % For clickable references
+\usepackage{amsmath} % For math formatting
+\usepackage{ifthen} % For conditional logic
+
+% Define citation formats
+\newcommand{\formatA}[3]{\textbf{#1} \textit{#2}. #3.}
+\newcommand{\formatB}[3]{\textit{#1} (#2). #3.}
+\newcommand{\formatC}[3]{#1. \textit{#2}, #3.}
+
+% Define indentation based on author count
+\newcommand{\indentAuthors}[1]{%
+    \ifnum#1>3 %
+        \hspace*{#1em}%
+    \else
+        \hspace*{0em}%
+    \fi%
+}
+
+% Define a command to italicize keywords in titles
+\newcommand{\italicizeKeywords}[1]{%
+    \textit{#1}%
+}
+
+% Define a cyclic counter for citation formats
+\newcounter{citeformat}
+\setcounter{citeformat}{0}
+\newcommand{\nextFormat}{%
+    \stepcounter{citeformat}%
+    \ifnum\value{citeformat}>3 \setcounter{citeformat}{1}\fi%
+}
+
+% Bibliography entry generator
+\newcommand{\bibentry}[4]{%
+    \nextFormat%
+    \indentAuthors{#2}%
+    \ifnum\value{citeformat}=1 %
+        \formatA{#1}{\italicizeKeywords{#3}}{#4}%
+    \else\ifnum\value{citeformat}=2 %
+        \formatB{#1}{\italicizeKeywords{#3}}{#4}%
+    \else\ifnum\value{citeformat}=3 %
+        \formatC{#1}{\italicizeKeywords{#3}}{#4}%
+    \fi\fi\fi%
+}
+
+\title{Structured Bibliography Listing}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Bibliography}
+
+\begin{enumerate}
+    \item \bibentry{Author One et al.}{4}{Title with Keyword One}{Journal One, 2021}
+    \item \bibentry{Author Two}{1}{Title with Keyword Two}{Journal Two, 2022}
+    \item \bibentry{Author Three et al.}{5}{Title with Keyword Three}{Journal Three, 2023}
+    \item \bibentry{Author Four}{2}{Title with Keyword Four}{Journal Four, 2024}
+    \item \bibentry{Author Five et al.}{6}{Title with Keyword Five}{Journal Five, 2025}
+\end{enumerate}
+
+\newpage
+\section*{Appendix}
+\subsection*{\textbf{Additional Information}}
+This section contains supplementary material related to the bibliography.
+
+\end{document}",Manual
+7981DE93,Hard,"Create a visually striking academic article component that displays a collection of research insights across multiple elements. The document should alternate between light and dark themes on odd and even pages. Structure your content in a three-column layout where the middle column is 1.5 times wider than the side columns. Insert a continuous header that shows the current section title on the left pages and author names on the right pages, both in small caps.","\documentclass[twoside]{article}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{lipsum} % For placeholder text
+\usepackage{etoolbox} % For toggles
+
+% Page layout
+\geometry{a4paper, margin=1in}
+
+% Define light and dark themes
+\definecolor{lightbg}{RGB}{255,255,255}
+\definecolor{darkbg}{RGB}{40,40,40}
+\definecolor{lighttext}{RGB}{0,0,0}
+\definecolor{darktext}{RGB}{255,255,255}
+
+% Header setup
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\textsc{\leftmark}} % Section title on left pages
+\fancyhead[RO]{\small\textsc{Author Name}} % Author names on right pages
+\renewcommand{\headrulewidth}{0pt}
+
+% Section title formatting
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+
+% Alternating page colors
+\AddToHook{shipout/background}{%
+    \ifodd\value{page}%
+        \pagecolor{lightbg}%
+        \color{lighttext}%
+    \else%
+        \pagecolor{darkbg}%
+        \color{darktext}%
+    \fi%
+}
+
+% Custom three-column layout
+\newlength{\sidecolwidth}
+\newlength{\midcolwidth}
+\setlength{\sidecolwidth}{0.3\linewidth}
+\setlength{\midcolwidth}{1.5\sidecolwidth}
+
+\begin{document}
+
+% Title section
+\title{\textbf{Research Insights: A Comprehensive Analysis}}
+\author{Author Name}
+\date{\today}
+\maketitle
+
+% Three-column layout
+\begin{minipage}[t]{\sidecolwidth}
+    \section{Introduction} % Use \section instead of \section* to update \leftmark
+    \lipsum[1] % Placeholder text
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{\midcolwidth}
+    \section{Methodology} % Use \section instead of \section* to update \leftmark
+    \lipsum[2-3] % Placeholder text
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{\sidecolwidth}
+    \section{Results} % Use \section instead of \section* to update \leftmark
+    \lipsum[4] % Placeholder text
+\end{minipage}
+
+\vspace{1cm} % Add vertical space between sections
+
+\begin{minipage}[t]{\sidecolwidth}
+    \section{Discussion} % Use \section instead of \section* to update \leftmark
+    \lipsum[5] % Placeholder text
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{\midcolwidth}
+    \section{Conclusion} % Use \section instead of \section* to update \leftmark
+    \lipsum[6-7] % Placeholder text
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{\sidecolwidth}
+    \section{Future Work} % Use \section instead of \section* to update \leftmark
+    \lipsum[8] % Placeholder text
+\end{minipage}
+
+\end{document}",Manual
+55D56A82,Hard,"Your task is to produce a scientific research paper for Arxiv that has a title page with author names, abstract and keywords, table of contents, and several sections. Add a 3x3 table that has lists in the second column, and figures with bold captions in last column. On every page except the first, add a footer with a signature image. Add an appendix that includes a table with header row entirely merged. Fianlly, add a custom bibliography.","\documentclass[a4paper,12pt]{article}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{booktabs}
+\usepackage{datetime}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{multirow}
+
+% Set up dynamic footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\includegraphics[width=1cm]{signature.png}} % Footer with signature image on every page except the first
+
+% Set hyperref colors and properties
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    filecolor=blue,
+    urlcolor=blue
+}
+
+\title{Scientific Research Paper}
+\author{Author 1, Author 2, Author 3}
+\date{}
+
+\begin{document}
+
+% Title page
+\maketitle
+
+% Abstract and Keywords
+\begin{abstract}
+This is the abstract of the scientific research paper. It provides a brief summary of the study, including the objectives, methods, results, and conclusions.
+\end{abstract}
+\textbf{Keywords:} Keyword1, Keyword2, Keyword3
+
+% Table of Contents
+\tableofcontents
+\newpage
+
+% Sections
+\section{Introduction}
+This section introduces the research topic and provides background information.
+
+\section{Methodology}
+This section describes the methods used in the research.
+
+\section{Results}
+This section presents the results of the study.
+
+% 3x3 Table with lists and figures
+\section{Data Presentation}
+\begin{table}[h!]
+\centering
+\caption{Summary of Experimental Data}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|p{4cm}|p{5cm}|p{4cm}|}
+\hline
+\textbf{Experiment} & \textbf{Details} & \textbf{Figures} \\ \hline
+Test 1 & 
+\begin{itemize}
+    \item Item 1
+    \item Item 2
+\end{itemize} & 
+\begin{minipage}{4cm}
+\centering
+\includegraphics[width=3cm]{figure1.png} \\
+\captionsetup{font=small}
+\caption*{\textbf{Figure 1: Caption for Figure 1}}
+\end{minipage} \\ \hline
+Test 2 & 
+\begin{itemize}
+    \item Item A
+    \item Item B
+\end{itemize} & 
+\begin{minipage}{4cm}
+\centering
+\includegraphics[width=3cm]{figure2.png} \\
+\captionsetup{font=small}
+\caption*{\textbf{Figure 2: Caption for Figure 2}}
+\end{minipage} \\ \hline
+Test 3 & 
+\begin{itemize}
+    \item Item X
+    \item Item Y
+\end{itemize} & 
+\begin{minipage}{4cm}
+\centering
+\includegraphics[width=3cm]{figure3.png} \\
+\captionsetup{font=small}
+\caption*{\textbf{Figure 3: Caption for Figure 3}}
+\end{minipage} \\ \hline
+\end{tabular}
+\end{table}
+
+% Appendix
+\appendix
+\section{Appendix}
+\begin{table}[h!]
+\centering
+\caption{Merged Header Row Table}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|p{12cm}|}
+\hline
+\multirow{1}{*}{\textbf{Merged Header}} \\ \hline
+Row 1 Data \\ \hline
+Row 2 Data \\ \hline
+Row 3 Data \\ \hline
+\end{tabular}
+\end{table}
+
+% Custom Bibliography
+\section*{References}
+\begin{thebibliography}{99}
+\bibitem{ref1} Author 1, Title of Work, Journal/Publisher, Year.
+\bibitem{ref2} Author 2, Title of Work, Journal/Publisher, Year.
+\bibitem{ref3} Author 3, Title of Work, Journal/Publisher, Year.
+\end{thebibliography}
+
+\end{document}",Manual
+7BE56753,Hard,"Create a scientific document with the following components: a title page with a title that is typeset in a large font size and is centered on the page, an author list with affiliations that are typeset in a smaller font size and are placed below the title, and an abstract that is typeset in a specific font style and is placed below the author list. The document should also include a table of contents that is typeset in a specific font style and is placed after the abstract. The table of contents should include entries for three sections, each with multiple subsections. Each subsection should contain 1 figure, positioned centrally and with an italicised caption above it.","\documentclass[12pt]{article}
+\usepackage{graphicx} % For including images
+\usepackage{caption} % For captions
+\usepackage{fancyhdr} % For page styling
+\usepackage{lipsum} % For sample text
+\usepackage{tocloft} % To customize Table of Contents
+
+% Custom font styles
+\usepackage{times} % Times New Roman font
+
+% Page setup
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage} % Page number in footer
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Title Page
+\title{\Huge Scientific Document Title} % Large title
+\author{\small Author 1\thanks{Affiliation 1} \\
+        \small Author 2\thanks{Affiliation 2} \\
+        \small Author 3\thanks{Affiliation 3}} % Smaller author names with affiliations
+\date{} % No date
+
+\begin{document}
+
+% Title page
+\maketitle
+
+% Abstract section with a specific font style
+\begin{abstract}
+    \itshape
+    This is the abstract of the scientific document, where the text is typeset in italic. The abstract summarizes the contents of the document and provides a brief overview of the research.
+\end{abstract}
+
+% Table of Contents with specific font style
+\renewcommand{\cftsecfont}{\itshape} % Make section titles italic in TOC
+\renewcommand{\cftsubsecfont}{\itshape} % Make subsection titles italic in TOC
+\tableofcontents
+
+\newpage
+
+% Section 1
+\section{Introduction}
+\subsection{Overview}
+\lipsum[1] % Sample text
+\begin{figure}[h]
+  \centering
+  \caption{\itshape Example figure for Section 1}
+  \includegraphics[width=0.6\textwidth]{example-image} % Adjust the file name as needed
+  \label{fig:section1-fig1}
+\end{figure}
+
+\subsection{Background}
+\lipsum[2] % Sample text
+\begin{figure}[h]
+  \centering
+  \caption{\itshape Example figure for Section 1.2}
+  \includegraphics[width=0.6\textwidth]{example-image} % Adjust the file name as needed
+  \label{fig:section1-fig2}
+\end{figure}
+
+\newpage
+
+% Section 2
+\section{Methodology}
+\subsection{Approach}
+\lipsum[3] % Sample text
+\begin{figure}[h]
+  \centering
+  \caption{\itshape Example figure for Section 2}
+  \includegraphics[width=0.6\textwidth]{example-image} % Adjust the file name as needed
+  \label{fig:section2-fig1}
+\end{figure}
+
+\subsection{Experiments}
+\lipsum[4] % Sample text
+\begin{figure}[h]
+  \centering
+  \caption{\itshape Example figure for Section 2.2}
+  \includegraphics[width=0.6\textwidth]{example-image} % Adjust the file name as needed
+  \label{fig:section2-fig2}
+\end{figure}
+
+\newpage
+
+% Section 3
+\section{Results}
+\subsection{Findings}
+\lipsum[5] % Sample text
+\begin{figure}[h]
+  \centering
+  \caption{\itshape Example figure for Section 3}
+  \includegraphics[width=0.6\textwidth]{example-image} % Adjust the file name as needed
+  \label{fig:section3-fig1}
+\end{figure}
+
+\subsection{Analysis}
+\lipsum[6] % Sample text
+\begin{figure}[h]
+  \centering
+  \caption{\itshape Example figure for Section 3.2}
+  \includegraphics[width=0.6\textwidth]{example-image} % Adjust the file name as needed
+  \label{fig:section3-fig2}
+\end{figure}
+
+\end{document}",Manual
+6D776C30,Hard,"Create LaTeX code for a document section titled ""Fractal Geometry and Applications"" that presents two distinct images with detailed descriptions. The section should begin with a centered, bold title. The first visualization should be labeled and captioned Sierpinski triangle. The caption should be in italics and a smaller font size. The second visualization should be a graphical, displayed using a color gradient. This visualization should be placed within a separate figure environment, spanning both columns if the document is in two-column mode. The footer should display the current date, right-aligned. Use packages for advanced graphics (tikz, xcolor) and ensure proper handling of floats and captions.","\documentclass[a4paper,12pt]{article}
+\usepackage{graphicx} % For including images
+\usepackage{tikz} % For advanced graphics
+\usepackage{xcolor} % For color gradients
+\usepackage{caption} % For customizing captions
+\usepackage{fancyhdr} % For custom footer
+\usepackage{multicol} % For two-column layout
+\usepackage{float} % For better handling of floats
+
+% Set up footer with the current date, right-aligned
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[R]{\today}
+
+\title{Fractal Geometry and Applications}
+\date{}
+
+\begin{document}
+\maketitle
+
+% Section with centered, bold title
+\section*{\hfill \textbf{Fractal Geometry and Applications} \hfill} % Centered title
+
+% First visualization: Sierpinski triangle
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{sierpinski.png} % Replace with actual image file
+    \captionsetup{font={small, it}} % Italic and smaller font size
+    \caption{\textit{Sierpinski triangle: A classic example of a self-similar fractal structure.}}
+    \label{fig:sierpinski}
+\end{figure}
+
+% Second visualization: Graphical representation with color gradient
+\begin{figure}[H] % Use figure instead of figure* for one-column mode
+    \centering
+    \begin{tikzpicture}
+        \shade[shading=radial, inner color=red, outer color=blue] (0,0) circle (3cm); % Radial color gradient
+        \node at (0,0) {Color Gradient Visualization};
+    \end{tikzpicture}
+    \captionsetup{font=small}
+    \caption{A graphical representation using a color gradient to illustrate fractal properties.}
+    \label{fig:color_gradient}
+\end{figure}
+
+\end{document}",Manual
+37BB0E97,Hard,"Here's the design for a document: start with a title and abstract with 5 keywords. Then, create a section with a table comparing different scientific methods. Include at least four rows and two columns, with merged cells in alternate rows. Also make sure that each cell contains a numbered list explaining a key point about the scientific method used in that particular column. End the document with references in the APA format only.","\documentclass[a4paper,12pt]{article}
+\usepackage{geometry}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{enumitem}
+\usepackage{apacite}
+
+\title{Scientific Methods Comparison}
+\author{Author Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This document provides a comparison of different scientific methods, highlighting their key features and applications. The abstract is accompanied by five keywords: \textbf{Scientific Methods}, \textbf{Comparison}, \textbf{Analysis}, \textbf{Research}, \textbf{Innovation}.
+\end{abstract}
+
+\section{Comparison of Scientific Methods}
+
+\begin{table}[h!]
+\centering
+\caption{Comparison of Scientific Methods}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|p{6cm}|p{6cm}|}
+\hline
+\textbf{Method A} & \textbf{Method B} \\ \hline
+\multirow{2}{*}{\begin{minipage}{6cm}
+\begin{enumerate}[leftmargin=*, nosep]
+    \item Key point 1 about Method A.
+    \item Key point 2 about Method A.
+\end{enumerate}
+\end{minipage}} & 
+\begin{minipage}{6cm}
+\begin{enumerate}[leftmargin=*, nosep]
+    \item Key point 1 about Method B.
+    \item Key point 2 about Method B.
+\end{enumerate}
+\end{minipage} \\ \cline{2-2}
+& \begin{minipage}{6cm}
+\begin{enumerate}[leftmargin=*, nosep, resume]
+    \item Key point 3 about Method B.
+    \item Key point 4 about Method B.
+\end{enumerate}
+\end{minipage} \\ \hline
+\multirow{2}{*}{\begin{minipage}{6cm}
+\begin{enumerate}[leftmargin=*, nosep, resume]
+    \item Key point 3 about Method A.
+    \item Key point 4 about Method A.
+\end{enumerate}
+\end{minipage}} & 
+\begin{minipage}{6cm}
+\begin{enumerate}[leftmargin=*, nosep, resume]
+    \item Key point 5 about Method B.
+    \item Key point 6 about Method B.
+\end{enumerate}
+\end{minipage} \\ \cline{2-2}
+& \begin{minipage}{6cm}
+\begin{enumerate}[leftmargin=*, nosep, resume]
+    \item Key point 7 about Method B.
+    \item Key point 8 about Method B.
+\end{enumerate}
+\end{minipage} \\ \hline
+\end{tabular}
+\end{table}
+
+\section*{References}
+\begin{thebibliography}{9}
+\bibitem{ref1} Author, A. A. (Year). \textit{Title of work}. Publisher.
+\bibitem{ref2} Author, B. B. (Year). \textit{Title of work}. Journal Name, \textit{Volume}(Issue), Page Range.
+\bibitem{ref3} Author, C. C. (Year). \textit{Title of work}. Retrieved from https://www.example.com
+\end{thebibliography}
+
+\end{document}",Manual
+EDCF9E23,Hard,"Create a component for a scientific document with a layout that combines a  header, footer, and alternating odd-even page elements with a multi-page table containing nested figures, mathematical expressions, and references. The header must include the document title aligned to the left on even pages and the chapter name aligned to the right on odd pages. The footer should contain the page number centered on odd pages and a formatted text, such as ""Draft – Confidential,"" on even pages. The multi-page table should span at least three pages and include alternating row colors, with figures embedded in certain cells.","\documentclass[a4paper,11pt]{book}
+\usepackage{longtable}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{enumitem}
+
+\geometry{top=1in, bottom=1in, left=1in, right=1in}
+
+% Set up header and footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\textit{Document Title}}
+\fancyhead[RO]{\textit{Chapter Name}}
+\fancyfoot[LE]{\textit{Draft – Confidential}}
+\fancyfoot[RO]{\thepage}
+
+
+\begin{document}
+
+\chapter{Introduction}
+\section*{Complex Multi-Page Table with Figures and Math}
+
+\begin{longtable}{|c|p{3cm}|p{5cm}|p{5cm}|}
+\hline
+\textbf{Test ID} & \textbf{Description} & \textbf{Details with Figures} & \textbf{Mathematical Results} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Test ID} & \textbf{Description} & \textbf{Details with Figures} & \textbf{Mathematical Results} \\
+\hline
+\endhead
+
+T1 & 
+Experiment 1: Thermal Analysis & 
+\includegraphics[width=3cm]{example-image} \newline
+Graphical representation of thermal variations over time. &
+\begin{minipage}[t]{\linewidth}
+\[
+\int_{0}^{t} e^{-kx} \, dx = \frac{1}{k}(1 - e^{-kt})
+\]
+\end{minipage} \\
+\hline
+
+T2 & 
+Experiment 2: Humidity Check \newline
+\begin{itemize}[leftmargin=*]
+    \item Step 1: Calibration
+    \item Step 2: Data Collection
+    \begin{itemize}
+        \item Substep A: Sensor Setup
+        \item Substep B: Environmental Control
+    \end{itemize}
+\end{itemize} &
+\includegraphics[width=3cm]{example-image-a} \newline
+Detailed comparison of measured values with theoretical models. &
+\begin{minipage}[t]{\linewidth}
+\[
+f(x) = \sum_{n=0}^{\infty} \frac{x^n}{n!}
+\]
+\end{minipage} \\
+\hline
+
+T3 & 
+Experiment 3: Pressure Variability & 
+\includegraphics[width=3cm]{example-image-b} \newline
+Pressure variations and their correlation with temperature changes. &
+\begin{minipage}[t]{\linewidth}
+\[
+P = \frac{nRT}{V}
+\]
+\end{minipage} \\
+\hline
+
+T2 & 
+Experiment 2: Humidity Check \newline
+\begin{itemize}[leftmargin=*]
+    \item Step 1: Calibration
+    \item Step 2: Data Collection
+    \begin{itemize}
+        \item Substep A: Sensor Setup
+        \item Substep B: Environmental Control
+    \end{itemize}
+\end{itemize} &
+\includegraphics[width=3cm]{example-image-a} \newline
+Detailed comparison of measured values with theoretical models. &
+\begin{minipage}[t]{\linewidth}
+\[
+f(x) = \sum_{n=0}^{\infty} \frac{x^n}{n!}
+\]
+\end{minipage} \\
+\hline
+
+T2 & 
+Experiment 2: Humidity Check \newline
+\begin{itemize}[leftmargin=*]
+    \item Step 1: Calibration
+    \item Step 2: Data Collection
+    \begin{itemize}
+        \item Substep A: Sensor Setup
+        \item Substep B: Environmental Control
+    \end{itemize}
+\end{itemize} &
+\includegraphics[width=3cm]{example-image-a} \newline
+Detailed comparison of measured values with theoretical models. &
+\begin{minipage}[t]{\linewidth}
+\[
+f(x) = \sum_{n=0}^{\infty} \frac{x^n}{n!}
+\]
+\end{minipage} \\
+\hline
+
+T2 & 
+Experiment 2: Humidity Check \newline
+\begin{itemize}[leftmargin=*]
+    \item Step 1: Calibration
+    \item Step 2: Data Collection
+    \begin{itemize}
+        \item Substep A: Sensor Setup
+        \item Substep B: Environmental Control
+    \end{itemize}
+\end{itemize} &
+\includegraphics[width=3cm]{example-image-a} \newline
+Detailed comparison of measured values with theoretical models. &
+\begin{minipage}[t]{\linewidth}
+\[
+f(x) = \sum_{n=0}^{\infty} \frac{x^n}{n!}
+\]
+\end{minipage} \\
+\hline
+
+T2 & 
+Experiment 2: Humidity Check \newline
+\begin{itemize}[leftmargin=*]
+    \item Step 1: Calibration
+    \item Step 2: Data Collection
+    \begin{itemize}
+        \item Substep A: Sensor Setup
+        \item Substep B: Environmental Control
+    \end{itemize}
+\end{itemize} &
+\includegraphics[width=3cm]{example-image-a} \newline
+Detailed comparison of measured values with theoretical models. &
+\begin{minipage}[t]{\linewidth}
+\[
+f(x) = \sum_{n=0}^{\infty} \frac{x^n}{n!}
+\]
+\end{minipage} \\
+\hline
+
+% Add more rows as needed
+\caption{\textit{Multi-page table with nested elements, equations, and figures.}}
+\label{tab:complex-table}
+\end{longtable}
+
+% Add references
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}",Manual
+78B92E3C,Hard,"Create a document section with a complex table. The table must span two pages and dynamically adjust its width based on the text content in its columns. The first column of the table should list numbered experimental methods, while the second contains multi-level enumerations describing each method in detail. The third column must include figures with captions. Additionally, the first column's rows should alternate between bold and italicized text styles. Use footnotes to describe document purpose and make sure to add page numbers in the center.","\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{fancyhdr}
+\usepackage{geometry}
+
+% Set up page layout
+\geometry{margin=1in}
+
+% Define header and footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage} % Centered page number in footer
+
+% Define custom enumeration
+\newlist{methoddescription}{enumerate}{3}
+\setlist[methoddescription]{label*=\arabic*., leftmargin=*}
+
+\title{Document Title}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section*{Complex Table with Experimental Methods}
+
+This section presents a complex table spanning two pages. It dynamically adjusts column widths based on content. The first column lists numbered experimental methods, the second contains detailed descriptions using multi-level enumerations, and the third includes figures with captions. Table rows alternate between bold and italicized text styles.
+
+\begin{longtable}{|p{3cm}|p{6cm}|p{5cm}|}
+\caption{Experimental Methods with Descriptions and Figures} \label{tab:methods} \\
+\hline
+\textbf{Method} & \textbf{Description} & \textbf{Figures} \\ \hline
+\endfirsthead
+\multicolumn{3}{c}%
+{{\bfseries \tablename\ \thetable{} -- continued from previous page}} \\
+\hline
+\textbf{Method} & \textbf{Description} & \textbf{Figures} \\ \hline
+\endhead
+\hline
+\multicolumn{3}{r}{{Continued on next page}} \\
+\endfoot
+\hline
+\multicolumn{3}{l}{\footnotesize \textit{Footnote: This table alternates row styles and adjusts dynamically to content.}} \\
+\endlastfoot
+
+\textbf{1. Method A} & 
+\begin{methoddescription}
+    \item Step 1: Gather materials
+    \item Step 2: Conduct experiments
+    \begin{methoddescription}
+        \item Substep 2.1: Data collection
+        \item Substep 2.2: Analysis
+    \end{methoddescription}
+\end{methoddescription} & 
+\begin{minipage}[t]{\linewidth}
+\centering
+\includegraphics[width=0.9\linewidth]{figure1.png} 
+\end{minipage} \\ \hline
+
+\textit{2. Method B} & 
+\begin{methoddescription}
+    \item Step 1: Calibration
+    \item Step 2: Data processing
+\end{methoddescription} & 
+\begin{minipage}[t]{\linewidth}
+\centering
+\includegraphics[width=0.9\linewidth]{figure2.png} 
+\end{minipage} \\ \hline
+
+\textbf{3. Method C} & 
+\begin{methoddescription}
+    \item Step 1: Initial setup
+    \item Step 2: Execution
+    \begin{methoddescription}
+        \item Substep 2.1: Refinement
+        \item Substep 2.2: Validation
+    \end{methoddescription}
+\end{methoddescription} & 
+\begin{minipage}[t]{\linewidth}
+\centering
+\includegraphics[width=0.9\linewidth]{figure3.png} 
+\end{minipage} \\ \hline
+
+\end{longtable}
+
+\noindent \footnotesize \textit{Footnote: This document provides an overview of experimental methods with dynamic table formatting and alternate row styles.}
+
+\end{document}",Manual
+69A085C7,Hard,"Produce a figure with four distinct imagesone below another
+
+Panel A: Display a scatter plot. The x-axis should be labeled ""Independent Variable (Units: meters per second squared),"" and the y-axis should be labeled ""Dependent Variable (Units: Joules)."" 
+Panel B: Show a horizontal bar chart 
+Panel C: Insert a small table summarizing key statistics. This table should have three columns: ""Statistic,"" ""Value,"" and ""Units."" The table should have a double horizontal line at the top and bottom and a single horizontal line separating the header row from the data rows. T
+Panel D: Display an image file named ""image_panel_d.png,"" scaled to occupy 80% of the panel's width.","\documentclass{article}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{pgfplots}
+
+\pgfplotsset{compat=1.18}
+
+\begin{document}
+
+\begin{figure}[h!]
+    \centering
+
+    % Panel A: Scatter Plot
+    \begin{subfigure}[b]{0.45\textwidth}
+        \centering
+        \begin{tikzpicture}
+            \begin{axis}[
+                xlabel={Independent Variable (Units: meters per second squared)},
+                ylabel={Dependent Variable (Units: Joules)},
+                width=\textwidth,
+                grid=major,
+                scatter/classes={a={mark=square*,blue},b={mark=triangle*,red}},
+                ]
+                \addplot[scatter,only marks,scatter src=explicit symbolic]
+                coordinates {
+                    (1,2) [a]
+                    (2,4) [b]
+                    (3,6) [a]
+                    (4,8) [b]
+                };
+            \end{axis}
+        \end{tikzpicture}
+        \caption{Panel A: Scatter plot.}
+        \label{fig:scatter}
+    \end{subfigure}
+    \hfill
+
+    % Panel B: Horizontal Bar Chart
+    \begin{subfigure}[b]{0.45\textwidth}
+        \centering
+        \begin{tikzpicture}
+            \begin{axis}[
+                xbar,
+                symbolic y coords={Category A, Category B, Category C},
+                ytick=data,
+                width=\textwidth,
+                xlabel={Values},
+                ylabel={Categories},
+                ]
+                \addplot coordinates {(10,Category A) (15,Category B) (20,Category C)};
+            \end{axis}
+        \end{tikzpicture}
+        \caption{Panel B: Horizontal bar chart.}
+        \label{fig:barchart}
+    \end{subfigure}
+    \vspace{1cm}
+
+    % Panel C: Table of Key Statistics
+    \begin{subfigure}[b]{0.45\textwidth}
+        \centering
+        \begin{tabular}{|c|c|c|}
+            \hline\hline
+            \textbf{Statistic} & \textbf{Value} & \textbf{Units} \\ \hline
+            Mean & 10.5 & Joules \\ \hline
+            Std Dev & 2.3 & Joules \\ \hline
+            Max & 15.0 & Joules \\ \hline\hline
+        \end{tabular}
+        \caption{Panel C: Table summarizing key statistics.}
+        \label{fig:table}
+    \end{subfigure}
+    \hfill
+
+    % Panel D: Image
+    \begin{subfigure}[b]{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.8\textwidth]{image_panel_d.png}
+        \caption{Panel D: Image file scaled to 80\% of the panel's width.}
+        \label{fig:image}
+    \end{subfigure}
+
+    \caption{Figure with four distinct images arranged in a 2x2 grid.}
+    \label{fig:grid}
+\end{figure}
+
+\end{document}",Manual
+45F720F4,Hard,"Create a component of a scientific document that includes a highly customized table. This table should present results from an experimental study involving various test conditions. The table must have multiple rows and columns, where the first column represents the ""Test ID,"" followed by multiple columns for ""Condition A,"" ""Condition B,"" ""Condition C,"" etc. The data should be in decimal format with at least two decimal places, and it should span several rows. For the column headers, use a larger, bold font and center-align the text. Make the table look professional with alternating row colors. Additionally, include a caption at the top of the table that describes the data, with the caption in italics. Add a note below the table that explains how to interpret the results, and this note should use a small font size. Ensure that you have at least 10 rows of data and at least 6 columns in the table. Furthermore, integrate a complex referencing style where each row's ID is clickable, directing the reader to a corresponding section or page within the document, with the citation style properly integrated.","\documentclass{article}
+\usepackage{longtable} % For multi-page tables
+\usepackage{graphicx} % For advanced table formatting
+\usepackage[table,xcdraw]{xcolor} % For row colors
+\usepackage{hyperref} % For clickable references
+\usepackage{amsmath} % For math formatting
+\usepackage{caption} % For captions
+
+\begin{document}
+
+\section*{Experimental Results}
+
+\begin{table}[ht]
+\centering
+\caption{\textit{Results from the Experimental Study: Test Conditions and Measurements.}}
+\begin{longtable}{|c|c|c|c|c|c|}
+\hline
+\multicolumn{6}{|c|}{\textbf{Experimental Results for Various Test Conditions}} \\
+\hline
+\textbf{Test ID} & \textbf{Condition A} & \textbf{Condition B} & \textbf{Condition C} & \textbf{Condition D} & \textbf{Condition E} \\
+\hline
+\endfirsthead
+\hline
+\multicolumn{6}{|c|}{\textbf{(Continued from previous page)}} \\
+\hline
+\textbf{Test ID} & \textbf{Condition A} & \textbf{Condition B} & \textbf{Condition C} & \textbf{Condition D} & \textbf{Condition E} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+% Data rows with alternating colors and varying line thickness
+\href{#TestID1}{\textbf{Test 1}} & 12.45 & 7.30 & 5.23 & 8.91 & 3.44 \\ \hline
+\rowcolor[HTML]{D6EAF8}
+\href{#TestID2}{\textbf{Test 2}} & 8.31 & 7.84 & 3.21 & 5.65 & 2.99 \\ \hline
+\href{#TestID3}{\textbf{Test 3}} & 13.67 & 5.55 & 7.12 & 9.45 & 4.89 \\ \hline
+\rowcolor[HTML]{D6EAF8}
+\href{#TestID4}{\textbf{Test 4}} & 9.11 & 8.32 & 6.53 & 5.29 & 4.00 \\ \hline
+\href{#TestID5}{\textbf{Test 5}} & 10.21 & 6.44 & 4.56 & 7.67 & 3.35 \\ \hline
+\rowcolor[HTML]{D6EAF8}
+\href{#TestID6}{\textbf{Test 6}} & 15.34 & 9.12 & 7.22 & 8.11 & 5.67 \\ \hline
+\href{#TestID7}{\textbf{Test 7}} & 11.50 & 7.78 & 5.10 & 9.05 & 3.95 \\ \hline
+\rowcolor[HTML]{D6EAF8}
+\href{#TestID8}{\textbf{Test 8}} & 14.13 & 8.65 & 7.45 & 9.20 & 6.02 \\ \hline
+\href{#TestID9}{\textbf{Test 9}} & 12.25 & 6.34 & 5.89 & 8.56 & 4.21 \\ \hline
+\rowcolor[HTML]{D6EAF8}
+\href{#TestID10}{\textbf{Test 10}} & 9.99 & 7.99 & 6.22 & 8.80 & 5.40 \\ \hline
+\end{longtable}
+
+\textit{\small{Note: In this table, ""Condition A"" refers to the first test condition, with subsequent conditions describing different experimental settings. Rows are color-coded to highlight significant results; higher values are shown in blue, while lower values are shown in lighter tones. The ""Test ID"" is clickable and will navigate the reader to the corresponding section for detailed discussion.}}
+
+\end{table}
+
+\end{document}",Manual
+71DF7898,Hard,"Create a 3-level nested list. Start by designing the outermost list with items that use bold text to clearly highlight the primary topics. Within each main item, include a second-level list where the text is italicized for emphasis and distinguishable from the first-level items. Each second-level item should incorporate an image that is accompanied by a caption describing its content, ensuring the image is neatly aligned with the text. For the third level, create sub-items that use a smaller font size to differentiate them as details under the second level. Adjust the spacing between the text and images to maintain a clean, professional layout, and ensure the nested list is indented consistently at each level for clarity and readability. Finally, include an overarching title or heading above the list to introduce its purpose and structure to the reader.","\documentclass{article}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{caption}
+
+\begin{document}
+
+\section*{Nested List with Images and Captions}
+
+\begin{itemize}
+    \item \textbf{Primary Topic 1}
+    \begin{itemize}
+        \item \textit{Secondary Item 1}
+        \begin{itemize}
+            \item {\small Detail 1 for Secondary Item 1}
+            \item {\small Detail 2 for Secondary Item 1}
+        \end{itemize}
+        \begin{figure}[h!]
+            \centering
+            \includegraphics[width=0.4\textwidth]{example-image-a}
+            \caption{Description of Image A}
+        \end{figure}
+        
+        \item \textit{Secondary Item 2}
+        \begin{itemize}
+            \item {\small Detail 1 for Secondary Item 2}
+            \item {\small Detail 2 for Secondary Item 2}
+        \end{itemize}
+        \begin{figure}[h!]
+            \centering
+            \includegraphics[width=0.4\textwidth]{example-image-b}
+            \caption{Description of Image B}
+        \end{figure}
+    \end{itemize}
+    
+    \item \textbf{Primary Topic 2}
+    \begin{itemize}
+        \item \textit{Secondary Item 3}
+        \begin{itemize}
+            \item {\small Detail 1 for Secondary Item 3}
+            \item {\small Detail 2 for Secondary Item 3}
+        \end{itemize}
+        \begin{figure}[h!]
+            \centering
+            \includegraphics[width=0.4\textwidth]{example-image-c}
+            \caption{Description of Image C}
+        \end{figure}
+        
+        \item \textit{Secondary Item 4}
+        \begin{itemize}
+            \item {\small Detail 1 for Secondary Item 4}
+            \item {\small Detail 2 for Secondary Item 4}
+        \end{itemize}
+        \begin{figure}[h!]
+            \centering
+            \includegraphics[width=0.4\textwidth]{example-image}
+            \caption{Description of Image D}
+        \end{figure}
+    \end{itemize}
+\end{itemize}
+
+\end{document}",Manual
+456018F8,Hard,"Create a LaTeX code snippet that orients a page in the portrait mode. Then, add alternate headers saying 'Restricted' and 'Confidential' on even and odd pages respectively. The footers should have page numbers aligned to left and right on alternate pages. Make sure to include atleast 4 pages in the document. End with a figure in the appendix.","\documentclass[a4paper,12pt,twoside]{article} % Add 'twoside' option
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{lipsum} % For dummy text
+\usepackage{lastpage} % For total page count
+
+% Set up dynamic header and footer
+\pagestyle{fancy}
+\fancyhf{} % Clear default headers and footers
+
+% Define headers for even and odd pages
+\fancyhead[CE]{\textit{Restricted}} % Even page header
+\fancyhead[CO]{\textit{Confidential}} % Odd page header
+
+% Define footers for even and odd pages
+\fancyfoot[LE]{\thepage} % Page number on the left for even pages
+\fancyfoot[RO]{\thepage} % Page number on the right for odd pages
+
+\title{Document Title}
+\date{}
+
+\begin{document}
+\maketitle
+
+% Add content to create at least 4 pages
+\section*{Introduction}
+\lipsum[1-3] % Dummy text for content
+
+\section*{Methodology}
+\lipsum[4-6] % Dummy text for content
+
+\section*{Results}
+\lipsum[7-9] % Dummy text for content
+
+\section*{Conclusion}
+\lipsum[10-12] % Dummy text for content
+
+% Appendix with a figure
+\appendix
+\section*{Appendix}
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.5\textwidth]{example-image} % Replace with your figure file
+\caption{An example figure in the appendix.}
+\end{figure}
+
+\end{document}",Manual
+F767B506,Hard,"Create a LaTeX section that integrates a three-level hierarchical list with a structured table. The list must have mixed numbering and bullet styles (e.g., Roman numerals at the top level, alphabets at the second level, and filled circles at the third level), with cross-references linking each item to specific rows in the table. The table footer must explain the formatting rules. Introduce deliberate layout constraints to ensure content dynamically adjusts based on paper size. Follow each instruction to your absolute best.","\documentclass[a4paper,12pt]{article}
+\usepackage{enumitem} % For custom list styles
+\usepackage{array} % For table formatting
+\usepackage{hyperref} % For cross-referencing
+\usepackage{geometry} % For dynamic layout adjustments
+
+% Set up custom list styles
+\setlist[enumerate,1]{label=\Roman*., ref=\Roman*} % Top level: Roman numerals
+\setlist[enumerate,2]{label=\alph*., ref=\alph*} % Second level: Alphabets
+\setlist[enumerate,3]{label=\textbullet, ref=\textbullet} % Third level: Filled circles
+
+% Define dynamic layout constraints
+\geometry{
+    a4paper,
+    margin=1in,
+    includeheadfoot
+}
+
+\title{Document Title}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Hierarchical List and Structured Table}
+
+This section integrates a three-level hierarchical list with a structured table. Each list item is cross-referenced to specific rows in the table.
+
+% Hierarchical list
+\begin{enumerate}
+    \item Top Level Item \label{item:I}
+    \begin{enumerate}
+        \item Second Level Item \label{item:a}
+        \begin{enumerate}
+            \item Third Level Item \label{item:bullet1}
+        \end{enumerate}
+    \end{enumerate}
+    \item Another Top Level Item \label{item:II}
+    \begin{enumerate}
+        \item Second Level Item \label{item:b}
+        \begin{enumerate}
+            \item Third Level Item \label{item:bullet2}
+        \end{enumerate}
+    \end{enumerate}
+\end{enumerate}
+
+% Structured table
+\begin{table}[h!]
+\centering
+\caption{Structured Table with Cross-References}
+\begin{tabular}{|p{3cm}|p{3cm}|p{3cm}|}
+\hline
+\textbf{Row} & \textbf{Description} & \textbf{Linked List Item} \\ \hline
+Row 1 & Description for Row 1 & \ref{item:I} \\ \hline
+Row 2 & Description for Row 2 & \ref{item:a} \\ \hline
+Row 3 & Description for Row 3 & \ref{item:bullet1} \\ \hline
+Row 4 & Description for Row 4 & \ref{item:II} \\ \hline
+Row 5 & Description for Row 5 & \ref{item:b} \\ \hline
+Row 6 & Description for Row 6 & \ref{item:bullet2} \\ \hline
+\end{tabular}
+\caption*{Table Footer: This table uses cross-references to link rows to specific items in the hierarchical list.}
+\end{table}
+
+\end{document}",Manual
+642CDF1D,Hard,"Create a table that spans multiple pages with alternating row colors, where each cell can contain both text and images. The table should have a header that repeats on each page, with different content on odd and even pages. The table should include hyperlinks to external sources within the table cells.","\documentclass[a4paper,12pt]{article}
+\usepackage{longtable} % For multi-page tables
+\usepackage{array} % For table alignment
+\usepackage{graphicx} % For images
+\usepackage[table,xcdraw]{xcolor} % For alternating row colors
+\usepackage{hyperref} % For hyperlinks
+\usepackage{fancyhdr} % For custom headers and footers
+\usepackage{lipsum} % For placeholder text
+
+% Define alternating row colors
+\rowcolors{2}{gray!20}{white}
+
+
+
+\begin{document}
+
+\section*{Multi-Page Table with Alternating Headers and Row Colors}
+
+\begin{longtable}{|m{3cm}|m{5cm}|m{6cm}|}
+    \hline
+    \rowcolor{blue!30}
+    \textbf{Column 1 (Odd Page Header)} & \textbf{Column 2 (Odd Page Header)} & \textbf{Column 3 (Odd Page Header)} \\
+    \endfirsthead
+    \hline
+    \rowcolor{green!30}
+    \textbf{Column 1 (Even Page Header)} & \textbf{Column 2 (Even Page Header)} & \textbf{Column 3 (Even Page Header)} \\
+    \endhead
+    \hline
+    \multicolumn{3}{r}{\footnotesize Continued on next page} \\
+    \endfoot
+    % Table content
+    Row 1, Cell 1 & Row 1, Cell 2: \includegraphics[width=2cm]{example-image} & Row 1, Cell 3: \href{https://www.example.com}{External Link} \\ \hline
+    Row 2, Cell 1: \lipsum[1][1-3] & Row 2, Cell 2: \includegraphics[width=2cm]{example-image} & Row 2, Cell 3: \href{https://www.example.com}{External Link} \\ \hline
+    Row 3, Cell 1: \lipsum[2][1-3] & Row 3, Cell 2: \includegraphics[width=2cm]{example-image} & Row 3, Cell 3: \href{https://www.example.com}{External Link} \\ \hline
+    Row 4, Cell 1: \lipsum[3][1-3] & Row 4, Cell 2: \includegraphics[width=2cm]{example-image} & Row 4, Cell 3: \href{https://www.example.com}{External Link} \\ \hline
+    Row 5, Cell 1: \lipsum[3][1-3] & Row 4, Cell 2: \includegraphics[width=2cm]{example-image} & Row 4, Cell 3: \href{https://www.example.com}{External Link} \\ \hline
+    Row 6, Cell 1: \lipsum[3][1-3] & Row 4, Cell 2: \includegraphics[width=2cm]{example-image} & Row 4, Cell 3: \href{https://www.example.com}{External Link} \\ \hline
+    Row 7, Cell 1: \lipsum[3][1-3] & Row 4, Cell 2: \includegraphics[width=2cm]{example-image} & Row 4, Cell 3: \href{https://www.example.com}{External Link} \\ \hline
+    Row 8, Cell 1: \lipsum[3][1-3] & Row 4, Cell 2: \includegraphics[width=2cm]{example-image} & Row 4, Cell 3: \href{https://www.example.com}{External Link} \\ \hline
+    Row 9, Cell 1: \lipsum[3][1-3] & Row 4, Cell 2: \includegraphics[width=2cm]{example-image} & Row 4, Cell 3: \href{https://www.example.com}{External Link} \\ \hline
+    Row 10, Cell 1: \lipsum[3][1-3] & Row 4, Cell 2: \includegraphics[width=2cm]{example-image} & Row 4, Cell 3: \href{https://www.example.com}{External Link} \\ \hline
+    Row 11, Cell 1: \lipsum[3][1-3] & Row 4, Cell 2: \includegraphics[width=2cm]{example-image} & Row 4, Cell 3: \href{https://www.example.com}{External Link} \\ \hline
+    Row 12, Cell 1: \lipsum[3][1-3] & Row 4, Cell 2: \includegraphics[width=2cm]{example-image} & Row 4, Cell 3: \href{https://www.example.com}{External Link} \\ \hline
+    % Add as many rows as needed for the multi-page table
+\end{longtable}
+
+\end{document}",Manual
+40F05998,Hard,"Create a document which has list of figures and a list of tables, each with entries for four figures and four tables. Each figure and table should be labeled with a number and should include a caption that is typeset in a specific font style. The document should also include a bibliography with entries for total of exact seven references, each with a specific formatting style. The bibliography should be divided into two sections: one for journal articles and one for conference proceedings. Use a package that provides advanced formatting options for title pages, tables of contents, and bibliographies, and another package that provides support for cross-referencing sections and subsections. Additionally, use a package that provides support for formatting journal articles and conference proceedings in the bibliography.","\documentclass[a4paper,12pt]{article}
+\usepackage{titlesec} % Advanced title formatting
+\usepackage{tocloft} % Advanced table of contents formatting
+\usepackage{graphicx} % For including figures
+\usepackage{array} % For table formatting
+\usepackage{caption} % For custom captions
+\usepackage{hyperref} % For cross-referencing
+\usepackage[backend=biber,style=numeric,sorting=none]{biblatex} % Advanced bibliography formatting
+\usepackage{datetime} % For timestamp in footer
+
+% Customize caption font style
+\captionsetup[figure]{font={small, it}}
+\captionsetup[table]{font={small, bf}}
+
+% Set up hyperref for cross-referencing
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    filecolor=blue,
+    urlcolor=blue
+}
+
+% Add bibliography file
+\addbibresource{references.bib} % Create a separate .bib file for references
+
+% Title page setup
+\title{Document with Figures, Tables, and Bibliography}
+\author{Author Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+% Table of Contents, List of Figures, and List of Tables
+\tableofcontents
+\listoffigures
+\listoftables
+
+\newpage
+
+% Figures
+\section{Figures}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{figure1.png}
+    \caption{First figure with a custom caption.}
+    \label{fig:1}
+\end{figure}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{figure2.png}
+    \caption{Second figure with a custom caption.}
+    \label{fig:2}
+\end{figure}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{figure3.png}
+    \caption{Third figure with a custom caption.}
+    \label{fig:3}
+\end{figure}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{figure4.png}
+    \caption{Fourth figure with a custom caption.}
+    \label{fig:4}
+\end{figure}
+
+% Tables
+\section{Tables}
+\begin{table}[h!]
+    \centering
+    \caption{First table with a custom caption.}
+    \label{tab:1}
+    \begin{tabular}{|c|c|}
+        \hline
+        Column 1 & Column 2 \\ \hline
+        Data 1 & Data 2 \\ \hline
+    \end{tabular}
+\end{table}
+
+\begin{table}[h!]
+    \centering
+    \caption{Second table with a custom caption.}
+    \label{tab:2}
+    \begin{tabular}{|c|c|}
+        \hline
+        Column 1 & Column 2 \\ \hline
+        Data 3 & Data 4 \\ \hline
+    \end{tabular}
+\end{table}
+
+\begin{table}[h!]
+    \centering
+    \caption{Third table with a custom caption.}
+    \label{tab:3}
+    \begin{tabular}{|c|c|}
+        \hline
+        Column 1 & Column 2 \\ \hline
+        Data 5 & Data 6 \\ \hline
+    \end{tabular}
+\end{table}
+
+\begin{table}[h!]
+    \centering
+    \caption{Fourth table with a custom caption.}
+    \label{tab:4}
+    \begin{tabular}{|c|c|}
+        \hline
+        Column 1 & Column 2 \\ \hline
+        Data 7 & Data 8 \\ \hline
+    \end{tabular}
+\end{table}
+
+% Bibliography
+\section*{Bibliography}
+\subsection*{Journal Articles}
+\printbibliography[heading=none,type=article] % Filters journal articles
+
+\subsection*{Conference Proceedings}
+\printbibliography[heading=none,type=inproceedings] % Filters conference proceedings
+
+\end{document}",Manual
+EA386585,Hard,"Create an intricate scientific figure that combines multiple figures as main figures, each with distinct formatting and cross-references, nested inside a larger layout that organizes them into a grid. Have a footnote cross-reference each figure. Add a table referencing each figure and subsections in the methodology section. Add an equation with a label below it. The spacing between the sub-figures should be consistent. Each figure should be referenced in the text of the document, and the figure number should automatically update if figures are added or removed. The entire layout should use external packages for styling and managing figures, one for handling tables, and a third for creating clickable references within the captions.","\documentclass{article}
+\usepackage{graphicx} % For managing images
+\usepackage{subcaption} % For creating subfigures
+\usepackage{caption} % For customizing captions
+\usepackage{tikz} % For plotting graphs and drawing
+\usepackage{hyperref} % For hyperlinks and cross-references
+\usepackage{geometry} % For page layout control
+\usepackage{longtable} % For long tables and references
+\geometry{a4paper, margin=1in} % Set page margins
+
+\begin{document}
+
+\begin{figure}[h]
+    \centering
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{chart1.jpg}
+        \caption[Sub-figure 1]{This is the first sub-figure. It shows the trend of data over time. Note how the data fluctuates significantly. \textit{See Equation~\ref{eqn:example} for detailed description of the model.}}
+        \label{fig:sub1}
+    \end{minipage} \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{graph1.png}
+        \caption[Sub-figure 2]{This graph represents the data points in a scatter plot. Each point is color-coded based on a third variable. \textit{See Section~\ref{sec:method} for the methodology used.}}
+        \label{fig:sub2}
+    \end{minipage}
+
+    \vskip 0.5cm
+
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{chart2.png}
+        \caption[Sub-figure 3]{This bar chart compares the performance of different test groups. The bars are labeled according to test conditions. The full description is explained in Section~\ref{sec:comparison}.}
+        \label{fig:sub3}
+    \end{minipage} \hfill
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{image1.jpg}
+        \caption[Sub-figure 4]{An image of the experimental setup. Details of this setup can be found in the method section. A detailed breakdown of the equipment used is available in the supplementary material.}
+        \label{fig:sub4}
+    \end{minipage}
+    \vskip 0.5cm
+
+    \footnote{}{This figure showcases various experimental results, including statistical analysis and visual data presentation. Each sub-figure highlights different aspects of the experiment, such as data trends, statistical differences, and experimental setup. Refer to the following figures for more detailed visual breakdowns: Figure~\ref{fig:sub1}, Figure~\ref{fig:sub2}, and Figure~\ref{fig:sub3}.}
+    \label{fig:main}
+\end{figure}
+
+\begin{longtable}{|c|l|r|}
+    \caption{List of Figures in this Section} \\
+    \hline
+    \textbf{Figure Number} & \textbf{Description} & \textbf{Reference} \\
+    \hline
+    \endfirsthead
+    \hline
+    \textbf{Figure Number} & \textbf{Description} & \textbf{Reference} \\
+    \hline
+    \endhead
+    \hline
+    \ref{fig:sub1} & Data Trend Over Time & Section~\ref{sec:data} \\
+    \hline
+    \ref{fig:sub2} & Scatter Plot of Experimental Results & Section~\ref{sec:scatter} \\
+    \hline
+    \ref{fig:sub3} & Comparison of Test Groups & Section~\ref{sec:comparison} \\
+    \hline
+    \ref{fig:sub4} & Experimental Setup Image & Section~\ref{sec:setup} \\
+    \hline
+\end{longtable}
+
+\begin{equation}
+    y = mx + b
+    \label{eqn:example}
+\end{equation}
+
+\section{Methodology} \label{sec:method}
+This section discusses the methodology used in conducting the experiments...
+\subsection{Subsection 1 - Data}\label{sec:data}
+...
+\subsection{Subsection 2 - Scatter}\label{sec:scatter}
+...
+\subsection{Subsection 3 - Comparison}\label{sec:comparison}
+...
+\subsection{Subsection 4 - Setup}\label{sec:setup}
+...
+
+\section{Comparison of Test Results} \label{sec:test}
+This section presents the detailed comparison between the different test conditions...
+
+\end{document}",Manual
+CA448641,Hard,"Create a mathematical document section for proofs with diagrams. Also, supplement the document with an image that has a specific width and height. The image should be centered on the page, and should have a caption and a label. Also, make the image appear on a new page. Finally, reference the image in a textual paragraph","\documentclass[10pt]{article}
+\usepackage{amsmath} % For mathematical proofs
+\usepackage{graphicx} % For including images
+\usepackage{caption} % For captions
+\usepackage{lipsum} % For sample text
+\usepackage{fancyhdr} % For page styling
+
+% Page setup
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage} % Page number in footer
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\begin{document}
+
+\section{Proofs with Diagrams}
+
+\lipsum[1] % Sample text before the diagram
+
+\newpage % Start a new page for the image
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.8\textwidth, height=0.6\textheight]{example-image} % Adjust the file name as needed
+  \caption{An example diagram for the proof}
+  \label{fig:proof-diagram}
+\end{figure}
+
+\lipsum[2] % Sample text after the diagram
+
+As shown in Figure \ref{fig:proof-diagram}, the diagram supports our proof and visually represents the key concepts.
+
+\end{document}",Manual

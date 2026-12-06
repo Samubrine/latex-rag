@@ -1,0 +1,18 @@
+{
+  "task": "012-run-pilot3",
+  "status": "BLOCKED_INSUFFICIENT_BALANCE",
+  "prompts_file": "runs/pilot3/prompts.jsonl",
+  "prompts_sha256": "ec9b703121f48ab4e9f0c02957a992063a3070c1c41727fe03223be07beb0848",
+  "model": "deepseek-flash",
+  "rows_total": 55,
+  "keys_total": 41,
+  "expected_keys": 600,
+  "keys_done_finish_not_length": 37,
+  "keys_still_length": 4,
+  "fail_lines": 14,
+  "errors": {
+    "HTTP 402 Insufficient Balance": 13,
+    "HTTP 429 concurrency limit": 1
+  },
+  "note": "Stopped task-44 immediately on HTTP 402 so no extra error rows are appended. Resume by re-running the exact 012 command after topping up ..\deepseek.env balance, then run once with --max-tokens 32000 for any finish==length rows."
+}

@@ -1,0 +1,1752 @@
+[
+    {
+        "ID": "02BE9B93",
+        "Task Instructions": "Create a document with a title, author, and date. Then include a section, a subsection, and a paragraph to explain a topic of your choice.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\title{Exploring the Universe}\r\n\\author{John Doe}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\r\n\\maketitle\r\n\r\n\\section{Introduction to Astronomy}\r\nAstronomy is the scientific study of celestial objects, space, and the universe as a whole.\r\n\r\n\\subsection{The Solar System}\r\nThe Solar System is composed of the Sun, eight planets, and various other celestial bodies such as moons, asteroids, and comets. It is a fascinating subject that helps us understand our place in the universe.\r\n\r\n\\paragraph{Planets}\r\nThe planets in our Solar System are diverse in size, composition, and environment. For instance, Mercury is the smallest planet and closest to the Sun, while Jupiter is the largest and known for its Great Red Spot, a storm larger than Earth.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "02E25487",
+        "Task Instructions": "Include a mathematical equation with a fraction, a square root, and an integral, displayed on its own line.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \\[ \\int_0^\\infty \frac{\\sqrt{x}}{1+x^2} \\, dx \\] \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "036535D2",
+        "Task Instructions": "Create a document with multiple citations in a single sentence. Separate the citations with commas.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\begin{document}\r\n\r\nThis is a sentence with multiple citations \\cite{ref1, ref2, ref3}.\r\n\r\n\begin{thebibliography}{9}\r\n\bibitem{ref1} Reference 1\r\n\bibitem{ref2} Reference 2\r\n\bibitem{ref3} Reference 3\r\n\\end{thebibliography}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Llama3.3-70b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "03A07580",
+        "Task Instructions": "Write an equation involving the Greek letter delta, a partial derivative, and an integral with limits.",
+        "Verified LaTeX Code": "```latex\r\n\\Delta \\phi = \\int_{a}^{b} \frac{\\partial f(x, t)}{\\partial t} \\, dx\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "03DC19AE",
+        "Task Instructions": "Insert a captioned image on the left side of the page, with text starting on the right side of the image.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \begin{minipage}{0.5\textwidth} \\includegraphics[width=\textwidth]{example.jpg} \\caption{Image on Left} \\end{minipage} \begin{minipage}{0.5\textwidth} This is the text to the right of the image. \\end{minipage} \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "04BDDF5C",
+        "Task Instructions": "Write a paragraph with a title in small caps, and the rest of the paragraph in normal text.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \textsc{This is a title} This is a normal paragraph. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "05DF6863",
+        "Task Instructions": "Generate a document where the figures are not displayed in the list of figures, but the actual figures are shown in the text.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{graphicx}\r\n\r\n% Remove figures from the list of figures\r\n\\makeatletter\r\n\renewcommand{\\@dotsep}{10000} % Effectively removes the dots\r\n\renewcommand{\\l@figure}[2]{}  % Removes the figure entry from the LoF\r\n\\makeatother\r\n\r\n\begin{document}\r\n\r\n\\listoffigures % This will generate an empty list of figures\r\n\r\n\\section{Introduction}\r\n\r\n\begin{figure}[h!]\r\n    \\centering\r\n    \\includegraphics[width=0.5\textwidth]{example-image-a}\r\n    \\caption{This is an example figure A.}\r\n\\end{figure}\r\n\r\n\begin{figure}[h!]\r\n    \\centering\r\n    \\includegraphics[width=0.5\textwidth]{example-image-b}\r\n    \\caption{This is an example figure B.}\r\n\\end{figure}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "0917F669",
+        "Task Instructions": "Create a document with a title, two authors, and their respective roles. The roles should be listed in parentheses after the authors' names.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\title{My Document Title}\r\n\\author{Author One (Role One) \\and Author Two (Role Two)}\r\n\begin{document}\r\n\\maketitle\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "09D6432E",
+        "Task Instructions": "Format a document where the title is in bold and italic, while the author's name is in sans-serif font and the date is underlined.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \title{\textbf{\textit{Document Title}}} \\author{\textsf{John Doe}} \\date{\\underline{\today}} \\maketitle \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "0A21122F",
+        "Task Instructions": "Cite a reference and include the author’s name in the sentence itself, with the year in parentheses.",
+        "Verified LaTeX Code": "```latex\r\nAccording to Smith (2020), ...\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "0A9CC44A",
+        "Task Instructions": "Create a document with a numbered list, but hide the numbering. Only the list items should be visible.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{enumitem}\r\n\r\n\begin{document}\r\n\r\n\begin{enumerate}[label={}]\r\n    \\item First item\r\n    \\item Second item\r\n    \\item Third item\r\n\\end{enumerate}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "0BC99220",
+        "Task Instructions": "Display a line with a filled dot pattern that can span the width of the page.",
+        "Verified LaTeX Code": "```latex\r\n\noindent\\makebox[\\linewidth]{\\dotfill}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "0D9EC8E1",
+        "Task Instructions": "Create a title page with a centered title, author, and date. After the title page, add a list of contents for the document.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\n\begin{titlepage}\r\n    \\centering\r\n    {\\Huge Your Document Title\\par}\r\n    \u000bspace{2cm}\r\n    {\\Large Your Name\\par}\r\n    \u000bspace{2cm}\r\n    {\\large \today\\par}\r\n\\end{titlepage}\r\n\r\n\tableofcontents\r\n\newpage\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "0F5D22D9",
+        "Task Instructions": "Set the document's text to be justified and adjust the hyphenation penalty to prevent excessive hyphenation.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[english]{babel}\r\n\\usepackage{ragged2e}\r\n\r\n\begin{document}\r\n\r\n\\justifying\r\n\\hyphenpenalty=50\r\n\r\n% Your document content here\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "1161AADF",
+        "Task Instructions": "Create a document where the first section is followed by a subsection, and the subsection includes a list of items in bullet points.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\n\\section{First Section}\r\nThis is the content of the first section.\r\n\r\n\\subsection{First Subsection}\r\nThis is the content of the first subsection. Below is a list of items:\r\n\begin{itemize}\r\n    \\item First item\r\n    \\item Second item\r\n    \\item Third item\r\n\\end{itemize}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "11A19BF3",
+        "Task Instructions": "Write a document with a simple article layout. Include a title, author, and one section with a list of items, such as numbered items.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\title{My First LaTeX Document}\r\n\\author{Your Name}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\\maketitle\r\n\r\n\\section{List of Items}\r\n\begin{enumerate}\r\n    \\item Item 1\r\n    \\item Item 2\r\n    \\item Item 3\r\n\\end{enumerate}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "160EB2AC",
+        "Task Instructions": "Write an equation involving the differential operator, a partial derivative, and a summation.",
+        "Verified LaTeX Code": "```latex\r\n\begin{equation} \\label{eq:1}\r\n\\sum_{i=1}^{N} \frac{\\partial}{\\partial x_i} \\left( \\mathcal{D} u_i(x) \right) = f(x)\r\n\\end{equation} \r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "1923BBE8",
+        "Task Instructions": "Add a table with multiple rows and columns. Reference the table in the document using its label.",
+        "Verified LaTeX Code": "```latex\r\n\begin{table}[h]\r\n\\centering\r\n\begin{tabular}{|c|c|c|}\r\n\\hline\r\nColumn 1 & Column 2 & Column 3 \\\\\r\n\\hline\r\nRow 1, Col 1 & Row 1, Col 2 & Row 1, Col 3 \\\\\r\n\\hline\r\nRow 2, Col 1 & Row 2, Col 2 & Row 2, Col 3 \\\\\r\n\\hline\r\n\\end{tabular}\r\n\\caption{A sample table with multiple rows and columns.}\r\n\\label{tab:sample}\r\n\\end{table}\r\n\r\nAs shown in Table \ref{tab:sample}, the data is organized into multiple rows and columns for easy reference.\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "1BAB27A6",
+        "Task Instructions": "Generate an equation that includes a summation from 1 to n, with a fraction as the summand.",
+        "Verified LaTeX Code": "```latex\r\n\\sum_{i=1}^{n} \frac{1}{i}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "1C5E1D94",
+        "Task Instructions": "Write a document with a table. Reference the table in the conclusion and include a label.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\\usepackage{tabularx}\r\n\r\n\begin{document}\r\n\r\n\begin{table}[h]\r\n\\centering\r\n\begin{tabular}{|c|c|}\r\n\\hline\r\nColumn 1 & Column 2 \\\\\r\n\\hline\r\nData 1 & Data 2 \\\\\r\nData 3 & Data 4 \\\\\r\n\\hline\r\n\\end{tabular}\r\n\\caption{Table caption}\r\n\\label{tab:my_label}\r\n\\end{table}\r\n\r\nIn the conclusion, we refer to Table \ref{tab:my_label} to support our findings.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "1D0165EE",
+        "Task Instructions": "Set a section of the document in landscape mode while the rest remains in portrait. Ensure the text remains properly oriented.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \begin{landscape} Text in landscape orientation. \\end{landscape} Text in portrait orientation. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "1DA1F645",
+        "Task Instructions": "Create a document with centered text in one block and justified text in another block.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[english]{babel}\r\n\\usepackage{lipsum}\r\n\r\n\begin{document}\r\n\r\n% Centered text block\r\n\begin{center}\r\n\\lipsum[1]\r\n\\end{center}\r\n\r\n% Justified text block\r\n\\lipsum[2]\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "206BCFE9",
+        "Task Instructions": "Create a document where the odd-numbered pages show the section title, and the even-numbered pages show a running title of the chapter.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{book}\r\n\\usepackage{fancyhdr}\r\n\r\n% Set up the page style\r\n\\pagestyle{fancy}\r\n\fancyhf{} % Clear all header and footer fields\r\n\r\n% Define the header for odd-numbered pages (section title)\r\n\fancyhead[RO]{\\leftmark}\r\n\r\n% Define the header for even-numbered pages (chapter title)\r\n\fancyhead[LE]{\rightmark}\r\n\r\n% Define the footer for all pages (page number)\r\n\fancyfoot[C]{\thepage}\r\n\r\n% Redefine the plain page style to include the footer\r\n\fancypagestyle{plain}{\r\n    \fancyhf{}\r\n    \fancyfoot[C]{\thepage}\r\n}\r\n\r\n\begin{document}\r\n\r\n\\chapter{Introduction}\r\n\\section{First Section}\r\nThis is the first section. The odd-numbered pages will show the section title, and the even-numbered pages will show the chapter title.\r\n\r\n\newpage\r\n\\section{Second Section}\r\nThis is the second section. The odd-numbered pages will show the section title, and the even-numbered pages will show the chapter title.\r\n\r\n\newpage\r\n\\section{Third Section}\r\nThis is the third section. The odd-numbered pages will show the section title, and the even-numbered pages will show the chapter title.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "206FC7E4",
+        "Task Instructions": "Create a document with a section that includes a math expression in a larger size, with text preceding it in regular size.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{amsmath} % For math expressions\r\n\\usepackage{relsize} % For resizing math expressions\r\n\r\n\begin{document}\r\n\r\n\\section{Mathematical Expression}\r\n\r\nIn this section, we will discuss the following important mathematical expression:\r\n\r\n\\[\r\n\\mathlarger{\\mathlarger{\\mathlarger{\\int_{a}^{b} f(x) \\, dx}}}\r\n\\]\r\n\r\nThis integral represents the area under the curve of the function \\( f(x) \\) from \\( a \\) to \\( b \\).\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "222B5EAC",
+        "Task Instructions": "Create a bibliography section and cite a reference within the document text. The reference should have an author, title, and year.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\nIn this paper, we discuss the importance of machine learning. Recent studies have shown significant advances in this field \\cite{smith2023}.\r\n\r\n\bibliographystyle{plain}\r\n\begin{thebibliography}{1}\r\n\r\n\bibitem{smith2023}\r\nJ. Smith,\r\n\textit{Advanced Machine Learning Techniques},\r\nAcademic Press,\r\n2023.\r\n\r\n\\end{thebibliography}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "24455B7C",
+        "Task Instructions": "Define a new font family and apply it to a block of text.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{fontspec}\r\n\r\n% Define a new font family\r\n\newfontfamily{\\myfont}{Times New Roman}\r\n\r\n\begin{document}\r\n\r\n% Apply the new font family to a block of text\r\n{\\myfont\r\nThis is a block of text written in the Times New Roman font family. You can see how the font style changes when this new font family is applied.\r\n}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "249F1D97",
+        "Task Instructions": "Write a document with a custom length added to the page margin, setting the margin increase to 1 inch.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[margin=1in]{geometry}\r\n\r\n\begin{document}\r\n\r\nYour content goes here.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "27266646",
+        "Task Instructions": "Write a formula combining a subset symbol, a union of two sets, and a negation symbol.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \\[ A \\subseteq B \\cup C \neg D \\] \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "2A84A89E",
+        "Task Instructions": "Include a citation with a specific year for a book reference in the text using a parenthetical format.",
+        "Verified LaTeX Code": "```latex\\documentclass{article}\r\n\\usepackage[style=authoryear]{biblatex}\r\n\r\n\\addbibresource{references.bib}\r\n\r\n\begin{document}\r\n\r\nHere is a citation for a book (Author, 2023).\r\n\r\n% Add a bibliography\r\n\\printbibliography\r\n\r\n\\end{document}```",
+        "Verified LaTeX Source LLM": "Manual",
+        "Class": "Simple"
+    },
+    {
+        "ID": "2B941D44",
+        "Task Instructions": "Write a formula involving a product of two fractions, with variables in the numerator and denominator of each.",
+        "Verified LaTeX Code": "```latex\r\n\frac{a}{b} \times \frac{c}{d}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "2C96F5D5",
+        "Task Instructions": "Create a simple diagram with labeled arrows, and include a caption below the diagram. The diagram should be aligned at the center.",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[h]\r\n    \\centering\r\n    \begin{tikzpicture}\r\n        % Define nodes\r\n        \node (A) at (0,0) {Start};\r\n        \node (B) at (4,0) {End};\r\n        \r\n        % Draw arrow with label above\r\n        \\draw[->] (A) -- node[above] {Process} (B);\r\n        \r\n        % Draw curved arrow below with label\r\n        \\draw[->] (A) to[bend right] node[below] {Alternative Path} (B);\r\n    \\end{tikzpicture}\r\n    \\caption{A simple diagram showing two different paths from Start to End}\r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "2F0E26AB",
+        "Task Instructions": "Make a book-style document. The first page should be a title page, followed by a table of contents and at least two sections with subsections.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{book}\r\n\\usepackage{tocloft}\r\n\r\n\begin{document}\r\n\r\n\title{My Awesome Book}\r\n\\author{Your Name}\r\n\\date{\today}\r\n\\maketitle\r\n\r\n\tableofcontents\r\n\r\n\\chapter{Introduction}\r\n\\section{What is this book about?}\r\nThis section introduces the main topic of the book.  It sets the stage for the chapters to follow.  We will discuss the key concepts and provide a roadmap for the reader.\r\n\r\n\\section{Why should you read this book?}\r\nThis section explains the benefits of reading this book.  It highlights the unique value proposition and addresses the target audience.\r\n\r\n\\chapter{Main Topic}\r\n\\section{First Subtopic}\r\nThis section delves into the first subtopic of the main topic.  It provides detailed explanations and examples.\r\n\r\n\\section{Second Subtopic}\r\nThis section explores the second subtopic.  It builds upon the previous section and introduces new concepts.\r\n\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "3021F930",
+        "Task Instructions": "Generate an equation that includes a binomial coefficient and an integral with limits.",
+        "Verified LaTeX Code": "```latex\r\n\\[\r\n\\int_{a}^{b} \binom{n}{k} x^k (1 - x)^{n - k} \\, dx\r\n\\]\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "3091D7CA",
+        "Task Instructions": "Generate a document with an appendix. The appendix should have a section and a figure. The figure should be placed within the appendix section.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{graphicx}\r\n\r\n\begin{document}\r\n\r\n\\appendix\r\n\r\n\\section{Appendix Section}\r\n\\label{sec:appendix}\r\n\r\nThis is the content of the appendix section.\r\n\r\n\begin{figure}[h]\r\n    \\centering\r\n    \\includegraphics[width=0.5\textwidth]{example-image}\r\n    \\caption{An example figure in the appendix.}\r\n    \\label{fig:appendix-figure}\r\n\\end{figure}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "3105BAAA",
+        "Task Instructions": "Write a page with three levels of headings: section, subsection, and subsubsection, and include a sentence under each heading.",
+        "Verified LaTeX Code": "```latex\r\n \\documentclass{article} \begin{document} \\section{Main Section} Content here. \\subsection{Subsection} More details here. \\subsubsection{Subsubsection} Further explanation here. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "31CB6524",
+        "Task Instructions": "Cite a reference with the year in parentheses after the author's name in the document text.",
+        "Verified LaTeX Code": "```latex\r\nAccording to Smith (2020), the findings indicate a significant improvement in the results.\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "33C33F96",
+        "Task Instructions": "Write a document with a table of contents, but without including sections 3 and 4 in the table of contents.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\\usepackage{etoolbox} % For toggling section inclusion in TOC\r\n\r\n% Command to exclude sections from TOC\r\n\newcommand{\nocontentsline}[3]{}\r\n\newcommand{\tocless}[2]{\bgroup\\let\\addcontentsline=\nocontentsline#1{#2}\\egroup}\r\n\r\n\begin{document}\r\n\r\n\tableofcontents\r\n\r\n\\section{Introduction}\r\nThis is the introduction section.\r\n\r\n\\section{Literature Review}\r\nThis section reviews the existing literature.\r\n\r\n\tocless\\section{Methodology}\r\nThis section describes the methodology, but it is not included in the table of contents.\r\n\r\n\tocless\\section{Results}\r\nThis section presents the results, but it is not included in the table of contents.\r\n\r\n\\section{Conclusion}\r\nThis is the conclusion section.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "36160454",
+        "Task Instructions": "Create a table with two rows and three columns where the first column in the second row is a merged cell spanning two rows.",
+        "Verified LaTeX Code": "```latex\r\n\\usepackage{multirow} \begin{document}\r\n\begin{table}[h!]\r\n\\centering\r\n\begin{tabular}{|c|c|c|}\r\n\\hline\r\n\textbf{Header 1} & \textbf{Header 2} & \textbf{Header 3} \\\\ \\hline\r\n\\multirow{2}{*}{Merged Cell} & Data 1 & Data 2 \\\\ \\cline{2-3}\r\n                             & Data 3 & Data 4 \\\\ \\hline\r\n\\end{tabular}\r\n\\caption{Table with merged cell in first column of the second row}\r\n\\end{table}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "363F3A92",
+        "Task Instructions": "Write a document where the text has French-style spacing and then revert back to the standard spacing.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[french]{babel}\r\n\r\n\begin{document}\r\n\r\n% French-style spacing\r\n\frenchspacing\r\nThis is a sentence with French-style spacing. Notice how the spaces after punctuation marks are smaller. For example, after a comma, or a period.\r\n\r\n% Revert back to standard spacing\r\n\nonfrenchspacing\r\nNow, this sentence has standard spacing. The spaces after punctuation marks are larger, which is typical in English typography.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "38C660F3",
+        "Task Instructions": "Create a document with a hyperlinked target and a reference to that target. The reference should be clicked to navigate to the target.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{hyperref}\r\n\r\n\begin{document}\r\n\r\n\\section{Introduction}\r\nThis is an example document with a hyperlinked target and a reference.\r\n\r\n\\hypertarget{target}{This is the target section.}\r\n\r\nYou can click \\hyperlink{target}{here} to navigate to the target section.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "39C12062",
+        "Task Instructions": "Write a document where a block of text is aligned to the left, and another block is aligned to the right. Use the \begin{flushleft} and \begin{flushright}.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\begin{document}\r\n\r\n\begin{flushleft}\r\nThis is a block of text that is aligned to the left side of the page. \r\nThe flushleft environment ensures that all lines in this paragraph \r\nwill be aligned against the left margin while the right margin \r\nremains ragged.\r\n\\end{flushleft}\r\n\r\n\begin{flushright}\r\nThis is a block of text that is aligned to the right side of the page. \r\nThe flushright environment ensures that all lines in this paragraph \r\nwill be aligned against the right margin while the left margin \r\nremains ragged.\r\n\\end{flushright}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "3C101A15",
+        "Task Instructions": "Create a document with a colorful title page. Include a title, author, and date, and set the background color of the page to light blue.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[svgnames]{xcolor}\r\n\\usepackage{titling}\r\n\r\n\title{\\Huge\textbf{My Colorful Document}}\r\n\\author{John Doe}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\r\n\begin{titlepage}\r\n\\pagecolor{LightBlue}\r\n\\maketitle\r\n\thispagestyle{empty}\r\n\\end{titlepage}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "3CF7D114",
+        "Task Instructions": "Create a document with multiple citations in a single sentence using multiple references. Format them in a numbered style.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[numbers]{natbib}\r\n\begin{document}\r\n\r\nRecent studies in quantum computing have shown significant progress in error correction \\cite{smith2020, jones2021} while also demonstrating improved qubit coherence times \\cite{zhang2019, brown2022, wilson2021}.\r\n\r\n\bibliographystyle{plainnat}\r\n\bibliography{references}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "3D181F86",
+        "Task Instructions": "Create a letter-format document with a recipient and sender's address. Add a subject line and a brief message in the letter body.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{letter}\r\n\\usepackage{geometry}\r\n\\geometry{a4paper, margin=1in}\r\n\r\n\\address{Sender's Name \\\\ Sender's Street Address \\\\ Sender's City, State, ZIP Code}\r\n\\signature{Sender's Name}\r\n\r\n\begin{document}\r\n\r\n\begin{letter}{Recipient's Name \\\\ Recipient's Street Address \\\\ Recipient's City, State, ZIP Code}\r\n\r\n\\opening{Dear Recipient's Name,}\r\n\r\n\\subject{Subject: Brief Subject Line}\r\n\r\nThis is the body of the letter. Here you can write a brief message to the recipient. You can include any relevant information or details that you wish to convey.\r\n\r\n\\closing{Sincerely,}\r\n\r\n\\end{letter}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "3DB79E9D",
+        "Task Instructions": "Create a document with a title page, which includes the title, author, and date in a centered format.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[utf8]{inputenc}\r\n\\usepackage{titling}\r\n\r\n\title{My Document Title}\r\n\\author{John Doe}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\\maketitle\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "3FA911E9",
+        "Task Instructions": "Create a formula involving a logarithmic expression, a product, and a binomial coefficient. The logarithmic term should be in the numerator.",
+        "Verified LaTeX Code": "```latex\r\n\frac{\\log_{2}(x + 1) \\cdot \binom{n}{k}}{y}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "3FD454FD",
+        "Task Instructions": "Create a document with a title, one author, and the date. Add a line below the title for the author's contribution, such as \"Lead Researcher\".",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\title{Your Document Title}\r\n\\author{Author Name\\\\Lead Researcher}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\\maketitle\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "4035C6A8",
+        "Task Instructions": "Generate an integral with limits, where the integrand contains a fraction and a trigonometric function.",
+        "Verified LaTeX Code": "```latex\r\n\\int_{a}^{b} \frac{\\sin(x)}{x} dx\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "40F1D234",
+        "Task Instructions": "Create a document with a small table where the first row is left-aligned, and the second row is centered.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{array}\r\n\r\n\begin{document}\r\n\r\n\begin{tabular}{>{\raggedright}p{5cm} >{\\centering\\arraybackslash}p{5cm}}\r\nLeft-aligned text & Another left-aligned text \\\\\r\nCentered text & Another centered text \\\\\r\n\\end{tabular}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "410C6B4C",
+        "Task Instructions": "Create a document where the header on odd-numbered pages is centered with the section title, and the header on even-numbered pages is right-aligned with the page number.",
+        "Verified LaTeX Code": "```latex\\documentclass[12pt]{article}\r\n\r\n% Load the necessary package\r\n\\usepackage{fancyhdr}\r\n\\usepackage{lipsum} % for dummy text\r\n\r\n% Configure headers\r\n\\pagestyle{fancy}\r\n\r\n% Define the header for odd-numbered pages\r\n\fancyhead[CO]{\nouppercase{\rightmark}} % Centered with section title\r\n\r\n% Define the header for even-numbered pages\r\n\fancyhead[CE]{\thepage} % Right-aligned with the page number\r\n\r\n% Clear footer\r\n\fancyfoot{}\r\n\r\n% Add section title to the rightmark\r\n\renewcommand{\\sectionmark}[1]{\\markright{#1}}\r\n\r\n\begin{document}\r\n\r\n\\section{Introduction}\r\n\\lipsum[1-4]\r\n\r\n\\section{Background}\r\n\\lipsum[5-8]\r\n\r\n\\section{Methodology}\r\n\\lipsum[9-12]\r\n\r\n\\end{document}```",
+        "Verified LaTeX Source LLM": "Manual",
+        "Class": "Simple"
+    },
+    {
+        "ID": "4127DE32",
+        "Task Instructions": "Create a document where one section is fully justified and the next section is ragged-right. ",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \begin{justify} This section is justified. \\end{justify} \raggedright This section is ragged-right. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "43CB4FB8",
+        "Task Instructions": "Create a document where the bibliography is not shown in the table of contents, but is still included in the document.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\\usepackage[nottoc]{tocbibind}\r\n\\usepackage{biblatex}\r\n\\addbibresource{references.bib}\r\n\r\n\begin{document}\r\n\r\n\tableofcontents\r\n\r\n\\section{Introduction}\r\nSome text here.\r\n\r\n\\section{Main Content}\r\nMore text here.\r\n\r\n\\printbibliography\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "463547F6",
+        "Task Instructions": "Define a custom color and apply it to a piece of text. Ensure that the text appears in the defined color.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{xcolor}\r\n\r\n\\definecolor{customcolor}{RGB}{255,0,0} % Define a custom color (RGB: Red)\r\n\r\n\begin{document}\r\n\r\nThis is a \textcolor{customcolor}{piece of text} that appears in the defined color.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "47058709",
+        "Task Instructions": "Display a table with a title that spans multiple lines. Include a border and ensure proper formatting for the content inside.",
+        "Verified LaTeX Code": "```latex\r\n\begin{table}[h]\r\n\\centering\r\n\\caption{This is a table title that spans\\\\\r\nmultiple lines for demonstration purposes.}\r\n\begin{tabular}{|c|c|c|}\r\n\\hline\r\n\textbf{Column 1} & \textbf{Column 2} & \textbf{Column 3} \\\\\r\n\\hline\r\nRow 1, Col 1 & Row 1, Col 2 & Row 1, Col 3 \\\\\r\n\\hline\r\nRow 2, Col 1 & Row 2, Col 2 & Row 2, Col 3 \\\\\r\n\\hline\r\n\\end{tabular}\r\n\\end{table}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "480E8033",
+        "Task Instructions": "Create a document with a page that has a footer containing the page number centered at the bottom of the page.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{fancyhdr}\r\n\\pagestyle{fancy}\r\n\fancyhf{}\r\n\\cfoot{\thepage}\r\n\begin{document}\r\n\\pagestyle{fancy}\r\nThis is a sample page.\r\n\newpage\r\nThis is another sample page.\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Llama3.3-70b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "48899A16",
+        "Task Instructions": "Create an equation that combines the difference of squares formula and a square root. Include an equality sign and simplify the terms.",
+        "Verified LaTeX Code": "```latex\r\n\\usepackage{amsmath} \r\n\begin{document}\r\n\r\n\\[\r\n\\sqrt{a^2 - b^2} = \\sqrt{(a - b)(a + b)} = |a - b| \text{ or } |a + b|\r\n\\]\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "49F555BF",
+        "Task Instructions": "Create a table with multiple rows where each row alternates between regular and bolded text.",
+        "Verified LaTeX Code": "```latex\r\n\begin{tabular}{|l|l|}\r\n\\hline\r\nRegular Text & Regular Text \\\\ \\hline\r\n\textbf{Bolded Text} & \textbf{Bolded Text} \\\\ \\hline\r\nRegular Text & Regular Text \\\\ \\hline\r\n\textbf{Bolded Text} & \textbf{Bolded Text} \\\\ \\hline\r\n\\end{tabular}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "4B0221D0",
+        "Task Instructions": "Insert a single image centered on the page, with a caption below the image.",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[h]\r\n\\centering\r\n\\includegraphics[width=0.8\textwidth]{image.jpg}\r\n\\caption{Caption of the image.}\r\n\\label{fig:image}\r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "4B2FADD0",
+        "Task Instructions": "Write an unordered list with three items. Each item should be a sentence with a part of the text in bold, italic, or a different font family.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \begin{itemize} \\item \textbf{Bold} text in the first item. \\item \textit{Italic} text in the second item. \\item \texttt{Monospace} text in the third item. \\end{itemize} \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "4B8F02E3",
+        "Task Instructions": "Add a document that includes an appendix section with a list of references (bibliography) used only in the appendix.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \\section{Introduction} Main content here. \\appendix \\section{Appendix References} \begin{thebibliography}{9} \bibitem{ref1} Author A, \textit{Title of the Paper}, Journal, 2023. \\end{thebibliography} \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "4DF32BF0",
+        "Task Instructions": "Generate a short document where some text is in a parbox with a fixed width. Use the parbox command to constrain the width of the paragraph.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[utf8]{inputenc}\r\n\r\n\begin{document}\r\n\r\nHere is some text that is not in a parbox.\r\n\r\n\\parbox{3in}{This text is in a parbox with a fixed width of 3 inches. It will wrap around and constrain itself to the specified width.}\r\n\r\nHere is some more text that is not in a parbox.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "50EED61E",
+        "Task Instructions": "Create a document with a section and an appendix that contains a list of items. The appendix should be formatted in a numbered list style.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\n\\section{Main Section}\r\nThis is the main section of the document. Here you can include the primary content of your article or report.\r\n\r\n\\appendix\r\n\\section{Appendix}\r\nThe appendix contains additional information that supports the main content. Below is a numbered list of items:\r\n\r\n\begin{enumerate}\r\n    \\item First item in the appendix.\r\n    \\item Second item in the appendix.\r\n    \\item Third item in the appendix.\r\n    \\item Fourth item in the appendix.\r\n\\end{enumerate}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "543F086F",
+        "Task Instructions": "Arrange three images horizontally, each with a caption beneath it. Ensure the images are centered and equal in size.",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[htbp]\r\n    \\centering\r\n    \begin{subfigure}[b]{0.3\textwidth}\r\n        \\centering\r\n        \\includegraphics[width=\textwidth]{image1.jpg}\r\n        \\caption{Caption for Image 1}\r\n    \\end{subfigure}\r\n    \\hfill\r\n    \begin{subfigure}[b]{0.3\textwidth}\r\n        \\centering\r\n        \\includegraphics[width=\textwidth]{image2.jpg}\r\n        \\caption{Caption for Image 2}\r\n    \\end{subfigure}\r\n    \\hfill\r\n    \begin{subfigure}[b]{0.3\textwidth}\r\n        \\centering\r\n        \\includegraphics[width=\textwidth]{image3.jpg}\r\n        \\caption{Caption for Image 3}\r\n    \\end{subfigure}\r\n    \\caption{Overall caption for the three images}\r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "55C91F28",
+        "Task Instructions": "Create an equation with a summation that involves a logical \"and\" operator, as well as a symbol for set membership.",
+        "Verified LaTeX Code": "```latex\r\n\begin{equation}\r\n\\sum_{i \\in \\mathbb{N}} (P(i) \\land Q(i))\r\n\\end{equation}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "55F7098B",
+        "Task Instructions": "Use an in-text citation with both the author’s name and the title of the reference in parentheses.",
+        "Verified LaTeX Code": "```latex\r\n \\documentclass{article} \begin{document} A recent study \\citep{sample} provides valuable insights. \begin{thebibliography}{9} \bibitem{sample} John Smith, \textit{Sample Book}, 2024. \\end{thebibliography} \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "562D5DF9",
+        "Task Instructions": "Format a document to make text justified with a specific left margin and right-aligned content.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[english]{babel}\r\n\\usepackage{lipsum} % for filler text\r\n\r\n% Set left margin\r\n\\usepackage[margin=1in,left=2in]{geometry}\r\n\r\n% Justify text\r\n\\usepackage{ragged2e}\r\n\\justifying\r\n\r\n\begin{document}\r\n\r\n% Right-aligned content\r\n\begin{flushright}\r\nThis text is right-aligned.\r\n\\end{flushright}\r\n\r\n% Justified text\r\n\\lipsum[1]\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "579138A9",
+        "Task Instructions": "Write an equation showing the product of two summations, where the limits of summation range from 1 to n and 1 to m, respectively.",
+        "Verified LaTeX Code": "```latex\r\n\\[\r\n\\left( \\sum_{i=1}^{n} a_i \right) \\left( \\sum_{j=1}^{m} b_j \right)\r\n\\]\r\n```",
+        "Verified LaTeX Source LLM": "Llama3.3-70b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "58167249",
+        "Task Instructions": "Use a simple  document and apply the sloppy and fussy commands to control text line breaks.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\begin{document}\r\n\r\n% Default text (neither sloppy nor fussy)\r\n\\section*{Default Text}\r\nThis is a paragraph with default text formatting. LaTeX will use its standard line-breaking algorithm here. The quick brown fox jumps over the lazy dog multiple times to demonstrate text wrapping behavior.\r\n\r\n% Sloppy text formatting\r\n\\section*{Sloppy Text}\r\n\\sloppy\r\nThis is a paragraph with sloppy text formatting. LaTeX will be more tolerant of spacing between words and may produce less optimal but wider spacing. The quick brown fox jumps over the lazy dog multiple times to demonstrate text wrapping behavior.\r\n\r\n% Fussy text formatting\r\n\\section*{Fussy Text}\r\n\fussy\r\nThis is a paragraph with fussy text formatting. LaTeX will be more strict about inter-word spacing and may produce hyphenation or overfull boxes. The quick brown fox jumps over the lazy dog multiple times to demonstrate text wrapping behavior.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "58523B83",
+        "Task Instructions": "Create an article-style document with a table of contents and multiple sections. The sections should have subsections and be printed one after the other.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{blindtext} % For generating dummy text\r\n\r\n\title{Sample Article with Multiple Sections}\r\n\\author{Author Name}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\r\n\\maketitle\r\n\r\n\tableofcontents\r\n\newpage\r\n\r\n\\section{Introduction}\r\n\\subsection{Background}\r\n\blindtext % Dummy text\r\n\\subsection{Objectives}\r\n\blindtext % Dummy text\r\n\r\n\\section{Literature Review}\r\n\\subsection{Previous Studies}\r\n\blindtext % Dummy text\r\n\\subsection{Gaps in Research}\r\n\blindtext % Dummy text\r\n\r\n\\section{Methodology}\r\n\\subsection{Research Design}\r\n\blindtext % Dummy text\r\n\\subsection{Data Collection}\r\n\blindtext % Dummy text\r\n\r\n\\section{Results}\r\n\\subsection{Findings}\r\n\blindtext % Dummy text\r\n\\subsection{Analysis}\r\n\blindtext % Dummy text\r\n\r\n\\section{Conclusion}\r\n\\subsection{Summary}\r\n\blindtext % Dummy text\r\n\\subsection{Recommendations}\r\n\blindtext % Dummy text\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "5A8C8BD1",
+        "Task Instructions": "Generate a document with multiple chapters and include external files for some chapters.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{book}\r\n\r\n\begin{document}\r\n\r\n\tableofcontents\r\n\r\n\\chapter{Introduction}\r\nThis is the introduction chapter.\r\n\r\n\\chapter{Literature Review}\r\n\\input{literature_review} % Assuming literature_review.tex exists\r\n\r\n\\chapter{Methodology}\r\nThis chapter describes the methodology used.\r\n\r\n\\chapter{Results}\r\n\\include{results} % Assuming results.tex exists\r\n\r\n\\chapter{Conclusion}\r\nThis is the conclusion chapter.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "5B3A55D7",
+        "Task Instructions": "Place a text paragraph and then an image below it. Ensure the image is centered and sized to fit within the document's width.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{graphicx}\r\n\r\n\begin{document}\r\n\r\nThis is a text paragraph. It can be about anything you like. Lorem ipsum dolor sit amet, consectetur adipiscing elit.\r\n\r\n\begin{figure}[h]\r\n\\centering\r\n\\includegraphics[width=\\linewidth]{image_path}\r\n\\caption{Image caption}\r\n\\end{figure}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "5C9C95EC",
+        "Task Instructions": "Write an unordered list with three items. Each item should contain a sentence with part of the text in bold, italics, or underline.",
+        "Verified LaTeX Code": "```latex\r\n\begin{itemize}\r\n    \\item This sentence has a word in \textbf{bold}.\r\n    \\item This sentence has a word in \textit{italics}.\r\n    \\item This sentence has a word in \\underline{underline}.\r\n\\end{itemize}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "5DA4C19F",
+        "Task Instructions": "Write a document using a presentation layout. The first slide should have a title and subtitle, and the second slide should display a bullet point list.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{beamer}\r\n\r\n% Title and subtitle for the first slide\r\n\title{Presentation Title}\r\n\\subtitle{Subtitle of the Presentation}\r\n\\author{Author Name}\r\n\\institute{Institute Name}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\r\n% First slide with title and subtitle\r\n\begin{frame}\r\n    \titlepage\r\n\\end{frame}\r\n\r\n% Second slide with a bullet point list\r\n\begin{frame}\r\n    \frametitle{Bullet Point List}\r\n    \begin{itemize}\r\n        \\item First item in the list\r\n        \\item Second item in the list\r\n        \\item Third item in the list\r\n        \\item Fourth item in the list\r\n    \\end{itemize}\r\n\\end{frame}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "5E665BC3",
+        "Task Instructions": "Create a document using a book-style layout. Add a title page, followed by chapters. Each chapter should contain sections and subsections.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{book}\r\n\r\n\\usepackage{lipsum} % Package to generate dummy text\r\n\r\n\title{Your Book Title}\r\n\\author{Your Name}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\r\n\\maketitle\r\n\r\n\\chapter{Chapter 1}\r\n\\section{Section 1.1}\r\n\\lipsum[1-2]\r\n\\subsection{Subsection 1.1.1}\r\n\\lipsum[3-4]\r\n\r\n\\chapter{Chapter 2}\r\n\\section{Section 2.1}\r\n\\lipsum[5-6]\r\n\\subsection{Subsection 2.1.1}\r\n\\lipsum[7-8]\r\n\r\n% Add more chapters, sections, and subsections as needed\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "5FCC88A3",
+        "Task Instructions": "Write a document with a list of references to include a bibliography at the end.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\\usepackage{natbib}\r\n\\usepackage{filecontents}\r\n\r\n\begin{filecontents}{references.bib}\r\n@article{author1,\r\n  title={Title1},\r\n  author={Author1},\r\n  journal={Journal1},\r\n  year={2001}\r\n}\r\n\r\n@book{author2,\r\n  title={Title2},\r\n  author={Author2},\r\n  publisher={Publisher2},\r\n  year={2002}\r\n}\r\n\\end{filecontents}\r\n\r\n\begin{document}\r\n\r\nThis is a document with a list of references. \\cite{author1} and \\cite{author2} are cited here.\r\n\r\n\bibliographystyle{plain}\r\n\bibliography{references}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "615DBB7B",
+        "Task Instructions": "Create a formula involving the square root of a number and a logarithm. The equation should show the relationship between these two functions.",
+        "Verified LaTeX Code": "```latex\r\n\\[ y = \\sqrt{x} \\cdot \\log_{2}(x) \\]\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "63A3BF94",
+        "Task Instructions": "Write a simple equation with a fraction and a superscript. The equation should represent the square of a fraction.",
+        "Verified LaTeX Code": "```latex\r\n\\[\\left(\frac{x}{y}\right)^2\\]\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "63F2C9FF",
+        "Task Instructions": "Create a figure that includes two subfigures, one positioned on the left with a caption and the other on the right without a caption.",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[h] \r\n\\centering \r\n\begin{subfigure}[b]{0.45\textwidth} \r\n\\includegraphics[width=\textwidth]{image1.jpg} \r\n\\caption{Left Image} \r\n\\end{subfigure} \r\n\\hfill \r\n\begin{subfigure}[b]{0.45\textwidth} \r\n\\includegraphics[width=\textwidth]{image2.jpg} \r\n\\end{subfigure} \r\n\\caption{Two Images Side by Side} \r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "644BADBB",
+        "Task Instructions": "Create a document with a title and two authors. The first author should be listed as the primary contributor, and the second author should be listed with a secondary role.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \title{Advanced Theories} \\author{Sophia Clark \thanks{Primary Contributor}} \\author{James Wilson \thanks{Secondary Contributor}} \\date{\today} \\maketitle \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "648A6B1E",
+        "Task Instructions": "Create a figure with an image and a caption above the image instead of below.",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[h]\r\n\\centering\r\n\\caption{This is the caption for the figure.}\r\n\\includegraphics[width=0.8\textwidth]{image_file}\r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "Llama3.3-70b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "6586688A",
+        "Task Instructions": "Write a document with a table, cross-reference it in the text, and add a label to the table for future references.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{graphicx} % Required for inserting images\r\n\\usepackage{booktabs} % For better table formatting\r\n\r\n\title{Sample Document with Table}\r\n\\author{Author Name}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\r\n\\maketitle\r\n\r\n\\section{Introduction}\r\n\r\nThis document demonstrates how to create a table, label it, and cross-reference it in the text. Below is an example table showing some sample data.\r\n\r\n\\section{Table Example}\r\n\r\nTable \ref{tab:sample} provides an example of a well-formatted table with sample data.\r\n\r\n\begin{table}[h!]\r\n\\centering\r\n\\caption{Sample Table}\r\n\\label{tab:sample}\r\n\begin{tabular}{lcc}\r\n\toprule\r\n\textbf{Item} & \textbf{Quantity} & \textbf{Price (\\$)} \\\\\r\n\\midrule\r\nApples & 10 & 5.00 \\\\\r\nOranges & 15 & 7.50 \\\\\r\nBananas & 20 & 10.00 \\\\\r\n\bottomrule\r\n\\end{tabular}\r\n\\end{table}\r\n\r\nAs shown in Table \ref{tab:sample}, the prices of fruits are listed along with their quantities. This table can be referenced elsewhere in the document using its label.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "65F555E9",
+        "Task Instructions": "Write an equation using the Greek letter pi and a multiplication sign. Include an exponent on the pi.",
+        "Verified LaTeX Code": "```latex\r\n\\pi^{2} \times 4 = 4\\pi^{2}\r\n```",
+        "Verified LaTeX Source LLM": "Llama3.3-70b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "669E061D",
+        "Task Instructions": "Generate an equation with an integral and a square root, where the integrand includes a variable raised to the power of 3.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \\[ \\int_0^1 \\sqrt{x^3} \\, dx \\] \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "66DBC63D",
+        "Task Instructions": "Write a document with a section, a table with a caption, and a figure. Reference the table and figure separately in the text.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{graphicx} \r\n\r\n\begin{document}\r\n\r\n\\section*{Document with Table and Figure}\r\n\r\nThis is the main text where we reference Table \ref{table:sample} and Figure \ref{fig:sample}.\r\n\r\n\begin{table}[h!]\r\n\\centering\r\n\begin{tabular}{|c|c|}\r\n\\hline\r\nHeader 1 & Header 2 \\\\ \\hline\r\nRow 1 & Data 1 \\\\ \\hline\r\nRow 2 & Data 2 \\\\ \\hline\r\n\\end{tabular}\r\n\\caption{Sample Table}\r\n\\label{table:sample}\r\n\\end{table}\r\n\r\n\begin{figure}[h!]\r\n\\centering\r\n\\includegraphics[width=0.5\textwidth]{example-image} % Replace with your image file path\r\n\\caption{Sample Figure}\r\n\\label{fig:sample}\r\n\\end{figure}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "66F7E297",
+        "Task Instructions": "Change the font size of a sentence to be large and apply a serif font.",
+        "Verified LaTeX Code": "```latex\r\n{\\large\textrm{Your sentence goes here}}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "67A33C20",
+        "Task Instructions": "Create a simple document with a list of items and configure the document to be in one column format.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass[12pt]{article}\r\n\\usepackage{geometry}\r\n\\geometry{a4paper, margin=1in}\r\n\r\n\begin{document}\r\n\r\n\title{Simple Document with a List}\r\n\\author{Author Name}\r\n\\date{\today}\r\n\\maketitle\r\n\r\n\\section*{List of Items}\r\nHere is a simple list of items in one column format:\r\n\r\n\begin{itemize}\r\n    \\item First item\r\n    \\item Second item\r\n    \\item Third item\r\n    \\item Fourth item\r\n    \\item Fifth item\r\n\\end{itemize}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "68EB97F6",
+        "Task Instructions": "Write a short paragraph with a fixed line stretch factor using \\setstretch. Adjust the line spacing for the paragraph.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \\usepackage{setspace} \begin{document} \\setstretch{1.5} This paragraph has increased line spacing. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "6AAA4767",
+        "Task Instructions": "Generate a multi-page document with a page number on each page and sections separated by new pages.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{lipsum}\r\n\\usepackage{fancyhdr}\r\n\r\n\\pagestyle{fancy}\r\n\\lhead{}\r\n\rhead{\thepage}\r\n\\cfoot{}\r\n\r\n\begin{document}\r\n\r\n\\section{Section 1}\r\n\\lipsum[1-10]\r\n\\clearpage\r\n\r\n\\section{Section 2}\r\n\\lipsum[11-20]\r\n\\clearpage\r\n\r\n\\section{Section 3}\r\n\\lipsum[21-30]\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "6AC846AC",
+        "Task Instructions": "Write a document where the appendix is placed after the main content, and it includes a subsection with a table.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\\usepackage{booktabs} % For better table formatting\r\n\r\n\begin{document}\r\n\r\n\\section{Main Content}\r\nThis is the main content of the document. Here, we discuss the primary topics and findings.\r\n\r\n\\subsection{Subsection in Main Content}\r\nThis subsection provides additional details related to the main content.\r\n\r\n\\section{Conclusion}\r\nThe conclusion summarizes the key points discussed in the main content.\r\n\r\n\\appendix\r\n\r\n\\section{Appendix}\r\nThe appendix contains supplementary material that supports the main content.\r\n\r\n\\subsection{Supplementary Table}\r\nThis subsection includes a table with additional data.\r\n\r\n\begin{table}[h!]\r\n\\centering\r\n\begin{tabular}{lcc}\r\n\toprule\r\n\textbf{Item} & \textbf{Value 1} & \textbf{Value 2} \\\\\r\n\\midrule\r\nA & 10 & 20 \\\\\r\nB & 15 & 25 \\\\\r\nC & 20 & 30 \\\\\r\n\bottomrule\r\n\\end{tabular}\r\n\\caption{Supplementary Table with Example Data}\r\n\\label{tab:supplementary}\r\n\\end{table}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "6C6EB32C",
+        "Task Instructions": "Write a document with a section title that is aligned to the left, and the section content aligned to the right",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \\section*{Section Title} \raggedleft This content is aligned to the right. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "6D0F84F4",
+        "Task Instructions": "Create a page with two different types of text alignment: left-aligned and right-aligned. Each section should have a heading before the text.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\n\\section*{Left-Aligned Text}\r\n\begin{flushleft}\r\nThis is a sample paragraph that demonstrates left-aligned text. The text in this section will align with the left margin of the page. Left alignment is the default text alignment in most documents and is generally considered the most readable format for body text.\r\n\\end{flushleft}\r\n\r\n\\section*{Right-Aligned Text}\r\n\begin{flushright}\r\nThis is a sample paragraph that demonstrates right-aligned text. The text in this section will align with the right margin of the page. Right alignment is less common but can be useful for specific design elements or when working with languages that read from right to left.\r\n\\end{flushright}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "6DC18408",
+        "Task Instructions": "Change the font of the document to a sans-serif style for the main body, and apply a different font to a piece of text.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{fontspec}\r\n\r\n\\setmainfont{Helvetica} % sets the main font to sans-serif Helvetica\r\n\r\n\begin{document}\r\n\r\nThis is the main body text in sans-serif font.\r\n\r\n{\fontspec{Times New Roman} This text will be in Times New Roman font.}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Llama3.3-70b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "6E6C402F",
+        "Task Instructions": "Create a document with a title and two authors. List the authors' names separately, but on different lines. Additionally, include their contributions below each name.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\title{Example Document}\r\n\\author{\r\n    John Doe \\\\\r\n    \textit{Contributions:} Developed the theoretical framework and conducted experiments. \\\\\r\n    \\\\\r\n    Jane Smith \\\\\r\n    \textit{Contributions:} Analyzed the data and wrote the manuscript.\r\n}\r\n\\date{\today}\r\n\begin{document}\r\n\\maketitle\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Llama3.3-70b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "6EC66C17",
+        "Task Instructions": "Generate a numbered list and an unnumbered list. The numbered list should include items with different text styles (bold, italic, and regular).",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\n% Numbered List with different text styles\r\n\begin{enumerate}\r\n    \\item \textbf{Bold text}\r\n    \\item \textit{Italic text}\r\n    \\item Regular text\r\n\\end{enumerate}\r\n\r\n% Unnumbered List\r\n\begin{itemize}\r\n    \\item First item\r\n    \\item Second item\r\n    \\item Third item\r\n\\end{itemize}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "6EDEBB6A",
+        "Task Instructions": "Create a table with three columns where the first row spans all three columns as a merged cell for a title.",
+        "Verified LaTeX Code": "```latex\r\n\begin{tabular}{|c|c|c|}\r\n\\hline\r\n\\multicolumn{3}{|c|}{Title} \\\\\r\n\\hline\r\nColumn 1 & Column 2 & Column 3 \\\\\r\n\\hline\r\nData 1 & Data 2 & Data 3 \\\\\r\n\\hline\r\n\\end{tabular}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "6FA11145",
+        "Task Instructions": "Write a document where horizontal space is added between words, with some words having more space than others.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} This is \\hspace{1cm} a text with \\hspace{2cm} extra spaces between words. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "6FAEBAF2",
+        "Task Instructions": "Create a figure with two images placed side by side, each having its own caption.  ",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[htbp]\r\n    \\centering\r\n    \begin{minipage}[t]{0.45\textwidth}\r\n        \\centering\r\n        \\includegraphics[width=\textwidth]{image1.jpg}\r\n        \\caption{Caption for the first image}\r\n    \\end{minipage}\r\n    \\hfill\r\n    \begin{minipage}[t]{0.45\textwidth}\r\n        \\centering\r\n        \\includegraphics[width=\textwidth]{image2.jpg}\r\n        \\caption{Caption for the second image}\r\n    \\end{minipage}\r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "705DC0DC",
+        "Task Instructions": "Set the main font of the document to a specific font and apply it to a paragraph of text.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \\usepackage{fontspec} \\setmainfont{Times New Roman} \begin{document} This is in Times New Roman. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "71DF0735",
+        "Task Instructions": "Create a table with three rows and two columns, where the first row uses custom row height.",
+        "Verified LaTeX Code": "```latex\r\n\\usepackage{array} \r\n\begin{document}\r\n\r\n\begin{table}[h!]\r\n\\centering\r\n\begin{tabular}{|m{4cm}|m{4cm}|} \r\n\\hline\r\n\raisebox{1ex}[2ex][2ex]{\textbf{Custom Height Row}} & \raisebox{1ex}[2ex][2ex]{\textbf{Custom Height Row}} \\\\ \\hline\r\nRow 2, Column 1 & Row 2, Column 2 \\\\ \\hline\r\nRow 3, Column 1 & Row 3, Column 2 \\\\ \\hline\r\n\\end{tabular}\r\n\\caption{Table with a custom height for the first row}\r\n\\end{table}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "72BF5E73",
+        "Task Instructions": "Cite a reference with the full citation appearing within the sentence, including author and year.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} The study by John Smith (2024) discusses this in detail. \begin{thebibliography}{9} \bibitem{sample} John Smith, \textit{Sample Book}, 2024. \\end{thebibliography} \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "7342A9CF",
+        "Task Instructions": "Generate an equation for the derivative of a function with respect to x, involving both a power of x and a trigonometric function.",
+        "Verified LaTeX Code": "```latex\r\n\frac{d}{dx}(x^3\\sin(x)) = 3x^2\\sin(x) + x^3\\cos(x)\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "7380BABF",
+        "Task Instructions": "Generate a document where the content is centered, both horizontally and vertically, and add a heading.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[margin=1in]{geometry}\r\n\\usepackage{lipsum}\r\n\r\n\begin{document}\r\n\r\n\begin{titlepage}\r\n    \\centering\r\n    \u000bspace*{\fill}\r\n    {\\Large \textbf{My Centered Document}}\\\\[2em]\r\n    \\lipsum[1]\r\n    \u000bspace*{\fill}\r\n\\end{titlepage}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "73CB0AC7",
+        "Task Instructions": "Create a document with a title and three authors. The authors' names should be aligned in a single line, separated by commas, with their affiliations listed below the names.",
+        "Verified LaTeX Code": "```latex\\documentclass[12pt]{article}\r\n\\usepackage[a4paper,margin=1in]{geometry}\r\n\\usepackage{authblk}\r\n\r\n% Title, authors, and affiliations\r\n\title{Title of the Document}\r\n\r\n\\author[1]{Author One}\r\n\\author[2]{Author Two}\r\n\\author[3]{Author Three}\r\n\r\n\\affil[1]{Affiliation of Author One}\r\n\\affil[2]{Affiliation of Author Two}\r\n\\affil[3]{Affiliation of Author Three}\r\n\r\n\renewcommand{\\Authands}{, } % Custom separator for authors\r\n\r\n\begin{document}\r\n\r\n% Display the title and authors\r\n\\maketitle\r\n\r\n\\end{document}```",
+        "Verified LaTeX Source LLM": "Manual",
+        "Class": "Simple"
+    },
+    {
+        "ID": "73F383F8",
+        "Task Instructions": "Format a list of items in two variations: one with bullets and the other with numbered items.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\begin{document}\r\n\r\n\\section{Bullet List}\r\n\begin{itemize}\r\n  \\item Item 1\r\n  \\item Item 2\r\n  \\item Item 3\r\n\\end{itemize}\r\n\r\n\\section{Numbered List}\r\n\begin{enumerate}\r\n  \\item Item 1\r\n  \\item Item 2\r\n  \\item Item 3\r\n\\end{enumerate}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Llama3.3-70b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "751BE7E9",
+        "Task Instructions": "Create a document where the content is organized in three parts: first a title page, then a section with a table, and finally a list of items in bullet points.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{graphicx}\r\n\r\n\begin{document}\r\n\r\n% Title Page\r\n\begin{titlepage}\r\n    \\centering\r\n    \u000bspace*{2cm}\r\n    {\\Huge\bfseries My Document Title\\par}\r\n    \u000bspace{1cm}\r\n    {\\Large\\itshape Author Name\\par}\r\n    \u000bfill\r\n    {\\large \today\\par}\r\n\\end{titlepage}\r\n\r\n% Section with a Table\r\n\\section{Table Section}\r\n\begin{center}\r\n    \begin{tabular}{|c|c|c|}\r\n        \\hline\r\n        \textbf{Column 1} & \textbf{Column 2} & \textbf{Column 3} \\\\\r\n        \\hline\r\n        Data 1 & Data 2 & Data 3 \\\\\r\n        \\hline\r\n        Data 4 & Data 5 & Data 6 \\\\\r\n        \\hline\r\n    \\end{tabular}\r\n\\end{center}\r\n\r\n% List of Items in Bullet Points\r\n\\section{List Section}\r\n\begin{itemize}\r\n    \\item First item in the list.\r\n    \\item Second item in the list.\r\n    \\item Third item in the list.\r\n\\end{itemize}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "75257FE7",
+        "Task Instructions": "Create a citation with the reference list appearing in a specific style, and include references with different types of works like articles and books.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{natbib}\r\n\r\n\begin{document}\r\n\r\nIn their groundbreaking research, \\citet{smith2020} demonstrated the importance of sustainable practices. This was further supported by the comprehensive analysis in \\citep{johnson2019}. The theoretical framework proposed by \\citet{brown2021} provides additional insights into this phenomenon, while \\citet{davis2018} offers a historical perspective on the subject.\r\n\r\n\bibliographystyle{apalike}\r\n\begin{thebibliography}{}\r\n\r\n\bibitem[Brown et al.(2021)]{brown2021}\r\nBrown, A., Wilson, R., \\& Thompson, M. (2021).\r\n\newblock \\emph{Theoretical Foundations of Sustainability}.\r\n\newblock Cambridge University Press, London.\r\n\r\n\bibitem[Davis(2018)]{davis2018}\r\nDavis, J. (2018).\r\n\newblock \\emph{Historical Perspectives on Environmental Science}.\r\n\newblock Oxford University Press, New York.\r\n\r\n\bibitem[Johnson et al.(2019)]{johnson2019}\r\nJohnson, M., Anderson, P., \\& Lee, S. (2019).\r\n\newblock Environmental impact assessment: A systematic review.\r\n\newblock \\emph{Journal of Environmental Studies}, 45(2):112--128.\r\n\r\n\bibitem[Smith et al.(2020)]{smith2020}\r\nSmith, R., Garcia, J., \\& Williams, K. (2020).\r\n\newblock Sustainable practices in modern industries.\r\n\newblock \\emph{Environmental Science and Technology}, 32(4):445--460.\r\n\r\n\\end{thebibliography}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "760BAE94",
+        "Task Instructions": "Create an equation using a summation symbol, an exponent, and a square root, with limits of summation from 1 to n.",
+        "Verified LaTeX Code": "```latex\r\n\begin{equation}\r\n\\sqrt{\\sum_{i=1}^{n} x_i^2}\r\n\\end{equation}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "7701ED59",
+        "Task Instructions": "Arrange multiple images vertically with each image having a caption underneath it. The images should be centered.",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[htbp]\r\n    \\centering\r\n    \\includegraphics[width=0.5\textwidth]{image1.jpg}\r\n    \\caption{Caption for Image 1}\r\n\\end{figure}\r\n\r\n\begin{figure}[htbp]\r\n    \\centering\r\n    \\includegraphics[width=0.5\textwidth]{image2.jpg}\r\n    \\caption{Caption for Image 2}\r\n\\end{figure}\r\n\r\n\begin{figure}[htbp]\r\n    \\centering\r\n    \\includegraphics[width=0.5\textwidth]{image3.jpg}\r\n    \\caption{Caption for Image 3}\r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "780EF3B3",
+        "Task Instructions": "Create a document that displays text within a box. The text should be framed using a simple box.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{framed}\r\n\r\n\begin{document}\r\n\r\n\begin{framed}\r\nThis is some text displayed within a simple box.\r\n\\end{framed}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "78AFEEEA",
+        "Task Instructions": "Design a document where the header on odd pages is left-aligned with the title of the chapter and the header on even pages is right-aligned with the title of the section.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{book}\r\n\\usepackage{fancyhdr}\r\n\r\n% Set up fancy headers\r\n\\pagestyle{fancy}\r\n\fancyhf{} % Clear all header and footer fields\r\n\r\n% Define header style for odd pages (chapter title on the left)\r\n\fancyhead[LO]{\\leftmark}\r\n\r\n% Define header style for even pages (section title on the right)\r\n\fancyhead[RE]{\rightmark}\r\n\r\n% Redefine the plain style for chapter pages\r\n\fancypagestyle{plain}{%\r\n  \fancyhf{}\r\n  \renewcommand{\\headrulewidth}{0pt}\r\n}\r\n\r\n% Customize chapter and section mark formatting\r\n\renewcommand{\\chaptermark}[1]{\\markboth{#1}{}}\r\n\renewcommand{\\sectionmark}[1]{\\markright{#1}}\r\n\r\n\begin{document}\r\n\r\n\\chapter{Sample Chapter}\r\n\\section{Sample Section}\r\nYour content goes here...\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "79BA1A7A",
+        "Task Instructions": "Set the document's text to be centered and adjust the font size to be large.",
+        "Verified LaTeX Code": "```latex\r\n\begin{center}\r\n{\\Large\r\n% Your text content goes here\r\n}\r\n\\end{center}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "7A908F52",
+        "Task Instructions": "Create a document where a part of the text is hidden, and only its space is reserved.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{phantom}\r\n\r\n\begin{document}\r\n\r\nThis is some visible text. \\phantom{This text is hidden.} This is some more visible text.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "7BDB07F9",
+        "Task Instructions": "Use a  document to define a custom list environment to configure the style of code listings, such as font size and line numbering.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{listings}\r\n\\usepackage{xcolor}\r\n\r\n% Define custom list environment for code listings\r\n\\lstnewenvironment{customcode}[1][]\r\n{\r\n    \\lstset{\r\n        basicstyle=\ttfamily\\small,          % Set font to small typewriter\r\n        numbers=left,                        % Add line numbers on the left\r\n        numberstyle=\tiny\\color{gray},       % Style for line numbers\r\n        numbersep=5pt,                       % Space between numbers and code\r\n        frame=single,                        % Add frame around code\r\n        breaklines=true,                     % Enable automatic line breaks\r\n        breakatwhitespace=true,              % Break at whitespace\r\n        showstringspaces=false,              % Don't show spaces in strings\r\n        captionpos=b,                        % Caption position bottom\r\n        backgroundcolor=\\color{gray!10},     % Light gray background\r\n        #1                                   % Additional parameters if provided\r\n    }\r\n}\r\n{}\r\n\r\n\begin{document}\r\n\r\n\\section{Example Code Listing}\r\n\r\nHere is an example of the custom code environment:\r\n\r\n\begin{customcode}[language=Python]\r\ndef hello_world():\r\n    print(\"Hello, World!\")\r\n    for i in range(5):\r\n        print(f\"Count: {i}\")\r\n        \r\nhello_world()\r\n\\end{customcode}\r\n\r\nAnother example with C++:\r\n\r\n\begin{customcode}[language=C++]\r\n#include <iostream>\r\nusing namespace std;\r\n\r\nint main() {\r\n    cout << \"Hello World!\" << endl;\r\n    return 0;\r\n}\r\n\\end{customcode}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "7C48EB70",
+        "Task Instructions": "Add a table with alternating row colors. Each row should alternate between white and light gray. Include a caption for the table.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[table]{xcolor}\r\n\\usepackage{colortbl}\r\n\r\n\begin{document}\r\n\r\n\begin{table}[h]\r\n\\centering\r\n\rowcolors{2}{white}{lightgray}\r\n\\caption{This is the caption for the table.}\r\n\\label{tab:my_label}\r\n\begin{tabular}{|c|c|}\r\n\\hline\r\nColumn 1 & Column 2 \\\\\r\n\\hline\r\nRow 1, Col 1 & Row 1, Col 2 \\\\\r\nRow 2, Col 1 & Row 2, Col 2 \\\\\r\n\\hline\r\n\\end{tabular}\r\n\\end{table}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "7C64AD1A",
+        "Task Instructions": "Cite a reference with a specific page number, including a footnote in the text to refer to a detailed source.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{natbib}\r\n\r\n\begin{document}\r\n\r\nThis theory was first proposed by Smith\\cite[p.~45]{smith2020}\footnote{For a detailed discussion of this theory, see Smith (2020), Chapter 3, where the author provides extensive empirical evidence.}\r\n\r\n\bibliographystyle{plainnat}\r\n\bibliography{references}\r\n\r\n% In references.bib:\r\n@book{smith2020,\r\n  author    = {Smith, John},\r\n  title     = {Advanced Theoretical Frameworks},\r\n  year      = {2020},\r\n  publisher = {Academic Press},\r\n  address   = {New York}\r\n}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "7EEDF76A",
+        "Task Instructions": "Create a thesis-style document. Start with a title page, include a table of contents, and divide the content into chapters with sections.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass[12pt]{report}\r\n\\usepackage[a4paper,margin=1in]{geometry}\r\n\\usepackage{titling}\r\n\r\n% Title page customization\r\n\title{\\Large\textbf{Your Thesis Title Here}}\r\n\\author{Your Name}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\r\n% Title page\r\n\begin{titlepage}\r\n\\maketitle\r\n\u000bspace{2cm}\r\n\begin{center}\r\nA thesis submitted in partial fulfillment\\\\\r\nof the requirements for the degree of\\\\\r\n[2cm]\r\nDoctor of Philosophy\\\\\r\n[2cm]\r\nat\\\\\r\n[1cm]\r\nYour University Name\\\\\r\nDepartment of Your Field\r\n\\end{center}\r\n\\end{titlepage}\r\n\r\n% Table of Contents\r\n\tableofcontents\r\n\newpage\r\n\r\n% Chapters begin here\r\n\\chapter{Introduction}\r\n\\section{Background}\r\nYour introduction text here.\r\n\\section{Research Objectives}\r\nYour research objectives here.\r\n\r\n\\chapter{Literature Review}\r\n\\section{Previous Studies}\r\nYour literature review content here.\r\n\\section{Theoretical Framework}\r\nYour theoretical framework here.\r\n\r\n\\chapter{Methodology}\r\n\\section{Research Design}\r\nYour methodology details here.\r\n\\section{Data Collection}\r\nYour data collection methods here.\r\n\r\n\\chapter{Results and Discussion}\r\n\\section{Findings}\r\nYour results here.\r\n\\section{Analysis}\r\nYour analysis here.\r\n\r\n\\chapter{Conclusion}\r\n\\section{Summary}\r\nYour conclusion summary here.\r\n\\section{Future Work}\r\nYour future work recommendations here.\r\n\r\n% Bibliography can be added here\r\n\bibliographystyle{plain}\r\n\bibliography{references}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "7EF6D3D8",
+        "Task Instructions": "Create a figure that spans the width of the page, with a caption below it, centered in the document.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \begin{figure} \\centering \\includegraphics[width=\textwidth]{example.jpg} \\caption{Wide Image} \\end{figure} \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "7FD12D1C",
+        "Task Instructions": "Create a list with four items. The first item should be in a larger font, the second in a smaller font, the third in bold, and the fourth in italic.",
+        "Verified LaTeX Code": "```latex\r\n\begin{itemize}\r\n    \\item {\\Large First item in larger font}\r\n    \\item {\\small Second item in smaller font}\r\n    \\item \textbf{Third item in bold}\r\n    \\item \textit{Fourth item in italic}\r\n\\end{itemize}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "82B047A4",
+        "Task Instructions": "Write a document where one paragraph is in a large font size, another in small size, and a third in normal size.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\n\\section*{Font Size Example}\r\n\r\nThis is a paragraph in the normal font size. The default size is used for this paragraph.\r\n\r\n{\\large This is a paragraph in a large font size. The text here is larger than the normal font size.}\r\n\r\n{\\small This is a paragraph in a small font size. The text here is smaller than the normal font size.}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "832323E0",
+        "Task Instructions": "Create a set of inequalities, using \"greater than or equal to\" and \"less than or equal to,\" along with a logical conjunction.",
+        "Verified LaTeX Code": "```latex\r\nx \\ge 5 \\land x \\le 10\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "841CDC0C",
+        "Task Instructions": "Include two tables in a document. Cross-reference both tables in the text by their labels.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{hyperref} \r\n\r\n\begin{document}\r\n\r\nThis document includes two tables. The first table is Table \ref{table1}, and the second table is Table \ref{table2}.\r\n\r\n\begin{table}[h!]\r\n\\centering\r\n\begin{tabular}{|c|c|}\r\n\\hline\r\nColumn 1 & Column 2 \\\\ \\hline\r\nData 1 & Data A \\\\ \\hline\r\nData 2 & Data B \\\\ \\hline\r\n\\end{tabular}\r\n\\caption{First Table}\r\n\\label{table1}\r\n\\end{table}\r\n\r\n\begin{table}[h!]\r\n\\centering\r\n\begin{tabular}{|c|c|}\r\n\\hline\r\nColumn 1 & Column 2 \\\\ \\hline\r\nData X & Data Y \\\\ \\hline\r\nData Z & Data W \\\\ \\hline\r\n\\end{tabular}\r\n\\caption{Second Table}\r\n\\label{table2}\r\n\\end{table}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "849762D8",
+        "Task Instructions": "Create a nested ordered list. The first main item should have two sub-items, and the second main item should have a nested ordered list with three sub-items.",
+        "Verified LaTeX Code": "```latex\r\n\begin{enumerate}\r\n    \\item Main Item 1\r\n        \begin{enumerate}\r\n            \\item Sub-item 1\r\n            \\item Sub-item 2\r\n        \\end{enumerate}\r\n    \\item Main Item 2\r\n        \begin{enumerate}\r\n            \\item Sub-item 3\r\n            \\item Sub-item 4\r\n            \\item Sub-item 5\r\n        \\end{enumerate}\r\n\\end{enumerate}\r\n```",
+        "Verified LaTeX Source LLM": "Llama3.3-70b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "86B9D16E",
+        "Task Instructions": "Create a table with headers for three columns and bold text in the first row, which serves as the header row.",
+        "Verified LaTeX Code": "```latex\r\n\begin{tabular}{|c|c|c|}\r\n\\hline\r\n\textbf{Header 1} & \textbf{Header 2} & \textbf{Header 3} \\\\\r\n\\hline\r\n &  &  \\\\\r\n\\hline\r\n &  &  \\\\\r\n\\hline\r\n\\end{tabular}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "8742752F",
+        "Task Instructions": "Reference an author with the citation number in square brackets, used inline in the document text.",
+        "Verified LaTeX Code": "```latex\r\nAccording to the study by Smith et al. [1], the results indicate a significant improvement in efficiency.\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "87CF417A",
+        "Task Instructions": "Set up a document where the header on odd pages contains the document title, while the header on even pages includes the section title.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{fancyhdr}\r\n\\usepackage{lipsum} % for dummy text\r\n\r\n\\pagestyle{fancy}\r\n\fancyhf{} % clear all header and footer fields\r\n\r\n% Set up headers\r\n\fancyhead[LE]{\\leftmark} % Even page header: Section title\r\n\fancyhead[RO]{\nouppercase{\rightmark}} % Odd page header: Document title\r\n\r\n% Redefine \\sectionmark to use section title in header\r\n\renewcommand{\\sectionmark}[1]{\\markboth{#1}{}}\r\n\r\n% Redefine \title to use document title in header\r\n\renewcommand{\title}[1]{\renewcommand{\rightmark}{#1}}\r\n\r\n\title{My Document Title}\r\n\r\n\begin{document}\r\n\r\n\\maketitle\r\n\r\n\\section{First Section}\r\n\\lipsum[1-5]\r\n\r\n\\section{Second Section}\r\n\\lipsum[6-10]\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "87D885E2",
+        "Task Instructions": "Create a document where the header on odd pages displays the chapter number and title, while the header on even pages shows the current page number.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{book}\r\n\\usepackage{fancyhdr}\r\n\r\n\\pagestyle{fancy}\r\n\fancyhf{} % Clear all headers and footers\r\n\r\n% Odd page header: Chapter number and title\r\n\fancyhead[RO]{\nouppercase{\\leftmark}}\r\n\r\n% Even page header: Page number\r\n\fancyhead[LE]{\thepage}\r\n\r\n\begin{document}\r\n\r\n\\chapter{First Chapter}\r\n\\section{First Section}\r\nSome text...\r\n\r\n\newpage\r\n\r\n\\chapter{Second Chapter}\r\n\\section{Second Section}\r\nMore text...\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "882FCC09",
+        "Task Instructions": "Write a document with text in a justified paragraph, followed by a piece of text with a manually set hyphen penalty.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\n% Justified paragraph (this is default in LaTeX)\r\nThis is a justified paragraph of text that will automatically be aligned on both the left and right margins. LaTeX will handle the spacing between words to create clean margins on both sides of the text block.\r\n\r\n% Text with manually set hyphenation penalty\r\n\\hyphenpenalty=1000\r\nThis text has a different hyphenation penalty setting, which will affect how LaTeX decides to break words across lines. The higher penalty means LaTeX will try to avoid hyphenation more strongly than with default settings.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "8A71A090",
+        "Task Instructions": "Use the typewriter font for a piece of text, followed by sans-serif and roman family fonts for another piece.",
+        "Verified LaTeX Code": "```latex\r\n\texttt{This text is in typewriter font.}\r\n\r\n\textsf{This text is in sans-serif font.}\r\n\r\n\textrm{This text is in roman font.}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "8B41B403",
+        "Task Instructions": "Create a document with a custom counter for tables that starts at 10 and then stepwise increments by 3 each time a new table is added.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n% Define a custom counter for tables\r\n\newcounter{customtable}\r\n\\setcounter{customtable}{10} % Start the counter at 10\r\n\renewcommand{\thecustomtable}{\\arabic{customtable}} % Format the counter as Arabic numerals\r\n\r\n% Modify the table environment to use the custom counter\r\n\\let\\oldtable\table\r\n\\let\\endoldtable\\endtable\r\n\renewenvironment{table}[1][htbp]\r\n  {\\stepcounter{customtable} % Increment the custom counter\r\n   \\addtocounter{customtable}{2} % Increment by 3 (1 step + 2 additional steps)\r\n   \\oldtable[#1]}\r\n  {\\endoldtable}\r\n\r\n% Use the custom counter for table captions\r\n\\makeatletter\r\n\renewcommand{\fnum@table}{Table \thecustomtable}\r\n\\makeatother\r\n\r\n\begin{document}\r\n\r\n% Example tables\r\n\begin{table}\r\n  \\centering\r\n  \begin{tabular}{|c|c|}\r\n    \\hline\r\n    A & B \\\\\r\n    \\hline\r\n  \\end{tabular}\r\n  \\caption{First table using custom counter.}\r\n\\end{table}\r\n\r\n\begin{table}\r\n  \\centering\r\n  \begin{tabular}{|c|c|}\r\n    \\hline\r\n    C & D \\\\\r\n    \\hline\r\n  \\end{tabular}\r\n  \\caption{Second table using custom counter.}\r\n\\end{table}\r\n\r\n\begin{table}\r\n  \\centering\r\n  \begin{tabular}{|c|c|}\r\n    \\hline\r\n    E & F \\\\\r\n    \\hline\r\n  \\end{tabular}\r\n  \\caption{Third table using custom counter.}\r\n\\end{table}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "8B5CC755",
+        "Task Instructions": "Write a document with two sections, the first with centered, large-sized text, and the second with normal-sized text aligned to the left.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\begin{document}\r\n\r\n\\section*{First Section}\r\n\begin{center}\r\n\\Large This is the first section with centered, large-sized text.\r\n\\end{center}\r\n\r\n\\section*{Second Section}\r\nThis is the second section with normal-sized text aligned to the left.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "8C7BBF38",
+        "Task Instructions": "Write a document where only a specific set of chapters is included in the document compilation.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{report}\r\n\\usepackage{lipsum} % for generating dummy text\r\n\r\n% Include only specific chapters\r\n\\includeonly{chapter1,chapter3}\r\n\r\n\begin{document}\r\n\r\n\tableofcontents\r\n\r\n\\chapter{Introduction}\r\n\\lipsum[1-2]\r\n\r\n\\include{chapter1}\r\n\r\n\\chapter{Literature Review}\r\n\\lipsum[3-4]\r\n\r\n\\include{chapter2}\r\n\r\n\\chapter{Methodology}\r\n\\lipsum[5-6]\r\n\r\n\\include{chapter3}\r\n\r\n\\chapter{Conclusion}\r\n\\lipsum[7-8]\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "8D80646A",
+        "Task Instructions": "Generate a document with a centered quote in the middle of a paragraph and bolded text for emphasis.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[utf8]{inputenc}\r\n\r\n\begin{document}\r\n\r\n\\section*{A Section with a Quote}\r\n\r\nThis is a paragraph of text.  It contains some \textbf{important information} that you should pay attention to.  In the middle of this paragraph, we will insert a quote to emphasize a key point.\r\n\r\n\begin{center}\r\n\textit{“This is a quote that is centered in the paragraph.  It is important to note the context of this quote.”}\r\n\\end{center}\r\n\r\nThe paragraph continues after the quote.  More \textbf{bold text} can be added for emphasis as needed.  This demonstrates how to center a quote within a paragraph and use bold text for emphasis.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "8D924DD5",
+        "Task Instructions": "Create a document with a title, two authors, and their respective affiliations listed below the title in separate lines.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \title{Collaborative Work} \\author{Bob Smith} \\author{Emily White} \\date{\today} \\maketitle \textit{University A} \\\\ \textit{University B} \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "8E37FD6F",
+        "Task Instructions": "Add a numbered list with three items. Make the items appear in a distinct format, using different styles for each item (bold, italics, and underlined).",
+        "Verified LaTeX Code": "```latex\r\n\begin{enumerate}\r\n    \\item \textbf{First item in bold}\r\n    \\item \textit{Second item in italics}\r\n    \\item \\underline{Third item underlined}\r\n\\end{enumerate}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "8E7ACF39",
+        "Task Instructions": "Place some text within a colored box. The background of the box should be a light color.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{xcolor}\r\n\r\n\begin{document}\r\n\r\n\\colorbox{lightgray}{%\r\n    \\parbox{\\linewidth}{%\r\n        This is some text inside a colored box with a light background.\r\n    }%\r\n}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "900C0BFF",
+        "Task Instructions": "Create a formula with the symbol for infinity, combined with an inequality and an absolute value function.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{amsmath} % For advanced mathematical formatting\r\n\r\n\begin{document}\r\n\r\n\\[\r\n|x| \\leq \\infty\r\n\\]\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "90342C9A",
+        "Task Instructions": "Create an equation involving a limit of a function with a square root and a logarithmic expression.",
+        "Verified LaTeX Code": "```latex\r\n\begin{equation}\r\n\\lim_{x \to \\infty} \\left( \\sqrt{x} + \\log(x) \right)\r\n\\end{equation}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "9040B90E",
+        "Task Instructions": "Generate a document with a two-column layout. Add a title, a section, and two paragraphs with a citation in one of the paragraphs.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass[twocolumn]{article}\r\n\\usepackage{lipsum} % For generating dummy text\r\n\\usepackage{cite} % For citations\r\n\r\n\title{Two-Column Document}\r\n\\author{Author Name}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\r\n\\maketitle\r\n\r\n\\section{Introduction}\r\n\\lipsum[1] % First paragraph with dummy text\r\n\r\n\\lipsum[2] % Second paragraph with dummy text\r\nThis is a citation example \\cite{example}. % Citation in the second paragraph\r\n\r\n\bibliographystyle{plain}\r\n\bibliography{references} % Assuming you have a references.bib file\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "91C230B0",
+        "Task Instructions": "Place a figure at the top of a page, followed by text, and ensure that the figure does not break across pages.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \begin{figure}[t] \\centering \\includegraphics[width=0.5\textwidth]{example.jpg} \\caption{Top-aligned Figure} \\end{figure} Text follows after the figure. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "92AE7A12",
+        "Task Instructions": "Generate a document with a report-style layout. It should start with a title page, followed by an abstract and a few sections.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass[12pt]{report}\r\n\\usepackage{geometry}\r\n\\geometry{a4paper, margin=1in}\r\n\\usepackage{abstract}\r\n\\usepackage{titlesec}\r\n\r\n% Title Page\r\n\title{\textbf{Report Title}}\r\n\\author{Author Name}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\r\n\\maketitle\r\n\r\n% Abstract\r\n\begin{abstract}\r\nThis is the abstract section of the report. It provides a brief summary of the contents of the report, including the main objectives, methodology, findings, and conclusions. The abstract should be concise and informative, giving the reader a clear understanding of what to expect in the report.\r\n\\end{abstract}\r\n\r\n\newpage\r\n\r\n% Sections\r\n\\section{Introduction}\r\nThis section introduces the topic of the report. It provides background information, states the purpose of the report, and outlines the structure of the document.\r\n\r\n\\section{Methodology}\r\nThis section describes the methods and procedures used in the study. It includes details on the research design, data collection methods, and analysis techniques.\r\n\r\n\\section{Results}\r\nThis section presents the findings of the study. It includes data, tables, and figures to illustrate the results. The results should be presented in a clear and organized manner.\r\n\r\n\\section{Discussion}\r\nThis section interprets the results and discusses their implications. It compares the findings with previous studies and explores the significance of the results.\r\n\r\n\\section{Conclusion}\r\nThis section summarizes the main findings of the report and provides conclusions based on the results. It may also include recommendations for future research or practical applications.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "92B6A240",
+        "Task Instructions": "Set up a header where odd-numbered pages display the chapter title and even-numbered pages show the section title, aligned to the left.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{book} \begin{document} \\chapter{First Chapter} \\section{Introduction} Content here. \newpage \\chapter{Second Chapter} \\section{Background} Further details. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "9304D5AC",
+        "Task Instructions": "Insert an image into the document and scale it to fit the page width.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \\includegraphics[width=\textwidth]{example.jpg} \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "937FEDC4",
+        "Task Instructions": "Generate an equation with a limit approaching infinity and a proportionality symbol, showing the relationship between two variables.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \\[ \\lim_{x \to \\infty} \frac{y}{x} \\propto z \\] \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "93E8C51F",
+        "Task Instructions": "Change the font family of the document to a serif font and adjust the font size for a specific section.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{times} % Using the Times New Roman serif font\r\n\r\n\begin{document}\r\n\r\n\\section*{Introduction}\r\nThis section uses the default font size and the serif font family.\r\n\r\n\\section*{Main Content}\r\n{\fontsize{12}{14}\\selectfont % Adjusting font size to 12pt with 14pt line spacing\r\nThis section has a larger font size while still using the serif font family.}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "95B1C180",
+        "Task Instructions": "Write a document where there is a line break between two paragraphs, and set the line spacing between them to 1.5 lines.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{setspace}\r\n\r\n\begin{document}\r\n\r\n\\onehalfspacing\r\n\r\nThis is the first paragraph. It contains some text to demonstrate the line spacing between paragraphs.\r\n\r\n\u000bspace{\baselineskip}\r\n\r\nThis is the second paragraph. It follows after a line break and is set with 1.5 line spacing from the first paragraph.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "95EB0346",
+        "Task Instructions": "Create a document with a bibliography and cite a reference in the text. Include the title of the book, author, and year in the reference.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\\usepackage{natbib}\r\n\r\n\begin{document}\r\n\r\nThis is a sample text that cites a reference \\citep{example}.\r\n\r\n\bibliographystyle{apalike}\r\n\bibliography{mybib}\r\n\r\n\\end{document}\r\n\r\n% mybib.bib\r\n@book{example,\r\n  author = {John Doe},\r\n  title = {Example Book},\r\n  year = {2023}\r\n}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "9618D623",
+        "Task Instructions": "Create a document without a table of contents. Only include the title and one section.",
+        "Verified LaTeX Code": "```latex\r\nlatex \\documentclass{article} \begin{document} \title{Document Title} \\author{John Doe} \\date{\today} \\maketitle \\section{Introduction} Content here. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "9630B04F",
+        "Task Instructions": "Create a document where the text is ragged right in one block and ragged left in another block. Use \raggedright and \raggedleft.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\n\raggedright\r\nThis is a paragraph that demonstrates ragged right alignment. The text will be aligned to the left margin, while the right margin will be uneven or \"ragged.\" This creates a more natural look that some people prefer over fully justified text.\r\n\r\n\raggedleft\r\nThis is a paragraph that demonstrates ragged left alignment. The text will be aligned to the right margin, while the left margin will be uneven or \"ragged.\" This creates an unusual look that can be used for special effects or emphasis in document design.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "964973D3",
+        "Task Instructions": "Create a document with an appendix that has a section, a figure, and a table. Ensure that the table is centered in the appendix.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{graphicx}\r\n\\usepackage{array}\r\n\r\n\begin{document}\r\n\r\n\\section{Main Document}\r\nThis is the main part of the document.\r\n\r\n\\appendix\r\n\\section{Appendix Section}\r\nThis is the appendix section.\r\n\r\n\begin{figure}[h]\r\n    \\centering\r\n    \\includegraphics[width=0.5\textwidth]{example-image} % Replace with your image\r\n    \\caption{Example Figure}\r\n    \\label{fig:example}\r\n\\end{figure}\r\n\r\n\begin{table}[h]\r\n    \\centering\r\n    \begin{tabular}{|c|c|}\r\n        \\hline\r\n        Column 1 & Column 2 \\\\\r\n        \\hline\r\n        Row 1, Cell 1 & Row 1, Cell 2 \\\\\r\n        Row 2, Cell 1 & Row 2, Cell 2 \\\\\r\n        \\hline\r\n    \\end{tabular}\r\n    \\caption{Example Table}\r\n    \\label{tab:example}\r\n\\end{table}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "969ECE76",
+        "Task Instructions": "Create a document where a table is placed next to a figure. Both the table and figure should have captions.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\begin{document}\r\n\r\n\begin{figure}[H]\r\n\\centering\r\n\begin{minipage}{0.45\textwidth}\r\n    \\centering\r\n    \\includegraphics[width=\textwidth]{example-image} % Replace with your image file\r\n    \\caption{This is a figure caption.}\r\n\\end{minipage}%\r\n\\hfill\r\n\begin{minipage}{0.45\textwidth}\r\n    \\centering\r\n    \begin{tabular}{|c|c|}\r\n    \\hline\r\n    Column 1 & Column 2 \\\\ \\hline\r\n    Row 1 & Data 1 \\\\ \\hline\r\n    Row 2 & Data 2 \\\\ \\hline\r\n    \\end{tabular}\r\n    \\caption{This is a table caption.}\r\n\\end{minipage}\r\n\\end{figure}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "96FC5720",
+        "Task Instructions": "Create a document with a line that spans the page and has a horizontal rule.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\begin{document}\r\n\r\n\noindent\rule{\textwidth}{0.4pt}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "99235149",
+        "Task Instructions": "Create a figure with a caption and label it. Refer to the figure in the text using its label.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{graphicx}\r\n\r\n\begin{document}\r\n\r\nHere is an example of how to include a figure in a LaTeX document. As shown in Figure~\ref{fig:sample}, we can see a sample image.\r\n\r\n\begin{figure}[h]\r\n    \\centering\r\n    \\includegraphics[width=0.5\textwidth]{example-image} % Replace 'example-image' with your image file\r\n    \\caption{A sample figure demonstrating how to include an image in LaTeX.}\r\n    \\label{fig:sample}\r\n\\end{figure}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "99A4C120",
+        "Task Instructions": "Create a document with a title, four authors. List each author’s name with a superscript indicating their contribution, like “Author 1” and “Author 2”.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\title{Document Title}\r\n\\author{Author 1$^1$ \\and Author 2$^2$ \\and Author 3$^3$ \\and Author 4$^4$}\r\n\\date{}\r\n\r\n\begin{document}\r\n\\maketitle\r\n\r\n\\section*{Contributions}\r\n\begin{itemize}\r\n    \\item[$^1$] Contribution of Author 1\r\n    \\item[$^2$] Contribution of Author 2\r\n    \\item[$^3$] Contribution of Author 3\r\n    \\item[$^4$] Contribution of Author 4\r\n\\end{itemize}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "9B8955A4",
+        "Task Instructions": "Insert two images side by side in the document. Make sure they are both centered on the page.",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[h]\r\n\\centering\r\n\begin{minipage}{.5\textwidth}\r\n  \\centering\r\n  \\includegraphics[width=.9\textwidth]{image1.jpg}\r\n  \\caption{First Image}\r\n  \\label{fig:image1}\r\n\\end{minipage}%\r\n\begin{minipage}{.5\textwidth}\r\n  \\centering\r\n  \\includegraphics[width=.9\textwidth]{image2.jpg}\r\n  \\caption{Second Image}\r\n  \\label{fig:image2}\r\n\\end{minipage}\r\n\\end{figure}\r\n\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "9C26A4E8",
+        "Task Instructions": "Design a table with alternating row colors for three rows and two columns.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[table]{xcolor}\r\n\r\n\begin{document}\r\n\r\n\rowcolors{2}{gray!20}{white}\r\n\begin{tabular}{|c|c|}\r\n\\hline\r\n\textbf{Column 1} & \textbf{Column 2} \\\\\r\n\\hline\r\nRow 1, Col 1 & Row 1, Col 2 \\\\\r\nRow 2, Col 1 & Row 2, Col 2 \\\\\r\nRow 3, Col 1 & Row 3, Col 2 \\\\\r\n\\hline\r\n\\end{tabular}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "9ED16690",
+        "Task Instructions": "Include a glossary and a list of abbreviations at the end of a document, using nomenclature to define terms.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \nomenclature{R}{Radius} \\printnomenclature \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A080FEA9",
+        "Task Instructions": "Create a simple document with a section of text in a minipage and another part outside of it. The minipage should have a fixed width.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\n% Minipage with fixed width\r\n\begin{minipage}{0.5\textwidth}\r\nThis is the text inside the minipage. The minipage has a fixed width of half the text width of the document. You can add more content here, and it will be constrained within this width.\r\n\\end{minipage}\r\n\r\n% Text outside the minipage\r\nThis is the text outside the minipage. It will flow normally across the entire width of the document. You can add more content here, and it will not be constrained by the minipage's width.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A1C48159",
+        "Task Instructions": "Design a table with custom cell padding by adjusting the horizontal spacing between cells for three columns and two rows.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{array}\r\n\\usepackage{tabularx}\r\n\r\n\begin{document}\r\n\r\n\begin{table}[h]\r\n\\centering\r\n\\setlength{\tabcolsep}{15pt} % Adjust the value to change the horizontal spacing between cells\r\n\begin{tabular}{|c|c|c|}\r\n\\hline\r\nColumn 1 & Column 2 & Column 3 \\\\\r\n\\hline\r\nRow 1, Cell 1 & Row 1, Cell 2 & Row 1, Cell 3 \\\\\r\n\\hline\r\nRow 2, Cell 1 & Row 2, Cell 2 & Row 2, Cell 3 \\\\\r\n\\hline\r\n\\end{tabular}\r\n\\end{table}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A1F5900B",
+        "Task Instructions": "Create a matrix with two rows and three columns, and show basic operations with fractions and multiplication.",
+        "Verified LaTeX Code": "```latex\r\n\begin{document}\r\n\r\n\\section*{Matrix and Basic Operations}\r\n\r\nHere is a matrix with two rows and three columns:\r\n\r\n\\[\r\n\begin{bmatrix}\r\n1 & 2 & 3 \\\\\r\n4 & 5 & 6\r\n\\end{bmatrix}\r\n\\]\r\n\r\n1. **Fractions**:\r\n\r\n\\[\r\n\frac{1}{2} + \frac{2}{3} = \frac{7}{6}\r\n\\]\r\n\r\n2. **Multiplication**:\r\n\r\n\\[\r\n2 \times 3 = 6\r\n\\]\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A31A8789",
+        "Task Instructions": "Include a code listing with syntax highlighting. Show an example of simple Python code. Make sure the listing is properly formatted.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \begin{lstlisting}[language=Python] def greet(): print(\"Hello, world!\") \\end{lstlisting} \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A3A6D3C5",
+        "Task Instructions": "Include an appendix with a section that contains a citation to a reference used within the appendix content.",
+        "Verified LaTeX Code": "```latex\r\n\\appendix\r\n\\section{Additional Information}\r\nThis section provides supplementary details related to the main content. For further reading, refer to \\cite{example_reference}.\r\n\r\n\begin{thebibliography}{9}\r\n\bibitem{example_reference} Author Name. \textit{Title of the Work}. Publisher, Year.\r\n\\end{thebibliography}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A3F16DF4",
+        "Task Instructions": "Write a document with a block quote, using a different font family for the text inside the block quote.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{fontspec}\r\n\\usepackage{csquotes}\r\n\r\n% Set a different font family for the block quote\r\n\newfontfamily\\quotefont{Times New Roman}\r\n\r\n\begin{document}\r\n\r\nHere is some regular text in the document.\r\n\r\n\begin{displayquote}\r\n    \\quotefont\r\n    This is a block quote with a different font family. The text inside this quote is set in Times New Roman to distinguish it from the rest of the document.\r\n\\end{displayquote}\r\n\r\nMore regular text continues here.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A4ECEE25",
+        "Task Instructions": "Create an equation involving the natural logarithm and exponential functions, with a multiplication symbol in between.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \\[ \\ln(x) \\cdot \\exp(y) \\] \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A5724E58",
+        "Task Instructions": "Create a document where the page numbering restarts after a new part begins. Show the numbering starting from 1 in the second part.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{lipsum}\r\n\r\n\begin{document}\r\n\r\n\\part{First Part}\r\n\\lipsum[1-10]\r\n\r\n\\part{Second Part}\r\n\\setcounter{page}{1} % Restarts page numbering from 1\r\n\\lipsum[1-5]\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A5734206",
+        "Task Instructions": "Write a document that hides the section numbering but still displays the section title.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\n\tableofcontents\r\n\r\n\\section*{Introduction}\r\nThis is the introduction section.\r\n\r\n\\section*{Literature Review}\r\nThis is the literature review section.\r\n\r\n\\section*{Methodology}\r\nThis is the methodology section.\r\n\r\n\\section*{Conclusion}\r\nThis is the conclusion section.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Llama3.3-70b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A6C221BD",
+        "Task Instructions": "Create a formula that includes an exponent with a fraction as the base and a summation symbol in front.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \\[ \\sum_{n=1}^{\\infty} \\left( \frac{a}{b} \right)^n \\] \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A6CDD6E9",
+        "Task Instructions": "Insert an appendix in the document with both a subsection and a mathematical equation inside it.",
+        "Verified LaTeX Code": "```latex\r\n\\appendix\r\n\\section{Appendix}\r\n\\subsection{Mathematical Derivation}\r\nThe following equation is a mathematical representation of the concept:\r\n\\[ E = mc^2 \\]\r\nwhere $E$ is energy, $m$ is mass, and $c$ is the speed of light.\r\n```",
+        "Verified LaTeX Source LLM": "Llama3.3-70b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A70FBA4A",
+        "Task Instructions": "Apply a right-aligned format to a paragraph and set the text to be in a small font size.",
+        "Verified LaTeX Code": "```latex\r\n\begin{flushright}\r\n    \\small\r\n    This is a right-aligned paragraph with small font size. It demonstrates how to format text in LaTeX to align to the right and reduce the font size.\r\n\\end{flushright}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A74F801C",
+        "Task Instructions": "Insert a figure with an image and adjust the size to fit within a specified width of 80% of the page width.",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[h]\r\n    \\centering\r\n    \\includegraphics[width=0.8\textwidth]{image_file_name}\r\n    \\caption{Your caption here}\r\n    \\label{fig:label}\r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A8805A48",
+        "Task Instructions": "Create a table where the first row spans two columns, and the last row spans two rows in the first column.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{multirow}\r\n\begin{document}\r\n\begin{tabular}{|c|c|}\r\n\\hline\r\n\\multicolumn{2}{|c|}{First Row} \\\\\r\n\\hline\r\nCell 2 & Cell 3 \\\\\r\n\\hline\r\n\\multirow{2}{*}{Last Row} & Cell 5 \\\\\r\n\\cline{2-2}\r\n& Cell 6 \\\\\r\n\\hline\r\n\\end{tabular}\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "A9B6DB49",
+        "Task Instructions": "Write a document that hides the figures from the document but keeps the captions visible.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{graphicx}\r\n\\usepackage{caption}\r\n\r\n% Hide figures but keep captions\r\n\renewcommand{\\includegraphics}[2][]{}\r\n\r\n\begin{document}\r\n\r\n\begin{figure}[h!]\r\n    \\centering\r\n    \\includegraphics[width=0.5\textwidth]{example-image} % This image will be hidden\r\n    \\caption{This is a visible caption for the hidden figure.}\r\n\\end{figure}\r\n\r\n\begin{figure}[h!]\r\n    \\centering\r\n    \\includegraphics[width=0.5\textwidth]{example-image-a} % This image will be hidden\r\n    \\caption{Another visible caption for a hidden figure.}\r\n\\end{figure}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "AA27D7E4",
+        "Task Instructions": "Create a citation in the text with the author and year, formatted in a special way (e.g., italics for author name).",
+        "Verified LaTeX Code": "```latex\r\n\textit{Author} (\textbf{2023}) argues that...\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "AB356C8B",
+        "Task Instructions": "Apply a boldface and italic style to a sentence and center the text within the page.",
+        "Verified LaTeX Code": "```latex\r\n\begin{center}\r\n\textbf{\textit{This is a bold and italic sentence centered on the page.}}\r\n\\end{center}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "AB3D0D68",
+        "Task Instructions": "Place two images in a figure, one with a caption and the other without. The second image should appear in a minipage.",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[h] \r\n\\centering \r\n\begin{minipage}[b]{0.45\textwidth} \r\n\\includegraphics[width=\textwidth]{image1.jpg} \r\n\\caption{First Image} \r\n\\end{minipage} \r\n\\hfill \r\n\begin{minipage}[b]{0.45\textwidth} \r\n\\includegraphics[width=\textwidth]{image2.jpg} \r\n\\end{minipage} \r\n\\caption{Images in Minipage} \r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "ABFC4205",
+        "Task Instructions": "Create a list with custom bullet points. The list should contain three items. Use a different symbol or shape for the bullets.",
+        "Verified LaTeX Code": "```latex\r\n\begin{itemize}\r\n    \\item[\textbullet] First item with a bullet.\r\n    \\item[\textrightarrow] Second item with an arrow.\r\n    \\item[\textasteriskcentered] Third item with an asterisk.\r\n\\end{itemize}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "AD3376D2",
+        "Task Instructions": "Put a piece of text in a frame and specify the text alignment within the box. The box should have a defined width.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \framebox[1.5in][c]{Centered text inside a box} \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "AD62CEE7",
+        "Task Instructions": "Create a document where the page number is hidden on the first page, but shown on subsequent pages.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{fancyhdr}\r\n\r\n\fancypagestyle{firstpage}{\r\n  \fancyhf{}\r\n  \renewcommand{\\headrulewidth}{0pt}\r\n  \renewcommand{\footrulewidth}{0pt}\r\n}\r\n\r\n\\pagestyle{fancy}\r\n\fancyhf{}\r\n\renewcommand{\\headrulewidth}{0pt}\r\n\\cfoot{\thepage}\r\n\r\n\begin{document}\r\n\r\n\thispagestyle{firstpage}\r\nFirst page content.\r\n\r\n\\clearpage\r\n\r\nSecond page content.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "AF927455",
+        "Task Instructions": "Change the background color of the entire page to light gray.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{xcolor}\r\n\\pagecolor{lightgray}\r\n\r\n\begin{document}\r\n\r\nYour content goes here.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "B11C4895",
+        "Task Instructions": "Write a document with a TikZ diagram that represents a simple square with labeled sides.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{standalone}\r\n\\usepackage{tikz}\r\n\r\n\begin{document}\r\n\r\n\begin{tikzpicture}\r\n    % Draw the square\r\n    \\draw (0,0) -- (4,0) -- (4,4) -- (0,4) -- cycle;\r\n    \r\n    % Label the sides\r\n    \node at (2, -0.3) {Side A};\r\n    \node at (4.3, 2) {Side B};\r\n    \node at (2, 4.3) {Side C};\r\n    \node at (-0.3, 2) {Side D};\r\n\\end{tikzpicture}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "B288C30D",
+        "Task Instructions": "Include a citation for a website within the text, and format the URL properly, ensuring it appears as a hyperlink.",
+        "Verified LaTeX Code": "```latex\r\nAccording to the information found on \\href{https://www.example.com}{Example Website} \\cite{example_website}, ...\r\n\r\n\bibliographystyle{plain}\r\n\bibliography{references}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "B3ED033C",
+        "Task Instructions": "Create a two-column layout where the content is divided evenly into two sections across the page.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{multicol}\r\n\r\n\begin{document}\r\n\r\n\begin{multicols}{2}\r\n\r\n% Content for the first column\r\nYour text for the first column goes here.\r\n\r\n\\columnbreak\r\n\r\n% Content for the second column\r\nYour text for the second column goes here.\r\n\r\n\\end{multicols}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "B4126CC8",
+        "Task Instructions": "Create a document where the first paragraph is aligned to the left, the second paragraph is centered, and the third is aligned to the right.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{ragged2e}\r\n\r\n\begin{document}\r\n\r\n% First paragraph aligned to the left\r\n\begin{flushleft}\r\nThis is the first paragraph. It is aligned to the left. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\r\n\\end{flushleft}\r\n\r\n% Second paragraph centered\r\n\begin{center}\r\nThis is the second paragraph. It is centered. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.\r\n\\end{center}\r\n\r\n% Third paragraph aligned to the right\r\n\begin{flushright}\r\nThis is the third paragraph. It is aligned to the right. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.\r\n\\end{flushright}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "B4F9089B",
+        "Task Instructions": "Create a document that uses a custom font style for the headings and a monospaced font for the body text. Ensure proper alignment of the text.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \renewcommand{\familydefault}{\\sfdefault} \\section{Heading in Sans-serif} This is regular body text. \ttfamily Monospaced text here. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "B63EEDA0",
+        "Task Instructions": "Write a formula that includes a product of two variables with a multiplication symbol. Include an exponent on the second variable.",
+        "Verified LaTeX Code": "```latex\r\nx \times y^2\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "B6BD7375",
+        "Task Instructions": "Cite a reference with a superscript number in the document body. The reference should appear in the bibliography at the end.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{cite} \r\n\r\n\begin{document}\r\n\r\nThis is an example of a citation in the text\\cite{author2020} with a superscript number.\r\n\r\n\bibliographystyle{plain} \r\n\bibliography{references} \r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "B82DC40B",
+        "Task Instructions": "Create a paragraph with a mix of normal text, underlined text, and bold text, with some words in italics.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\begin{document}\r\n\r\nThis is a paragraph with some \\underline{underlined text}, some \textbf{bold text}, and some \textit{italicized words}.  Normal text flows nicely between them.  We can even have \\underline{\textbf{bold underlined text}} if we want!  The \textit{\textbf{combination of styles}} is quite versatile.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "B88E9D75",
+        "Task Instructions": "Generate a document that includes a page with a title but does not show the date of publication.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\title{Your Title Here}\r\n\\author{Your Name Here}\r\n\\date{} % This line ensures that the date is not printed\r\n\r\n\begin{document}\r\n\r\n\\maketitle\r\n\r\n% Your content goes here\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "B917C485",
+        "Task Instructions": "Write a document where the section number is incremented manually. Start with 5 and then increase it by 2 for each subsequent section.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\n\\setcounter{section}{4} % Start section numbering from 5\r\n\\section{First Section}\r\nThis is the first section, numbered 5.\r\n\r\n\\setcounter{section}{6} % Increment section number by 2\r\n\\section{Second Section}\r\nThis is the second section, numbered 7.\r\n\r\n\\setcounter{section}{8} % Increment section number by 2\r\n\\section{Third Section}\r\nThis is the third section, numbered 9.\r\n\r\n\\setcounter{section}{10} % Increment section number by 2\r\n\\section{Fourth Section}\r\nThis is the fourth section, numbered 11.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "B93995DB",
+        "Task Instructions": "Write a document where references are created for sections and figures.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{graphicx}\r\n\\usepackage{hyperref}\r\n\r\n\begin{document}\r\n\title{Document with References}\r\n\\author{Author Name}\r\n\\date{\today}\r\n\\maketitle\r\n\r\n\\section{Introduction}\\label{sec:intro}\r\nThis is the introduction section. We can refer to Section \ref{sec:methodology} for the methodology.\r\n\r\n\\section{Methodology}\\label{sec:methodology}\r\nThis section describes our methodology. As mentioned in Section \ref{sec:intro}, we will now explain the process.\r\n\r\n\begin{figure}[h]\r\n    \\centering\r\n    \\includegraphics[width=0.5\textwidth]{example-image}\r\n    \\caption{Sample figure showing data distribution}\r\n    \\label{fig:sample}\r\n\\end{figure}\r\n\r\n\\section{Results}\\label{sec:results}\r\nThe results can be seen in Figure \ref{fig:sample}. This connects to our discussion in Section \ref{sec:methodology}.\r\n\r\n\\section{Conclusion}\\label{sec:conclusion}\r\nTo conclude, we have presented our findings through various sections (Sections \ref{sec:intro}--\ref{sec:results}) and supported them with Figure \ref{fig:sample}.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "BA0E0133",
+        "Task Instructions": "Place an image in the document so that it is aligned to the left of the page, followed by a paragraph of text.",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[h!]\r\n    \begin{minipage}{0.4\textwidth}\r\n        \\includegraphics[width=\\linewidth]{example-image} % Replace 'example-image' with your image file name\r\n    \\end{minipage}\r\n    \\hfill\r\n    \begin{minipage}{0.55\textwidth}\r\n        \\paragraph{} % Start of your paragraph\r\n        This is a sample paragraph that will appear to the right of the image. You can replace this text with your own content. The image is aligned to the left, and the text will flow naturally beside it.\r\n    \\end{minipage}\r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "BA3FB24D",
+        "Task Instructions": "Write a document with a section that does not have a title. Only the content of the section should be visible.",
+        "Verified LaTeX Code": "```latex\r\nlatex \\documentclass{article} \begin{document} \\section*{} Content of the section without a title. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "BA574527",
+        "Task Instructions": "Write an equation involving a trigonometric function (like sine), a fraction, and an integral over a variable.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \\[ \\int_0^\\pi \frac{\\sin(x)}{x} \\, dx \\] \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "BC040B54",
+        "Task Instructions": "Insert a quote with a citation. The citation should appear right below the quote, with a space between them.",
+        "Verified LaTeX Code": "```latex\r\n\begin{quote}\r\n``This is the quote.''\r\n\\end{quote}\r\n\begin{flushright}\r\n-- Author, \textit{Book Title}, Year\r\n\\end{flushright}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "BD0AE14C",
+        "Task Instructions": "Create a figure and reference it multiple times in the document using the label.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{graphicx}\r\n\r\n\begin{document}\r\n\r\nThis is some text before the figure. \ref{fig:myfigure} shows a simple example.  This is more text after the figure.  As you can see in Figure \ref{fig:myfigure}, the example is quite simple.  We will refer to Figure \ref{fig:myfigure} again later in the document.\r\n\r\n\begin{figure}[h]\r\n  \\centering\r\n  \\includegraphics[width=0.5\textwidth]{example-image} % Replace example-image with your image file\r\n  \\caption{A simple example figure}\r\n  \\label{fig:myfigure}\r\n\\end{figure}\r\n\r\nThis is the final text of the document, after the figure.  We have referenced Figure \ref{fig:myfigure} multiple times.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "BEA5DFC4",
+        "Task Instructions": "Insert a figure with an image, and rotate it by 90 degrees.",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[h] \r\n\\centering \r\n\rotatebox{90}{\\includegraphics[width=\textwidth]{image.jpg}} \r\n\\caption{Rotated Image} \r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "C08F75A1",
+        "Task Instructions": "Write an equation involving the angle phi and a cosine function, along with a multiplication of two sets using the set intersection symbol.",
+        "Verified LaTeX Code": "```latex\r\n\\cos(\\phi) \times (A \\cap B)\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "C099033D",
+        "Task Instructions": "Include a footnote citation with a reference that appears at the bottom of the page.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} This is an example with a footnote citation\footcite{sample}. \begin{thebibliography}{9} \bibitem{sample} John Smith, \textit{Sample Book}, 2024. \\end{thebibliography} \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "C2EC821B",
+        "Task Instructions": "Create a figure with three images placed in a row. Each image should have its own caption, with the images spaced evenly across the page. ",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}\r\n    \\centering\r\n    \begin{minipage}{0.3\textwidth}\r\n        \\centering\r\n        \\includegraphics[width=\\linewidth]{image1.jpg}\r\n        \\caption{Caption for Image 1}\r\n    \\end{minipage}\\hfill\r\n    \begin{minipage}{0.3\textwidth}\r\n        \\centering\r\n        \\includegraphics[width=\\linewidth]{image2.jpg}\r\n        \\caption{Caption for Image 2}\r\n    \\end{minipage}\\hfill\r\n    \begin{minipage}{0.3\textwidth}\r\n        \\centering\r\n        \\includegraphics[width=\\linewidth]{image3.jpg}\r\n        \\caption{Caption for Image 3}\r\n    \\end{minipage}\r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "C556DB89",
+        "Task Instructions": "Write a formula involving a combination of the binomial coefficient and an integral from 0 to infinity, with a variable exponent.",
+        "Verified LaTeX Code": "```latex\r\n\\[\r\n\\int_{0}^{\\infty} x^n \\, dx \\cdot \binom{n}{k}\r\n\\]\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "C6167AFD",
+        "Task Instructions": "Create a document with text in italics and slanted text in a sentence.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\begin{document}\r\nThis is a sentence with \textit{italics} and \textsl{slanted} text in it.\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "C62B6C15",
+        "Task Instructions": "Create a document with a custom font size and line spacing. The document should use a larger font and a line spacing factor of 1.5.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \renewcommand{\baselinestretch}{1.5} \begin{document} \\Huge This is a larger text with increased line spacing. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "CA87F140",
+        "Task Instructions": "Display a mathematical equation followed by a table that contains two rows and two columns, centered on the page.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{amsmath}\r\n\\usepackage{array}\r\n\r\n\begin{document}\r\n\r\n\begin{center}\r\n    \begin{equation}\r\n        E = mc^2\r\n    \\end{equation}\r\n\r\n    \u000bspace{1cm}\r\n\r\n    \begin{tabular}{|c|c|}\r\n        \\hline\r\n        Column 1 & Column 2 \\\\\r\n        \\hline\r\n        Row 1 & A \\\\\r\n        \\hline\r\n        Row 2 & B \\\\\r\n        \\hline\r\n    \\end{tabular}\r\n\\end{center}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "CC2B1065",
+        "Task Instructions": "Generate a set of bullet points and an inline image inside a paragraph. The bullet points should contain regular and bold text.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{graphicx}\r\n\r\n\begin{document}\r\n\r\nHere is a paragraph with an inline image: \\includegraphics[width=0.5in]{example-image} and some text following it. Below are some bullet points:\r\n\r\n\begin{itemize}\r\n    \\item Regular text in a bullet point.\r\n    \\item \textbf{Bold text in a bullet point.}\r\n    \\item Another regular text bullet point.\r\n    \\item \textbf{Another bold text bullet point.}\r\n\\end{itemize}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "CD3118ED",
+        "Task Instructions": "Create a document that includes an appendix with two sections. Each section should explain different concepts, with headings and text.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{appendix}\r\n\r\n\begin{document}\r\n\r\n\\section*{Main Content}\r\nThis is the main content of the document. Here, we discuss various topics and provide detailed explanations.\r\n\r\n\newpage\r\n\r\n\begin{appendices}\r\n\r\n\\section{First Concept}\r\nThis section explains the first concept in detail. It includes definitions, examples, and applications of the concept. The goal is to provide a comprehensive understanding of the topic.\r\n\r\n\\section{Second Concept}\r\nThis section focuses on the second concept. It covers the theoretical background, practical implications, and relevant case studies. The aim is to offer a thorough insight into this concept.\r\n\r\n\\end{appendices}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "CD57B12B",
+        "Task Instructions": "Place an image on the page, but ensure it stays at the top of the page using the top float specifier.",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[t]\r\n    \\centering\r\n    \\includegraphics[width=\\linewidth]{example-image} % Replace 'example-image' with your image file name\r\n    \\caption{An example image placed at the top of the page.}\r\n    \\label{fig:example}\r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "CDC692B8",
+        "Task Instructions": "Add a paragraph with custom spacing between the lines of text. Then, create another paragraph with justified text and a different line spacing.",
+        "Verified LaTeX Code": "```latex\\documentclass{article}\r\n\r\n% Packages for formatting\r\n\\usepackage[utf8]{inputenc}\r\n\\usepackage{setspace}\r\n\r\n\begin{document}\r\n\r\n% Paragraph with custom spacing\r\n\\setstretch{1.5} % Set custom line spacing (e.g., 1.5)\r\nThis is the first paragraph where the lines of text have custom spacing. You can adjust the spacing factor by changing the value in the \texttt{\\setstretch} command. For example, a value of 1.5 creates a space of 1.5 times the default line spacing.\r\n\r\n% New paragraph with justified text and different spacing\r\n\\setstretch{1.2} % Set a new line spacing (e.g., 1.2)\r\n\noindent\\par This is another paragraph. The text here is justified and has a different line spacing compared to the first paragraph. Justified text aligns evenly along both the left and right margins, creating a clean and professional appearance.\r\n\r\n\\end{document}```",
+        "Verified LaTeX Source LLM": "Manual",
+        "Class": "Simple"
+    },
+    {
+        "ID": "CF42AF21",
+        "Task Instructions": "Display some text with a frame around it. Use a specific width for the frame.",
+        "Verified LaTeX Code": "```latex\r\n\fbox{\\parbox{3cm}{Your text goes here}}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "CF6D204F",
+        "Task Instructions": "Create a document with a table of contents and two sections, each with a subsection.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[utf8]{inputenc}\r\n\r\n\begin{document}\r\n\r\n\tableofcontents\r\n\r\n\\section{Introduction}\r\n\\subsection{Background}\r\n\r\n\\section{Methodology}\r\n\\subsection{Data Collection}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "CFE82106",
+        "Task Instructions": "Create a document with sections where some of them are indented and others are not.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{indentfirst} % Package to indent the first paragraph of a section\r\n\r\n\begin{document}\r\n\r\n\\section{Introduction}\r\nThis is the introduction section. This section is not indented.\r\n\r\n\\section{Literature Review}\r\n\\indent This is the literature review section. This section is indented.\r\n\r\n\\section{Methodology}\r\nThis is the methodology section. This section is not indented.\r\n\r\n\\section{Results}\r\n\\indent This is the results section. This section is indented.\r\n\r\n\\section{Conclusion}\r\nThis is the conclusion section. This section is not indented.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "D031D93F",
+        "Task Instructions": "Create a document where some parts of the text are not shown. For example, include a part of the text that is invisible, but the rest of the document is visible.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{color}\r\n\r\n\begin{document}\r\n\r\nThis text is visible. \r\n\r\n\textcolor{white}{This text is invisible because it is colored white on a white background.}\r\n\r\nThis text is also visible.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Llama3.3-70b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "D1900495",
+        "Task Instructions": "Create a document with sections and paragraphs, where a large space is inserted between the title and the text.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\title{My Document Title}\r\n\\author{Author Name}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\r\n\\maketitle\r\n\r\n\u000bspace*{5cm} % Large space between the title and the text\r\n\r\n\\section{Introduction}\r\nThis is the introduction section of the document. Here, you can provide an overview of the topic or the purpose of the document.\r\n\r\n\\section{Main Content}\r\nThis section contains the main content of the document. You can elaborate on the topic, provide details, and discuss various aspects related to the subject.\r\n\r\n\\subsection{Subsection Title}\r\nThis is a subsection within the main content. It allows for further organization and detailed discussion of specific points.\r\n\r\n\\section{Conclusion}\r\nThe conclusion section summarizes the key points discussed in the document and provides final thoughts or recommendations.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "D40062A2",
+        "Task Instructions": "Design a presentation-style document where each slide includes a title and a bullet point list. The last slide should include a concluding statement.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{beamer}\r\n\r\n\title{Presentation Title}\r\n\\author{Your Name}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\r\n\frame{\titlepage}\r\n\r\n\begin{frame}\r\n\frametitle{First Slide}\r\n\begin{itemize}\r\n    \\item First bullet point\r\n    \\item Second bullet point\r\n    \\item Third bullet point\r\n\\end{itemize}\r\n\\end{frame}\r\n\r\n\begin{frame}\r\n\frametitle{Second Slide}\r\n\begin{itemize}\r\n    \\item First bullet point\r\n    \\item Second bullet point\r\n    \\item Third bullet point\r\n\\end{itemize}\r\n\\end{frame}\r\n\r\n\begin{frame}\r\n\frametitle{Conclusion}\r\n\begin{itemize}\r\n    \\item Summarize key points\r\n    \\item Thank the audience\r\n    \\item Open the floor for questions\r\n\\end{itemize}\r\n\\end{frame}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "D4D2C0DA",
+        "Task Instructions": "Set a document with page numbers on every page. The page number on odd-numbered pages should be aligned to the left, while on even-numbered pages, it should be aligned to the right.",
+        "Verified LaTeX Code": "```latex\\documentclass{article}\r\n\r\n\\usepackage{fancyhdr}\r\n\r\n\\pagestyle{fancy}\r\n\fancyhf{} % clear all header and footer fields\r\n\r\n% Set page number position\r\n\fancyhead[LO,RE]{\thepage} % Left on odd pages, Right on even pages\r\n\r\n\begin{document}\r\n\r\nThis is a sample text on the first page.\r\n\r\n\newpage\r\n\r\nThis is a sample text on the second page.\r\n\r\n\newpage\r\n\r\nThis is a sample text on the third page.\r\n\r\n\\end{document}```",
+        "Verified LaTeX Source LLM": "Manual",
+        "Class": "Simple"
+    },
+    {
+        "ID": "D4FD51C3",
+        "Task Instructions": "Create a document with a table and a figure. Cross-reference the table and figure in the text.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{graphicx}\r\n\\usepackage{float}\r\n\r\n\begin{document}\r\n\r\n\\section{Introduction}\r\nIn this document, we will discuss the data presented in Table~\ref{tab:example} and the results shown in Figure~\ref{fig:example}.\r\n\r\n\begin{table}[H]\r\n\\centering\r\n\begin{tabular}{|c|c|}\r\n\\hline\r\nColumn 1 & Column 2 \\\\\r\n\\hline\r\nData 1 & Data 2 \\\\\r\n\\hline\r\n\\end{tabular}\r\n\\caption{An example table}\r\n\\label{tab:example}\r\n\\end{table}\r\n\r\n\begin{figure}[H]\r\n\\centering\r\n\\includegraphics[width=0.5\textwidth]{example-image}\r\n\\caption{An example figure}\r\n\\label{fig:example}\r\n\\end{figure}\r\n\r\nAs we can see from Table~\ref{tab:example}, the data clearly supports the findings illustrated in Figure~\ref{fig:example}.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "D519C30C",
+        "Task Instructions": "Create a document with a title, a single author, and the date. The title should be centered, and the author's name should be below the title, also centered.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \title{My Research Paper} \\author{John Doe} \\date{\today} \\maketitle \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "D6421A49",
+        "Task Instructions": "Create a document with a title, one author, and a date. Below the title, include the author's affiliation, such as the name of the university or institution.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\title{Document Title}\r\n\\author{Author Name}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\r\n\\maketitle\r\n\r\n\noindent\r\n\textbf{Affiliation:} University or Institution Name\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "D645CB20",
+        "Task Instructions": "Design a document where the header on odd pages displays the chapter number and the header on even pages displays the section number.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{book}\r\n\\usepackage{fancyhdr}\r\n\r\n\\pagestyle{fancy}\r\n\fancyhf{} % Clear all headers and footers\r\n\r\n% Set up headers for odd and even pages\r\n\fancyhead[RO]{\thechapter} % Right side of odd pages\r\n\fancyhead[LE]{\thesection} % Left side of even pages\r\n\r\n\begin{document}\r\n\r\n\\chapter{First Chapter}\r\n\\section{First Section}\r\n\newpage\r\nSome text on page 2.\r\n\r\n\newpage\r\nSome text on page 3.\r\n\r\n\\chapter{Second Chapter}\r\n\\section{Second Section}\r\n\newpage\r\nSome text on page 4.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "DC6D5CDE",
+        "Task Instructions": "Create a document with a header that contains the section title on odd-numbered pages and the chapter title on even-numbered pages.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{book}\r\n\r\n\\usepackage{fancyhdr}\r\n\\usepackage{lipsum} % for dummy text\r\n\r\n% Set up fancy headers\r\n\\pagestyle{fancy}\r\n\fancyhf{} % clear all header and footer fields\r\n\r\n% Define header style for odd pages (right pages)\r\n\fancyhead[RO]{\rightmark} % section title on right side of odd pages\r\n\fancyhead[LE]{\\leftmark}  % chapter title on left side of even pages\r\n\r\n% Redefine plain style for chapter pages\r\n\fancypagestyle{plain}{%\r\n    \fancyhf{}\r\n    \renewcommand{\\headrulewidth}{0pt}\r\n}\r\n\r\n\begin{document}\r\n\r\n\\chapter{First Chapter}\r\n\\section{First Section}\r\n\\lipsum[1-6] % dummy text to create multiple pages\r\n\r\n\\section{Second Section}\r\n\\lipsum[7-12]\r\n\r\n\\chapter{Second Chapter}\r\n\\section{Another Section}\r\n\\lipsum[13-18]\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "DDAFD7DA",
+        "Task Instructions": "Create a document with three sections. The first section should be in bold, the second in italics, and the third should have underlined text.",
+        "Verified LaTeX Code": "```latex\r\n\begin{document}\r\n\r\n\\section*{\textbf{Section 1: Bold Text}}\r\nThis is the content of the first section, which is in \textbf{bold}.\r\n\r\n\\section*{\textit{Section 2: Italic Text}}\r\nThis is the content of the second section, which is in \textit{italics}.\r\n\r\n\\section*{\\underline{Section 3: Underlined Text}}\r\nThis is the content of the third section, which has \\underline{underlined} text.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "DE474C55",
+        "Task Instructions": "Write an equation involving the limit of a function as x approaches infinity, along with a product symbol.",
+        "Verified LaTeX Code": "```latex\r\n\\lim_{x \to \\infty} f(x) = \\prod_{i=1}^{\\infty} \frac{1}{1 + \frac{1}{x^i}}\r\n```",
+        "Verified LaTeX Source LLM": "Llama3.3-70b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "DFE25E18",
+        "Task Instructions": "Create a nested unordered list with two main items. Under the first item, add two sub-items, and under the second item, add one sub-item.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \begin{itemize} \\item Main item one. \begin{itemize} \\item Sub-item one. \\item Sub-item two. \\end{itemize} \\item Main item two. \begin{itemize} \\item Sub-item three. \\end{itemize} \\end{itemize} \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "E3B0BC55",
+        "Task Instructions": "Insert a figure with a caption. Ensure the image is centered and fits within the text width.",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[htbp]\r\n    \\centering\r\n    \\includegraphics[width=\textwidth]{example-image} % Replace 'example-image' with your image file name\r\n    \\caption{This is an example caption for the figure.}\r\n    \\label{fig:example}\r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "E3D810C8",
+        "Task Instructions": "Place two paragraphs side by side within the document, ensuring the text in both columns has equal width.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{multicol}\r\n\r\n\begin{document}\r\n\r\n\begin{multicols}{2}\r\n\noindent This is the first paragraph.  It should have roughly the same amount of text as the second paragraph to ensure both columns are balanced.  We can add some extra words here to make sure the column lengths are as close as possible.  A little more text to help balance the columns.\r\n\r\n\\columnbreak\r\n\r\n\noindent This is the second paragraph.  It also needs a similar amount of text to the first paragraph to maintain the balance.  Let's add some more words to achieve this.  We're aiming for equal column widths.  A few more words to help with the balancing.\r\n\\end{multicols}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "E50160C5",
+        "Task Instructions": "Create a simple report with a title, author, and date. Include two sections with subsections, and display the document in two columns.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass[twocolumn]{article}\r\n\\usepackage{lipsum}\r\n\r\n\title{Sample Report}\r\n\\author{John Doe}\r\n\\date{\today}\r\n\r\n\begin{document}\r\n\r\n\\maketitle\r\n\r\n\\section{Introduction}\r\n\\lipsum[1]\r\n\r\n\\subsection{Background}\r\n\\lipsum[2]\r\n\r\n\\section{Methodology}\r\n\\lipsum[3]\r\n\r\n\\subsection{Data Collection}\r\n\\lipsum[4]\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "E6B16A62",
+        "Task Instructions": "Write a paragraph with some underlined and italicized words. Then, include a citation with a reference to a published paper in the document.",
+        "Verified LaTeX Code": "```latex\r\nThis is a sample paragraph with some \\underline{underlined} and \textit{italicized} words to demonstrate text formatting in \\LaTeX. For more information, refer to the study by Smith et al. \\cite{smith2023study}.\r\n\r\n\begin{thebibliography}{9}\r\n\bibitem{smith2023study}\r\nJohn Smith, Jane Doe, and Alice Johnson,\r\n\textit{An Interesting Study},\r\nJournal of Interesting Results, 2023.\r\n\\end{thebibliography}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "E784E6AD",
+        "Task Instructions": "Create a table with two columns and three rows. The first row should be the header, separated by horizontal lines from the data rows.",
+        "Verified LaTeX Code": "```latex\r\n\begin{tabular}{|c|c|}\r\n\\hline\r\nHeader 1 & Header 2 \\\\\r\n\\hline\r\nData 1 & Data 2 \\\\\r\nData 3 & Data 4 \\\\\r\n\\hline\r\n\\end{tabular}\r\n```",
+        "Verified LaTeX Source LLM": "Claude-3.5-Sonnet",
+        "Class": "Simple"
+    },
+    {
+        "ID": "EA325131",
+        "Task Instructions": "Include a citation where the author and year appear as part of the sentence, but add a footnote with the citation information.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{footnote} \r\n\r\n\begin{document}\r\n\r\nIn their study, \textcite{author_year} found that the results were significant\footnote{Author, Firstname. \textit{Title of the Work}. Publisher, Year.}.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "EC6A5265",
+        "Task Instructions": "Put some text inside a framed box, where both the frame and the background color are custom specified.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[framemethod=TikZ]{mdframed}\r\n\r\n\begin{document}\r\n\r\n\begin{mdframed}[\r\n    linewidth=2pt,\r\n    linecolor=red!80!black,\r\n    backgroundcolor=blue!20,\r\n    roundcorner=5pt\r\n]\r\nThis text is inside a framed box with custom colors.\r\n\\end{mdframed}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "ED216FB8",
+        "Task Instructions": "Create a document with a title, two authors, and the date. Include a note below the title, indicating the corresponding author for communication.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\n\title{My Document Title}\r\n\\author{Author 1 \\and Author 2}\r\n\\date{October 26, 2023}\r\n\\maketitle\r\n\r\n\begin{center}\r\n\textit{Corresponding author: Author 2}\r\n\\end{center}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "ED45FBF4",
+        "Task Instructions": "Create a document with a custom header, title, and author. Set the font size for the entire document to small.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass[12pt]{article} \title{Custom Title} \\author{Author Name} \begin{document} \\maketitle \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "EED3EE44",
+        "Task Instructions": "Write a document with an appendix that includes multiple subsections. Each subsection should contain different types of content like text, a figure, and a table.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\n\\section{Main Section}\r\nThis is the main section of the document.\r\n\r\n\\appendix\r\n\\section{Appendix}\r\nThis is the appendix section where multiple subsections will be presented.\r\n\r\n\\subsection{Text Content}\r\nThis subsection contains regular text. You can write any information here.\r\n\r\n\\subsection{Figure Content}\r\nThis subsection contains a figure. Below is an example of a figure:\r\n\begin{figure}[h!]\r\n    \\centering\r\n    \\includegraphics[width=0.5\textwidth]{example-image} % Replace with your image file\r\n    \\caption{Example figure}\r\n\\end{figure}\r\n\r\n\\subsection{Table Content}\r\nThis subsection contains a table. Below is an example of a table:\r\n\begin{table}[h!]\r\n    \\centering\r\n    \begin{tabular}{|c|c|c|}\r\n    \\hline\r\n    Column 1 & Column 2 & Column 3 \\\\\r\n    \\hline\r\n    Data 1   & Data 2   & Data 3   \\\\\r\n    Data 4   & Data 5   & Data 6   \\\\\r\n    \\hline\r\n    \\end{tabular}\r\n    \\caption{Example table}\r\n\\end{table}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "EF35D16B",
+        "Task Instructions": "Insert a horizontal line, then create two side-by-side images with captions, ensuring each image is aligned at the top.",
+        "Verified LaTeX Code": "```latex\r\n\rule{\textwidth}{0.4pt} % Horizontal line\r\n\r\n\begin{figure}[ht]\r\n    \begin{minipage}[t]{0.48\textwidth}\r\n        \\centering\r\n        \\includegraphics[width=\\linewidth]{example-image-a} % Replace with your image file\r\n        \\caption{Caption for Image A}\r\n    \\end{minipage}\r\n    \\hfill\r\n    \begin{minipage}[t]{0.48\textwidth}\r\n        \\centering\r\n        \\includegraphics[width=\\linewidth]{example-image-b} % Replace with your image file\r\n        \\caption{Caption for Image B}\r\n    \\end{minipage}\r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "F345567E",
+        "Task Instructions": "Align an image to the right of the page, and place text next to it, with the text wrapping around the image.",
+        "Verified LaTeX Code": "```latex\r\n\begin{wrapfigure}{r}{0.5\textwidth}\r\n    \\centering\r\n    \\includegraphics[width=0.48\textwidth]{example-image}\r\n    \\caption{An example image}\r\n    \\label{fig:example}\r\n\\end{wrapfigure}\r\n\r\n\\lipsum[1-2]\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "F3C34CC9",
+        "Task Instructions": "Create a page with a vertical line of text, where each line is centered vertically on the page.",
+        "Verified LaTeX Code": "```latex\\documentclass{article}\r\n\\usepackage{lipsum} % For generating sample text (optional)\r\n\r\n\\usepackage{tikz}\r\n\\usepackage{geometry}\r\n\\geometry{a4paper, margin=1in}\r\n\r\n\begin{document}\r\n\r\n\begin{tikzpicture}[remember picture, overlay]\r\n    \node[anchor=center, text width=5cm, align=center] at (current page.center) {\\Huge\textbf{Your Text Here}};\r\n\\end{tikzpicture}\r\n\r\n\\end{document}```",
+        "Verified LaTeX Source LLM": "Manual",
+        "Class": "Simple"
+    },
+    {
+        "ID": "F48A6663",
+        "Task Instructions": "Create a table with two rows and two columns. The first row should be bold, and the second row should have italicized text.",
+        "Verified LaTeX Code": "```latex\r\n\begin{tabular}{|c|c|}\r\n\\hline\r\n\textbf{Column 1} & \textbf{Column 2} \\\\\r\n\\hline\r\n\textit{Row 2, Col 1} & \textit{Row 2, Col 2} \\\\\r\n\\hline\r\n\\end{tabular}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "F5602F02",
+        "Task Instructions": "Generate a bibliography with two entries. One should have a full citation and the other should only include the author’s name.",
+        "Verified LaTeX Code": "```latex\r\n\\addbibresource{references.bib} % Reference file (you can specify a .bib file)\r\n\r\n\begin{document}\r\n\r\n\\section*{Bibliography Example}\r\n\r\nHere is an example citation of a full reference \\cite{fullentry} and a partial citation \\cite{authoronly}.\r\n\r\n\\printbibliography\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "F63585CE",
+        "Task Instructions": "Create a numbered list where each item contains bold, italic, and underlined text.",
+        "Verified LaTeX Code": "```latex\r\n\begin{enumerate}\r\n\\item \textbf{\textit{\\underline{Bold, italic, and underlined text}}}\r\n\\item \textbf{\textit{\\underline{Another item}}}\r\n\\item \textbf{\textit{\\underline{Yet another item}}}\r\n\\end{enumerate}\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "F6881A71",
+        "Task Instructions": "Create a document where the length of the paragraph indentation is adjusted. Set the indentation to 2cm.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage{indentfirst} % Enables indentation for the first paragraph after a section title\r\n\\setlength{\\parindent}{2cm} % Sets the paragraph indentation to 2cm\r\n\r\n\begin{document}\r\n\r\n\\section{Introduction}\r\nThis is the first paragraph of the introduction section. Notice the indentation at the beginning of this paragraph.\r\n\r\nThis is the second paragraph of the introduction section. The indentation is set to 2cm for all paragraphs in this document.\r\n\r\n\\section{Methods}\r\nThis is the first paragraph of the methods section. The indentation is consistent throughout the document.\r\n\r\nThis is the second paragraph of the methods section. The \texttt{indentfirst} package ensures that the first paragraph after a section title is also indented.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Mistral-Large-24.11",
+        "Class": "Simple"
+    },
+    {
+        "ID": "F6DF87A1",
+        "Task Instructions": "Cite a reference that is not part of the bibliography but is included in the text without displaying it in the references section.",
+        "Verified LaTeX Code": "```latex\\documentclass{article}\r\n\\usepackage{cite}\r\n\r\n\begin{document}\r\n\r\nThis is an example of citing a reference \\cite{myReference} that will not appear in the bibliography.\r\n\r\n% Add a non-cited reference (not appearing in the bibliography)\r\n\nocite{myReference}\r\n\r\n\bibliographystyle{plain}\r\n\bibliography{references}\r\n\r\n\\end{document}```",
+        "Verified LaTeX Source LLM": "Manual",
+        "Class": "Simple"
+    },
+    {
+        "ID": "F7B756C4",
+        "Task Instructions": "Create a document that uses different page numbering styles: roman numerals for the first part and arabic numerals for the rest of the document.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\r\n\begin{document}\r\n\r\n% First part with roman numerals\r\n\\pagenumbering{roman}\r\n\r\n\\section*{Introduction}\r\nThis is the introduction part of the document. The page numbers are in Roman numerals.\r\n\r\n\newpage\r\n\r\n\\section*{Background}\r\nThis section provides background information. The page numbering continues in Roman numerals.\r\n\r\n% Switch to arabic numerals for the rest of the document\r\n\newpage\r\n\\pagenumbering{arabic}\r\n\r\n\\section{Main Content}\r\nThis is the main content of the document. The page numbers are now in Arabic numerals.\r\n\r\n\\subsection{Subsection}\r\nThis is a subsection within the main content.\r\n\r\n\newpage\r\n\r\n\\section{Conclusion}\r\nThis section concludes the document. The page numbering remains in Arabic numerals.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "F81DA5AF",
+        "Task Instructions": "Write a document with multiple paragraphs where some paragraphs are aligned to the left and others are centered. ",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article}\r\n\\usepackage[english]{babel}\r\n\\usepackage{lipsum}\r\n\r\n\begin{document}\r\n\r\n% Left-aligned paragraph\r\n\begin{flushleft}\r\n\\lipsum[1]\r\n\\end{flushleft}\r\n\r\n% Centered paragraph\r\n\begin{center}\r\n\\lipsum[2]\r\n\\end{center}\r\n\r\n% Another left-aligned paragraph\r\n\begin{flushleft}\r\n\\lipsum[3]\r\n\\end{flushleft}\r\n\r\n% Another centered paragraph\r\n\begin{center}\r\n\\lipsum[4]\r\n\\end{center}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "F910202F",
+        "Task Instructions": "Create a table with four rows and three columns where the last column is highlighted with a custom background color.",
+        "Verified LaTeX Code": "```latex\r\n\\usepackage[table,xcdraw]{xcolor} % For row and column coloring\r\n\r\n\begin{document}\r\n\r\n\begin{table}[h!]\r\n\\centering\r\n\begin{tabular}{|c|c|>{\\columncolor[HTML]{D6EAF8}}c|} % Custom color for last column\r\n\\hline\r\nColumn 1 & Column 2 & \textbf{Highlighted Column} \\\\ \\hline\r\nRow 1, Column 1 & Row 1, Column 2 & Row 1, Column 3 \\\\ \\hline\r\nRow 2, Column 1 & Row 2, Column 2 & Row 2, Column 3 \\\\ \\hline\r\nRow 3, Column 1 & Row 3, Column 2 & Row 3, Column 3 \\\\ \\hline\r\nRow 4, Column 1 & Row 4, Column 2 & Row 4, Column 3 \\\\ \\hline\r\n\\end{tabular}\r\n\\caption{Table with a custom background color for the last column}\r\n\\end{table}\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "F9974706",
+        "Task Instructions": "Generate a document with page numbers using roman numerals for the front matter, and arabic numerals for the rest of the document. Add space between page numbers.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{book}\r\n\r\n\\usepackage{fancyhdr}\r\n\r\n\\pagestyle{fancy}\r\n\fancyhf{}\r\n\renewcommand{\\headrulewidth}{0pt}\r\n\r\n% Front matter with roman numerals\r\n\frontmatter\r\n\\pagenumbering{roman}\r\n\fancyfoot[C]{\thepage}\r\n\r\n% Main matter with arabic numerals and space before the number\r\n\\mainmatter\r\n\\pagenumbering{arabic}\r\n\fancyfoot[C]{\\hspace{1em}\thepage}\r\n\r\n\begin{document}\r\n\r\n% Front matter\r\n\frontmatter\r\n\\chapter{Preface}\r\nSome text in the preface.\r\n\r\n\\chapter{Introduction}\r\nSome text in the introduction.\r\n\r\n% Main matter\r\n\\mainmatter\r\n\\chapter{First Chapter}\r\nSome text in the first chapter.\r\n\r\n\\chapter{Second Chapter}\r\nSome text in the second chapter.\r\n\r\n\\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "Grok-2-1212",
+        "Class": "Simple"
+    },
+    {
+        "ID": "FA8720B5",
+        "Task Instructions": "Format a chapter in the document with a paragraph that includes a phrase in a larger font and another phrase in a smaller font within the same paragraph.",
+        "Verified LaTeX Code": "```latex\r\n\\chapter{My Chapter}\r\n\r\n\\section*{My Section}\r\n\r\nThis is a paragraph that includes a phrase in a larger font and another phrase in a smaller font. For example, {\\large This is the larger font phrase} and {\\small this is the smaller font phrase} within the same paragraph.\r\n```",
+        "Verified LaTeX Source LLM": "Codestral",
+        "Class": "Simple"
+    },
+    {
+        "ID": "FB016494",
+        "Task Instructions": "Insert a figure with a caption and place it at the bottom of the page using the bottom float specifier.",
+        "Verified LaTeX Code": "```latex\r\n\begin{figure}[b]\r\n\\centering\r\n\\includegraphics[width=0.8\textwidth]{your_image.jpg}\r\n\\caption{This is the caption of your figure.}\r\n\\label{fig:your_figure}\r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "Gemini-1.5-Flash",
+        "Class": "Simple"
+    },
+    {
+        "ID": "FBC5A218",
+        "Task Instructions": "Generate a list with three items. The first item should have text in a large font size, the second item in small, and the third in normal size.",
+        "Verified LaTeX Code": "```latex\r\n\begin{itemize}\r\n    \\item {\\Large Large font size text}\r\n    \\item {\\small Small font size text}\r\n    \\item Normal font size text\r\n\\end{itemize}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-coder_33b",
+        "Class": "Simple"
+    },
+    {
+        "ID": "FC0C3508",
+        "Task Instructions": "Create a table with three rows and three columns where each cell contains centered text.",
+        "Verified LaTeX Code": "```latex\r\n\begin{table}[h!] \\centering \begin{tabular}{|c|c|c|} \\hline \textbf{Column 1} & \textbf{Column 2} & \textbf{Column 3} \\\\ \\hline Cell 1,1 & Cell 1,2 & Cell 1,3 \\\\ \\hline Cell 2,1 & Cell 2,2 & Cell 2,3 \\\\ \\hline Cell 3,1 & Cell 3,2 & Cell 3,3 \\\\ \\hline \\end{tabular} \\caption{Table with three rows and three columns} \\end{table}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o-mini",
+        "Class": "Simple"
+    },
+    {
+        "ID": "FCF63C1A",
+        "Task Instructions": "Create a document with different headers for odd and even pages. The odd pages should have the title centered, while the even pages should display the page number.",
+        "Verified LaTeX Code": "```latex\r\n\\documentclass{article} \begin{document} \title{Sample Document} \\maketitle \newpage \\section{First Section} Content. \newpage \\section{Second Section} More content. \\end{document}\r\n```",
+        "Verified LaTeX Source LLM": "GPT-4o",
+        "Class": "Simple"
+    },
+    {
+        "ID": "FD816DBC",
+        "Task Instructions": "Create a list of figures, followed by a table of contents. Then, include two figures, each with a separate caption.",
+        "Verified LaTeX Code": "```latex\r\n\\listoffigures\r\n\tableofcontents\r\n\r\n\begin{figure}[h]\r\n\\centering\r\n\\includegraphics[width=0.5\textwidth]{example-image-a} % Replace with your image file\r\n\\caption{This is the caption for the first figure.}\r\n\\label{fig:figure1}\r\n\\end{figure}\r\n\r\n\begin{figure}[h]\r\n\\centering\r\n\\includegraphics[width=0.5\textwidth]{example-image-b} % Replace with your image file\r\n\\caption{This is the caption for the second figure.}\r\n\\label{fig:figure2}\r\n\\end{figure}\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    },
+    {
+        "ID": "FF0AAFE8",
+        "Task Instructions": "Add an appendix to your document and label the sections as Appendix A, Appendix B, etc. Include text under each section.",
+        "Verified LaTeX Code": "```latex\r\n\\appendix\r\n\r\n\\section{Appendix A}\r\nThis is the content for Appendix A. Here you can include additional information, data, or supplementary material that supports the main document.\r\n\r\n\\section{Appendix B}\r\nThis is the content for Appendix B. You can use this section to provide further details, proofs, or extended discussions relevant to the main text.\r\n\r\n\\section{Appendix C}\r\nThis is the content for Appendix C. Use this section for any other supplementary material that may be useful for the reader.\r\n```",
+        "Verified LaTeX Source LLM": "Deepseek-chat_v3",
+        "Class": "Simple"
+    }
+]
