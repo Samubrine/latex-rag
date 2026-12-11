@@ -1,0 +1,7 @@
+table,experiment,model,arm/subset,n,value,ci_lo,ci_hi,strict,extra
+judge_validity,,,All checked items,370,0.425,,,,agreement=0.714
+judge_validity,,,Excluding GPT-4o / 4o-mini outputs,331,0.457,,,,agreement=0.728
+judge_validity,,,Pilot-3 inputs only,200,0.451,,,,agreement=0.745
+judge_validity,,,Simple,181,0.385,,,,agreement=0.696
+judge_validity,,,Average,118,0.399,,,,agreement=0.686
+judge_validity,,,Hard,71,0.101,,,,agreement=0.803

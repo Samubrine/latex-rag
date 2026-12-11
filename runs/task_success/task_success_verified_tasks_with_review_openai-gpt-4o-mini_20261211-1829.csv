@@ -1,0 +1,29 @@
+table,experiment,model,arm/subset,n,value,ci_lo,ci_hi,strict,extra
+judge_validity,,,All checked items,180,0.357,,,,agreement=0.678
+judge_validity,,,Excluding GPT-4o / 4o-mini outputs,152,0.456,,,,agreement=0.724
+judge_validity,,,Pilot-3 inputs only,125,0.317,,,,agreement=0.656
+judge_validity,,,Simple,119,0.313,,,,agreement=0.664
+judge_validity,,,Average,57,0.394,,,,agreement=0.684
+judge_validity,,,Hard,4,1.0,,,,agreement=1.0
+task_success,pilot3,gemini-4-hydrogen,R0_PLAIN,125,0.84,0.7638,0.8994,0.816,
+task_success,pilot3,gemini-4-hydrogen,R1_ERR,125,0.864,0.7912,0.9187,0.816,
+task_success,pilot3,gemini-4-hydrogen,R2_ERR_GRAPH,125,0.832,0.7547,0.8929,0.752,
+task_success,pilot3,qwen2.5:14b,R0_PLAIN,125,0.776,0.6928,0.8457,0.576,
+task_success,pilot3,qwen2.5:14b,R1_ERR,125,0.752,0.6668,0.8249,0.632,
+task_success,pilot3,qwen2.5:14b,R2_ERR_GRAPH,125,0.776,0.6928,0.8457,0.632,
+task_success,e1,qwen2.5:14b,SELF_DEBUG,164,0.8476,0.7832,0.8989,0.811,
+task_success,e1,qwen2.5:14b,SELF_DEBUG_GRAPH,164,0.8415,0.7764,0.8937,0.811,
+task_success,e4,qwen2.5:14b,E4_DROP10_S101,3,1.0,0.2924,1.0,,
+task_success,e4,qwen2.5:14b,E4_DROP10_S202,3,1.0,0.2924,1.0,,
+task_success,e4,qwen2.5:14b,E4_DROP10_S303,4,1.0,0.3976,1.0,,
+task_success,e4,qwen2.5:14b,E4_DROP20_S101,5,0.6,0.1466,0.9473,,
+task_success,e4,qwen2.5:14b,E4_DROP20_S202,9,0.7778,0.3999,0.9719,,
+task_success,e4,qwen2.5:14b,E4_DROP20_S303,10,0.6,0.2624,0.8784,,
+task_success,e4,qwen2.5:14b,E4_DROP30_S101,5,0.6,0.1466,0.9473,,
+task_success,e4,qwen2.5:14b,E4_DROP30_S202,14,0.7143,0.419,0.9161,,
+task_success,e4,qwen2.5:14b,E4_DROP30_S303,11,0.7273,0.3903,0.9398,,
+paired,pilot3,gemini-4-hydrogen,R2_ERR_GRAPH vs R0_PLAIN,125,-0.8,-4.0,1.6,,"discordant=[1, 2] p=1.0"
+paired,pilot3,gemini-4-hydrogen,R2_ERR_GRAPH vs R1_ERR,125,-3.2,-6.4,-0.8,,"discordant=[0, 4] p=0.125"
+paired,pilot3,qwen2.5:14b,R2_ERR_GRAPH vs R0_PLAIN,125,0.0,-6.4,6.4,,"discordant=[9, 9] p=1.0"
+paired,pilot3,qwen2.5:14b,R2_ERR_GRAPH vs R1_ERR,125,2.4,-4.0,8.8,,"discordant=[10, 7] p=0.6291"
+paired,e1,qwen2.5:14b,SELF_DEBUG_GRAPH vs SELF_DEBUG,164,-0.6,-4.9,3.7,,"discordant=[6, 7] p=1.0"
