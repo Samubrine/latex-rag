@@ -53,6 +53,56 @@ STATUS = {
     '373C17CA': ('exclude_needs_bibtex', 'instruction requires citations from a bibliography file; the pdflatex-only oracle cannot run BibTeX'),
     'F8DE39CC': ('exclude_needs_bibtex', 'instruction is about BibTeX listing only cited entries; meaningless without BibTeX'),
 }
+
+def _sub(code, old, new_, count=1):
+    assert old in code, old[:60]
+    return code.replace(old, new_, count)
+
+def _b6bd(c):  # superscript citation numbers
+    return _sub(c, '\\usepackage{cite}', '\\usepackage[super]{cite}'), 'citation numbers set as superscripts (cite [super])'
+
+def _0716(c):  # two-column bibliography with custom spacing; journal and conference cited in different styles
+    c = _sub(c, '\\usepackage{natbib}', '\\usepackage{natbib}\n\\setlength{\\bibsep}{10pt plus 2pt} % customised spacing between entries')
+    c = _sub(c, 'The results were first reported in \\citeyear{wang2020}.', 'The results were first reported in \\citeyearpar{wang2020}.')
+    c = _sub(c, '\\citet[pp. 12-15]{kim2017} elaborated on the experimental setup.', 'The experimental setup is elaborated in detail \\citep[pp.~12--15]{kim2017}.')
+    c = _sub(c, '\\subsection*{Conference Papers}', '\\subsection*{Conference Papers}\n\\emph{(parenthetical citation style)}')
+    c = _sub(c, '\\subsection*{Journal Articles}', '\\subsection*{Journal Articles}\n\\emph{(textual citation style)}')
+    jour = {'smith2020': 'Journal of Example Studies, 12(3), 101--118', 'jones2019': 'Example Science Letters, 7(1), 22--35', 'brown2018': 'Journal of Applied Examples, 4(2), 40--58'}
+    conf = {'lee2021': 'Proceedings of the Example Conference', 'wang2020': 'Proceedings of the Workshop on Examples', 'kim2017': 'Proceedings of the Symposium on Example Systems'}
+    for k, v in jour.items():
+        c = re.sub(r'(\\bibitem\[[^\]]*\]\{' + k + r'\} [^\n]*?)\\emph\{Example reference \(' + k + r'\)\}\. Example Publisher\.', lambda m: m.group(1) + 'Example journal article. \\emph{' + v.split(',')[0] + '}' + v[len(v.split(',')[0]):] + '.', c)
+    for k, v in conf.items():
+        c = re.sub(r'(\\bibitem\[[^\]]*\]\{' + k + r'\} [^\n]*?)\\emph\{Example reference \(' + k + r'\)\}\. Example Publisher\.', lambda m: m.group(1) + 'Example conference paper. In \\emph{' + v + '}.', c)
+    c = _sub(c, '\\begin{thebibliography}{99}', '\\begin{multicols}{2}\n\\begin{thebibliography}{99}')
+    c = _sub(c, '\\end{thebibliography}', '\\end{thebibliography}\n\\end{multicols}')
+    return c, 'bibliography in two columns with \\bibsep spacing; journal entries cited textually, conference entries parenthetically; entries typed as journal or conference'
+
+def _0b08(c):  # the lists of figures and tables must list something; sections get a sentence each
+    for sec in ('Introduction', 'Methodology', 'Results', 'Discussion', 'Conclusion'):
+        c = c.replace('\\section{' + sec + '}\n% Content here', '\\section{' + sec + '}\nThis section describes the ' + sec.lower() + ' of the report.')
+    c = c.replace('\\subsection{Subsection 1}\n% Content here', '\\subsection{Subsection 1}\nFirst part of the method.')
+    c = c.replace('\\subsection{Subsection 2}\n% Content here', '\\subsection{Subsection 2}\nSecond part of the method.')
+    c = _sub(c, 'This section describes the results of the report.',
+             'This section describes the results of the report, summarised in Figure~\\ref{fig:result} and Table~\\ref{tab:result}.\n'
+             '\\begin{figure}[htbp]\n\\centering\n\\includegraphics[width=0.5\\textwidth]{example-image}\n\\caption{Example result figure}\n\\label{fig:result}\n\\end{figure}\n'
+             '\\begin{table}[htbp]\n\\centering\n\\begin{tabular}{lc}\n\\hline\nMeasure & Value \\\\\n\\hline\nAccuracy & 0.92 \\\\\nRecall & 0.88 \\\\\n\\hline\n\\end{tabular}\n\\caption{Example result table}\n\\label{tab:result}\n\\end{table}')
+    return c, 'one figure and one table added so the lists of figures and tables are not empty; a sentence in each section'
+
+def _titlepage(c):
+    return _sub(c, '\\documentclass', '\\documentclass[titlepage]', 1) if '\\documentclass{' in c else re.sub(r'\\documentclass\[', r'\\documentclass[titlepage,', c, count=1), 'titlepage option: title on its own page'
+
+def _bc6b(c):  # title and abstract span the page before the two columns; plain-style bibliography
+    m = re.search(r'\\maketitle\s*\\begin\{abstract\}(.*?)\\end\{abstract\}', c, re.S)
+    c = c[:m.start()] + '\\twocolumn[\n\\begin{@twocolumnfalse}\n\\maketitle\n\\begin{abstract}' + m.group(1) + '\\end{abstract}\n\\vspace{1em}\n\\end{@twocolumnfalse}\n]' + c[m.end():]
+    c = re.sub(r'\\bibitem\{newton1687\}[^\n]*', lambda _: '\\bibitem{newton1687} I.~Newton. \\newblock \\emph{Philosophi\\ae{} Naturalis Principia Mathematica}. \\newblock Royal Society, London, 1687.', c)
+    return c, 'title and abstract set across the page above the two columns; bibliography entry in plain style (as \\bibliographystyle{plain} in the original)'
+
+def _c383(c):  # numbered list of references, as the instruction asks
+    return _sub(c, '\\usepackage{natbib}', '\\usepackage[numbers]{natbib}'), 'natbib numbers: the reference list is numbered'
+
+THIRD = {'B6BD7375': _b6bd, '07163C33': _0716, '0B08F108': _0b08, '32F7A8FD': _titlepage, '7C1CE4D3': _titlepage,
+         'EB8576DF': _titlepage, 'BC6BCE13': _bc6b, 'C383DFDC': _c383}
+
 out = []
 for i in ids:
     ins, code = T[i]; new = code
@@ -106,6 +156,10 @@ for i in ids:
     elif not re.search(r'\\begin\{thebibliography\}', new):  # citations but no list at all: add one before \end{document}
         new = new.replace('\\end{document}', bibblock(keys, natbib) + '\n\\end{document}')
         action += ' (no \\bibliography command in the original: list added at the end)'
+    # third pass (2026-12-11 evening): requirements the original references never met, found when the
+    # 21 fixed references were checked against their instructions
+    if i in THIRD:
+        new, note = THIRD[i](new); action += '; ' + note
     ok, log = compile2(new)
     undef = len(re.findall(r'Citation `[^\']*\' (on page \d+ )?undefined', log))
     over = max([float(x) for x in re.findall(r'Overfull \\hbox \(([\d.]+)pt', log)] or [0])

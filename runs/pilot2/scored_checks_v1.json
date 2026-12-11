@@ -1,0 +1,1322 @@
+[
+ {
+  "task_id": "HARD_02E25487",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_02E25487",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_02E25487",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_04BDDF5C",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_04BDDF5C",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_04BDDF5C",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_07163C33",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_07163C33",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_07163C33",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_12F18D3F",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_12F18D3F",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_27266646",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_27266646",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_27266646",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_36D10FB1",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_36D10FB1",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_373C17CA",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": false,
+  "all_checks": true,
+  "task_success": false
+ },
+ {
+  "task_id": "HARD_373C17CA",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_373C17CA",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_37C1D9C7",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_37C1D9C7",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_37C1D9C7",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_3C101A15",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_3C101A15",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_3C101A15",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_47FF305F",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_47FF305F",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_47FF305F",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_4B2FADD0",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_4B2FADD0",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_4B2FADD0",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_4B8F02E3",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_4B8F02E3",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_4B8F02E3",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_4BA73970",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_4BA73970",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_4BA73970",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_563DB24B",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_563DB24B",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_563DB24B",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_5670A521",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_642CDF1D",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_642CDF1D",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_642CDF1D",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_669E061D",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_669E061D",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_669E061D",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_68EB97F6",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_68EB97F6",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_68EB97F6",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_6BFC4E2F",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_6BFC4E2F",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_6EC66C17",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_6EC66C17",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_6EC66C17",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_71DF7898",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": false,
+  "all_checks": true,
+  "task_success": false
+ },
+ {
+  "task_id": "HARD_71DF7898",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_71DF7898",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_72BF5E73",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_72BF5E73",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_72BF5E73",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_73F383F8",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_73F383F8",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_73F383F8",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_75257FE7",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_75257FE7",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_75257FE7",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_7BE56753",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": false,
+  "all_checks": true,
+  "task_success": false
+ },
+ {
+  "task_id": "HARD_7BE56753",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_7BE56753",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_7C1CE4D3",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_7C1CE4D3",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_7C1CE4D3",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_7C48EB70",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_7C48EB70",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_7C48EB70",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_7F3521B7",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": false,
+  "all_checks": true,
+  "task_success": false
+ },
+ {
+  "task_id": "HARD_7F3521B7",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_900C0BFF",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": false,
+  "all_checks": true,
+  "task_success": false
+ },
+ {
+  "task_id": "HARD_900C0BFF",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_900C0BFF",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_92B6A240",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_92B6A240",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_92B6A240",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_9320BE29",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_9320BE29",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_9320BE29",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_936BFF43",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_936BFF43",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": false,
+  "all_checks": true,
+  "task_success": false
+ },
+ {
+  "task_id": "HARD_936BFF43",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": false,
+  "all_checks": true,
+  "task_success": false
+ },
+ {
+  "task_id": "HARD_937FEDC4",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_937FEDC4",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_937FEDC4",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_99235149",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_99235149",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_99235149",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_9B08936B",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": false,
+  "all_checks": true,
+  "task_success": false
+ },
+ {
+  "task_id": "HARD_9B08936B",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_9B08936B",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_9C26A4E8",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_9C26A4E8",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_9C26A4E8",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_9F9EFC83",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_9F9EFC83",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_9F9EFC83",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_A4ECEE25",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_A4ECEE25",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_A4ECEE25",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_A6C221BD",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_A6C221BD",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_A6C221BD",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_A8805A48",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_A8805A48",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": false,
+  "all_checks": true,
+  "task_success": false
+ },
+ {
+  "task_id": "HARD_A8805A48",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_AD3376D2",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_AD3376D2",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_AD3376D2",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_AF927455",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_AF927455",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_AF927455",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_AFA632BB",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_AFA632BB",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_AFA632BB",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_B4F9089B",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_B4F9089B",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_B4F9089B",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_B82DC40B",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_B82DC40B",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_B82DC40B",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_BA574527",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_BA574527",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_BA574527",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_BC6BCE13",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_BC6BCE13",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_BC6BCE13",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_BD0AE14C",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_BD0AE14C",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_BD0AE14C",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_CA448641",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_CA448641",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_CA448641",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_CC2B1065",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_CC2B1065",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_CC2B1065",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_DC4C4024",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_DC4C4024",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": false,
+  "all_checks": true,
+  "task_success": false
+ },
+ {
+  "task_id": "HARD_DC4C4024",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_DFE25E18",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_DFE25E18",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_DFE25E18",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_EB5256AD",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": false,
+  "all_checks": true,
+  "task_success": false
+ },
+ {
+  "task_id": "HARD_EB5256AD",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": false,
+  "all_checks": true,
+  "task_success": false
+ },
+ {
+  "task_id": "HARD_EC6A5265",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_EC6A5265",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_EC6A5265",
+  "arm": "CARD",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_EDCF9E23",
+  "arm": "B1",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_EDCF9E23",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_12F18D3F",
+  "arm": "B1",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_36D10FB1",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_5670A521",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": false,
+  "all_checks": true,
+  "task_success": false
+ },
+ {
+  "task_id": "HARD_5670A521",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": false,
+  "all_checks": true,
+  "task_success": false
+ },
+ {
+  "task_id": "HARD_6BFC4E2F",
+  "arm": "RULES",
+  "verdict": "OK",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_7F3521B7",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_EB5256AD",
+  "arm": "RULES",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ },
+ {
+  "task_id": "HARD_EDCF9E23",
+  "arm": "CARD",
+  "verdict": "Problem",
+  "compile": true,
+  "all_checks": true,
+  "task_success": true
+ }
+]

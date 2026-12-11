@@ -1,0 +1,62 @@
+[
+ {
+  "task": "P3_Claude-3.5-Sonnet_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "Undefined control sequence.",
+  "pres": 1.0,
+  "tokens": 1700,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_GPT-4o-mini_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1362,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_12EE36C2",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1363,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Gemini-1.5-Flash_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": false,
+  "error": "LaTeX Error: \\begin{equation} on input line 56 ended by \\end{equ equation}.",
+  "pres": 0.995492594977463,
+  "tokens": 1901,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Grok-2-1212_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1362,
+  "finish": "stop",
+  "inf": true
+ },
+ {
+  "task": "P3_Mistral-Large-24.11_Average_6BFC4E2F",
+  "arm": "R2_ERR_GRAPH",
+  "compile": true,
+  "error": "",
+  "pres": 1.0,
+  "tokens": 1412,
+  "finish": "stop",
+  "inf": true
+ }
+]
