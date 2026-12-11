@@ -1,0 +1,83 @@
+texpert_id,class,verdict,category,reason (Adi)
+0F5D22D9,Simple,Problem,instruction_not_met,"Hasil kompilasi menghasilkan 0 halaman karena tidak ada teks isi dokumen, serta pengaturan \hyphenpenalty=50 tidak mencegah pemenggalan kata berlebih."
+206BCFE9,Simple,Problem,instruction_not_met,Posisi header terbalik pada class book karena \leftmark menampilkan judul chapter pada halaman ganjil dan \rightmark menampilkan judul section pada halaman genap.
+249F1D97,Simple,Problem,instruction_not_met,"Perintah \usepackage[margin=1in]{geometry} mengatur total margin menjadi 1 inci, bukan menambahkan panjang 1 inci ke margin yang sudah ada."
+27266646,Simple,Problem,instruction_not_met,Rumus matematika tidak valid secara sintaksis karena simbol \neg D langsung menempel pada C tanpa operator penghubung.
+2F0E26AB,Simple,Problem,instruction_not_met,"Instruksi meminta minimal dua section yang memiliki subsection, tetapi kode hanya memiliki chapter dan section tanpa subsection sama sekali."
+40F1D234,Simple,Problem,instruction_not_met,"Perataan diterapkan per kolom yaitu kolom kiri rata kiri dan kolom kanan rata tengah, bukan baris pertama rata kiri dan baris kedua rata tengah."
+410C6B4C,Simple,Problem,instruction_not_met,"Opsi twoside tidak diaktifkan pada class article sehingga header halaman genap tidak muncul, dan nomor halaman diletakkan di tengah (CE) alih-alih rata kanan."
+72BF5E73,Simple,Problem,instruction_not_met,Sitasi di dalam kalimat ditulis secara manual sebagai teks biasa John Smith (2024) tanpa menggunakan perintah \cite.
+8B41B403,Simple,Problem,instruction_not_met,"Counter kustom diatur mulai dari 10 tetapi langsung ditambah 3 sebelum tabel pertama sehingga tabel pertama bernomor 13, bukan 10."
+8D924DD5,Simple,Problem,instruction_not_met,"Afiliasi penulis diletakkan di bagian isi dokumen setelah \maketitle, bukan sebagai bagian dari blok informasi di bawah judul."
+92B6A240,Simple,Problem,instruction_not_met,"No header setup at all: the book class default reverses the request (chapter on even pages, section on odd pages) and places it on the outer side instead of left-aligned."
+B4F9089B,Simple,Problem,instruction_not_met,"Perintah \familydefault mengubah seluruh dokumen menjadi sans-serif bukan hanya pada judul, dan pergantian ke font monospaced dilakukan di tengah paragraf."
+CFE82106,Simple,Problem,instruction_not_met,"Paket indentfirst membuat paragraf pertama di seluruh section menjorok ke dalam sehingga semua section terindentasi, bukan sebagian saja."
+D40062A2,Simple,Problem,instruction_not_met,The last slide holds bullet points such as 'Summarize key points' instead of the concluding statement the instruction asks for.
+D4D2C0DA,Simple,Problem,instruction_not_met,Opsi twoside tidak diaktifkan pada class article sehingga pengaturan nomor halaman rata kanan pada halaman genap ([RE]) diabaikan.
+ED45FBF4,Simple,Problem,instruction_not_met,"No custom header, and the font size is 12pt (larger than the default) instead of small as asked."
+F3C34CC9,Simple,Problem,instruction_not_met,"Teks hanya ditempatkan secara horizontal di tengah halaman, bukan berupa susunan baris teks vertikal seperti yang diminta instruksi."
+F9974706,Simple,Problem,instruction_not_met,"Perintah \frontmatter, \mainmatter, dan \fancyfoot diletakkan di preamble sebelum \begin{document} sehingga aturan spasi nomor halaman menimpa kedua bagian."
+FCF63C1A,Simple,Problem,instruction_not_met,"No header setup at all, so odd pages do not show a centered title and even pages do not show the page number in the header."
+0950BE94,Average,Problem,instruction_not_met,"Instruksi meminta tata letak khusus yang mencakup elemen sidebar, tetapi tidak ada sidebar sama sekali di dalam kode."
+0F064A6B,Average,Problem,instruction_not_met,"Glossary built by hand without \printglossaries, so \glslink targets are dead; title page merged with the body; bibliography shows two stacked headings."
+12EE36C2,Average,Unsure,instruction_not_met,The instruction itself is ambiguous: 'rows not spaced evenly' and 'end abruptly' have no measurable meaning.
+304FB0BF,Average,Problem,instruction_not_met,The first equation sits in a subsection instead of directly in the section as the instruction asks.
+36D10FB1,Average,Problem,instruction_not_met,Menyematkan komponen multimedia menggunakan paket usang media9 dengan file Flash eksternal APlayer.swf yang tidak tersedia.
+37C1D9C7,Average,Problem,instruction_not_met,"Instruksi meminta halaman judul terpisah, tetapi kode menggunakan \maketitle pada class article tanpa jeda halaman sehingga judul menyatu dengan isi di halaman pertama."
+3FB89A3A,Average,Problem,instruction_not_met,"Sitasi \cite{latexcompanion} diletakkan di bagian paling akhir setelah blok bibliografi selesai, bukan di dalam teks utama sebelum bibliografi."
+42F0D28C,Average,Problem,instruction_not_met,"Instruksi meminta sitasi sumber dalam berbagai format, tetapi tidak ada satu pun perintah sitasi di dalam teks dokumen."
+468922C7,Average,Problem,instruction_not_met,Menampilkan perintah \listoffigures di awal dokumen padahal tidak ada gambar sama sekali di dalam kode sehingga daftar gambar kosong.
+57EB1FA1,Average,Problem,instruction_not_met,Lingkungan figure hanya berisi caption kosong tanpa perintah \includegraphics atau konten gambar apa pun.
+62A1D3D1,Average,Problem,instruction_not_met,"Instruksi meminta matriks besar dengan baris dan kolom yang bernomor, tetapi kode hanya menggunakan bmatrix standar tanpa penomoran baris atau kolom."
+9B08936B,Average,Problem,instruction_not_met,"Instruksi meminta satu gambar dengan dua gaya caption berbeda, tetapi kode malah membuat satu tabel dan satu gambar secara terpisah."
+9F434EC8,Average,Problem,instruction_not_met,Perintah \includegraphics di dalam lingkungan figure dikomentari sehingga gambar tidak tampil dan hanya menyisakan caption.
+DBEA1828,Average,Problem,instruction_not_met,"Instruksi meminta halaman judul terpisah, tetapi menggunakan \maketitle pada class article tanpa jeda halaman sehingga seluruh konten menyatu dalam 1 halaman."
+5670A521,Hard,Problem,instruction_not_met,"Dokumen hanya 1 halaman sehingga tabel tidak multi-halaman, opsi twoside tidak diaktifkan, judul section tidak berganti gaya pada halaman ganjil/genap, dan baris kritis tidak diberi bingkai tebal."
+71DF7898,Hard,Problem,instruction_not_met,"Images are placed in floating figure environments, so they can move away from their second-level items."
+7F3521B7,Hard,Problem,instruction_not_met,"Instruction asks for automated functor composition, tensor calculations on diagram nodes and theorem environments that generate spectral sequences per proof step; the reference is static text and a plain tikz-cd diagram. Likely not achievable as written."
+936BFF43,Hard,Problem,instruction_not_met,The whole title of each entry is italicised instead of only the keywords.
+B3AD614A,Hard,Problem,instruction_not_met,"157 overfull boxes up to 13pt, and it draws horizontal lines that the task forbids."
+B5AA97AC,Hard,Problem,instruction_not_met,"Perintah \rowstyle menaikkan counter pada setiap sel sehingga gaya huruf tebal dan miring bergantian per sel, bukan bergantian per baris seperti yang diminta."
+CA448641,Hard,Problem,instruction_not_met,"Instruksi meminta bagian pembuktian matematis beserta diagram, tetapi kode hanya berisi teks dummy \lipsum tanpa lingkungan proof maupun isi bukti."
+D4F4A8D8,Hard,Problem,instruction_not_met,"Dokumen hanya 1 halaman sehingga perubahan koefisien kompleksitas pada footer menimpa satu sama lain, serta persamaan disusun menggunakan itemize dan layer ocgx2 alih-alih lingkungan persamaan."
+EB5256AD,Hard,Problem,instruction_not_met,"Dokumen hanya 1 halaman sehingga tabel tidak multi-halaman, opsi twoside tidak diaktifkan, judul section tidak berganti gaya pada halaman ganjil/genap, dan baris kritis tidak diberi bingkai tebal."
+F767B506,Hard,Problem,instruction_not_met,"Bagian footer tabel hanya menjelaskan penggunaan referensi silang, bukan menjelaskan aturan pemformatan daftar tiga tingkat sebagaimana diminta instruksi."
+8C7BBF38,Simple,Problem,missing_aux_file,"chapter1.tex and chapter3.tex are missing, so the selected chapters do not appear in the output."
+08CCEC51,Average,Problem,missing_aux_file,"t.ind is missing: the index, the core of the task, is never built into the PDF."
+502EADF8,Average,Problem,missing_aux_file,t.ind is missing: the index required by the task is never built into the PDF.
+65B7D0A2,Average,Problem,missing_aux_file,t.gls is missing: the requested glossary is never built into the PDF.
+3CF7D114,Simple,Problem,missing_bib,"Bibliography file missing: citations undefined and the reference list is empty, although the task asks for numbered citations of several references."
+5FCC88A3,Simple,Problem,missing_bib,"Bibliography file missing, so the bibliography the task asks for at the end is empty."
+7C64AD1A,Simple,Problem,missing_bib,Bibliography file missing: citation undefined and reference list empty (the 5pt overfull box is minor).
+7EEDF76A,Simple,Problem,missing_bib,Thesis-style document has no reference list because the bibliography file is missing.
+9040B90E,Simple,Problem,missing_bib,Bibliography file missing: the citation in the paragraph is undefined and the reference list is empty.
+95EB0346,Simple,Problem,missing_bib,Bibliography file missing: the book citation is undefined and the bibliography is empty.
+B6BD7375,Simple,Problem,missing_bib,Bibliography file missing: the superscript citation is undefined and the bibliography is empty.
+F6DF87A1,Simple,Problem,missing_bib,"Bibliography file missing, so the citation in the text is undefined."
+07163C33,Average,Problem,missing_bib,Bibliography file missing: every citation variant is undefined and the two-column bibliography is empty.
+0B08F108,Average,Problem,missing_bib,"Bibliography file missing, so the requested five-entry bibliography is empty."
+14C52F4C,Average,Problem,missing_bib,Bibliography file missing: citations and bibliography at the end are empty.
+2EA676F7,Average,Problem,missing_bib,Bibliography file missing: citations in each section are undefined and the bibliography is empty.
+32F7A8FD,Average,Problem,missing_bib,Bibliography file missing: the citation at the end is undefined and the reference list is empty.
+373C17CA,Average,Problem,missing_bib,"Bibliography file missing, so the references section drawn from an external file does not appear."
+54FF233A,Average,Problem,missing_bib,"Bibliography file missing, so the thesis has no bibliography."
+6F31A22B,Average,Problem,missing_bib,Bibliography file missing: citations undefined and references section empty.
+7C1CE4D3,Average,Problem,missing_bib,Bibliography file missing: the conference paper has no bibliography as asked.
+7D791046,Average,Problem,missing_bib,Bibliography file missing: the three-entry bibliography is empty.
+7DA62B51,Average,Problem,missing_bib,Bibliography file missing: the formatted bibliography is empty.
+9F9EFC83,Average,Problem,missing_bib,Bibliography file missing: citations for each figure are undefined and the bibliography is empty.
+B38D0A80,Average,Problem,missing_bib,Bibliography file missing: the requested citation and bibliography do not appear.
+BC6BCE13,Average,Problem,missing_bib,Bibliography file missing: in-text and footnote citations are undefined and the bibliography is empty.
+C383DFDC,Average,Problem,missing_bib,Some citations are undefined (the 5pt overfull box is minor).
+E9555497,Average,Problem,missing_bib,Bibliography file missing: the requested bibliography with citations is empty.
+EB8576DF,Average,Problem,missing_bib,Bibliography file missing: the three-entry bibliography at the end is empty.
+F8DE39CC,Average,Problem,missing_bib,Bibliography file missing: citations undefined and reference list empty.
+EDCF9E23,Hard,Problem,missing_bib,"Bibliography file missing (empty reference list), plus a 7pt overfull box."
+6E6C402F,Simple,Problem,overflow,Overfull box of 84pt: content runs far past the margin.
+8E7ACF39,Simple,Problem,overflow,Overfull box of 21pt: the coloured box visibly runs past the margin.
+F6881A71,Simple,Problem,overflow,Overfull box of 16pt pushes the paragraph past the margin.
+087D6CA3,Average,Problem,overflow,Two overfull boxes up to 15pt: parts of the layout run past the text width.
+DC4C4024,Average,Problem,overflow,Overfull box of 87pt badly breaks the timeline layout.
+45F720F4,Hard,Problem,overflow,Five overfull boxes up to 78pt: the table runs far past the margin.
+642CDF1D,Hard,Problem,overflow,Five overfull boxes up to 46pt: the multi-page table runs far past the text width.
+7981DE93,Hard,Problem,overflow,Overfull box of 10pt: the three-column layout overflows the text area.

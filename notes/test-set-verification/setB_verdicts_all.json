@@ -1,0 +1,1227 @@
+{
+"D40062A2": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "The last slide holds bullet points such as 'Summarize key points' instead of the concluding statement the instruction asks for."
+},
+"562D5DF9": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Meets every requirement: 2in left margin, \\justifying and a flushright block."
+},
+"3CF7D114": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Bibliography file missing: citations undefined and the reference list is empty, although the task asks for numbered citations of several references."
+},
+"8C7BBF38": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "chapter1.tex and chapter3.tex are missing, so the selected chapters do not appear in the output."
+},
+"AF927455": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Page background is light gray as asked."
+},
+"B4126CC8": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "First paragraph left-aligned, second centered, third right-aligned."
+},
+"480E8033": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Footer shows the page number centered."
+},
+"6EC66C17": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Numbered list with bold, italic and regular items plus an unnumbered list."
+},
+"B917C485": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Section numbers start at 5 and increase by 2 (5, 7, 9, 11)."
+},
+"6D0F84F4": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Left-aligned and right-aligned text, each with a heading."
+},
+"6FA11145": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Varying horizontal space between words with \\hspace of 1 cm and 2 cm."
+},
+"9630B04F": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "One ragged-right block and one ragged-left block with the requested commands."
+},
+"50EED61E": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Main section and an appendix containing a numbered list."
+},
+"D519C30C": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Title, author and date centered."
+},
+"9C26A4E8": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Three data rows, two columns, alternating row colors."
+},
+"304FB0BF": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "The first equation sits in a subsection instead of directly in the section as the instruction asks."
+},
+"12EE36C2": {
+"class": "Average",
+"verdict": "Unsure",
+"reason": "The instruction itself is ambiguous: 'rows not spaced evenly' and 'end abruptly' have no measurable meaning."
+},
+"60326D16": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Table of mathematical symbols with bold header, caption and label."
+},
+"563DB24B": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Custom title page, abstract, table of contents, list of figures, tables with different alignments and nested figures are all present."
+},
+"6FF28B86": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Bold centered title, regular centered author and date, table of contents, section and subsection."
+},
+"5F5DADB7": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Aligned equations, table with bold header and set font size, rotated figure, and a referenced multi-line equation."
+},
+"0E6BAFBF": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Title page, sections, subsections, mathematics, footnote and appendix are all present."
+},
+"6F31A22B": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing: citations undefined and references section empty."
+},
+"F5B2B50B": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Header row plus two data rows is a reasonable reading of a two-row table."
+},
+"EC82DFA2": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Labelled multi-line equation, title, section with subsection and three bibliography entries."
+},
+"7981DE93": {
+"class": "Hard",
+"verdict": "Problem",
+"reason": "Overfull box of 10pt: the three-column layout overflows the text area."
+},
+"71DF7898": {
+"class": "Hard",
+"verdict": "Problem",
+"reason": "Images are placed in floating figure environments, so they can move away from their second-level items."
+},
+"7BA509C9": {
+"class": "Hard",
+"verdict": "OK",
+"reason": "Cells alternate format A (bold) and B (italic), and the appendix gives a GitHub URL."
+},
+"B3AD614A": {
+"class": "Hard",
+"verdict": "Problem",
+"reason": "157 overfull boxes up to 13pt, and it draws horizontal lines that the task forbids."
+},
+"936BFF43": {
+"class": "Hard",
+"verdict": "Problem",
+"reason": "The whole title of each entry is italicised instead of only the keywords."
+},
+"5FCC88A3": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Bibliography file missing, so the bibliography the task asks for at the end is empty."
+},
+"6E6C402F": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Overfull box of 84pt: content runs far past the margin."
+},
+"7C64AD1A": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Bibliography file missing: citation undefined and reference list empty (the 5pt overfull box is minor)."
+},
+"7EEDF76A": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Thesis-style document has no reference list because the bibliography file is missing."
+},
+"8E7ACF39": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Overfull box of 21pt: the coloured box visibly runs past the margin."
+},
+"9040B90E": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Bibliography file missing: the citation in the paragraph is undefined and the reference list is empty."
+},
+"92B6A240": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "No header setup at all: the book class default reverses the request (chapter on even pages, section on odd pages) and places it on the outer side instead of left-aligned."
+},
+"95EB0346": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Bibliography file missing: the book citation is undefined and the bibliography is empty."
+},
+"A5724E58": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Heuristic flag only; the reference sets the page counter to 1 when the second part begins, as asked."
+},
+"B11C4895": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Heuristic flag only; the sides are labelled with \\node, which meets the task."
+},
+"B6BD7375": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Bibliography file missing: the superscript citation is undefined and the bibliography is empty."
+},
+"ED45FBF4": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "No custom header, and the font size is 12pt (larger than the default) instead of small as asked."
+},
+"F6881A71": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Overfull box of 16pt pushes the paragraph past the margin."
+},
+"F6DF87A1": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Bibliography file missing, so the citation in the text is undefined."
+},
+"FCF63C1A": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "No header setup at all, so odd pages do not show a centered title and even pages do not show the page number in the header."
+},
+"07163C33": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing: every citation variant is undefined and the two-column bibliography is empty."
+},
+"087D6CA3": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Two overfull boxes up to 15pt: parts of the layout run past the text width."
+},
+"08CCEC51": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "t.ind is missing: the index, the core of the task, is never built into the PDF."
+},
+"0B08F108": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing, so the requested five-entry bibliography is empty."
+},
+"14C52F4C": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing: citations and bibliography at the end are empty."
+},
+"29E85F2A": {
+"class": "Average",
+"verdict": "OK",
+"reason": "The task asks for a list of references at the end; the reference writes it by hand as a list, which is acceptable without \\cite."
+},
+"2EA676F7": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing: citations in each section are undefined and the bibliography is empty."
+},
+"32F7A8FD": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing: the citation at the end is undefined and the reference list is empty."
+},
+"373C17CA": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing, so the references section drawn from an external file does not appear."
+},
+"502EADF8": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "t.ind is missing: the index required by the task is never built into the PDF."
+},
+"54FF233A": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing, so the thesis has no bibliography."
+},
+"63573A30": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Overfull box of only 6pt on a complex landscape table; barely visible."
+},
+"65B7D0A2": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "t.gls is missing: the requested glossary is never built into the PDF."
+},
+"7C1CE4D3": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing: the conference paper has no bibliography as asked."
+},
+"7D791046": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing: the three-entry bibliography is empty."
+},
+"7DA62B51": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing: the formatted bibliography is empty."
+},
+"9F9EFC83": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing: citations for each figure are undefined and the bibliography is empty."
+},
+"AFA632BB": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Heuristic flag only; the footer row of the table is the italic Total row, as asked."
+},
+"B38D0A80": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing: the requested citation and bibliography do not appear."
+},
+"B81C7A6E": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Overfull box of only 5pt; the shift is very small and visually acceptable."
+},
+"BC6BCE13": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing: in-text and footnote citations are undefined and the bibliography is empty."
+},
+"C383DFDC": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Some citations are undefined (the 5pt overfull box is minor)."
+},
+"DC4C4024": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Overfull box of 87pt badly breaks the timeline layout."
+},
+"E9555497": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing: the requested bibliography with citations is empty."
+},
+"EB8576DF": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing: the three-entry bibliography at the end is empty."
+},
+"F8DE39CC": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Bibliography file missing: citations undefined and reference list empty."
+},
+"45F720F4": {
+"class": "Hard",
+"verdict": "Problem",
+"reason": "Five overfull boxes up to 78pt: the table runs far past the margin."
+},
+"642CDF1D": {
+"class": "Hard",
+"verdict": "Problem",
+"reason": "Five overfull boxes up to 46pt: the multi-page table runs far past the text width."
+},
+"EDCF9E23": {
+"class": "Hard",
+"verdict": "Problem",
+"reason": "Bibliography file missing (empty reference list), plus a 7pt overfull box."
+},
+"02BE9B93": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Memuat judul, penulis, tanggal, section, subsection, dan paragraf sesuai permintaan instruksi."
+},
+"02E25487": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan persamaan matematika berisi pecahan, akar kuadrat, dan integral pada baris tersendiri."
+},
+"036535D2": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Memuat beberapa sitasi yang dipisahkan koma dalam satu kalimat beserta daftar pustakanya."
+},
+"04BDDF5C": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menggunakan \\textsc untuk judul paragraf dan teks biasa untuk bagian berikutnya."
+},
+"05DF6863": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyembunyikan entri gambar dari daftar gambar menggunakan \\renewcommand{\\l@figure}[2]{} sambil tetap menampilkan gambar di teks."
+},
+"0917F669": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Mencantumkan judul dan dua penulis beserta peran masing-masing di dalam tanda kurung."
+},
+"09D6432E": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Memformat judul menjadi tebal dan miring, nama penulis sans-serif, serta tanggal bergaris bawah."
+},
+"0A9CC44A": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat daftar bernomor yang angkanya disembunyikan menggunakan opsi label={} dari paket enumitem."
+},
+"0D9EC8E1": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Memiliki halaman judul dengan posisi rata tengah yang diikuti oleh daftar isi."
+},
+"0F5D22D9": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Hasil kompilasi menghasilkan 0 halaman karena tidak ada teks isi dokumen, serta pengaturan \\hyphenpenalty=50 tidak mencegah pemenggalan kata berlebih."
+},
+"1161AADF": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyusun section yang diikuti subsection berisi daftar poin berbutir."
+},
+"11A19BF3": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menggunakan tata letak article dengan judul, penulis, dan satu section berisi daftar bernomor."
+},
+"1C5E1D94": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyertakan tabel berlabel yang dirujuk kembali pada bagian kesimpulan."
+},
+"1DA1F645": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan satu blok teks rata tengah dan satu blok teks rata kiri-kanan."
+},
+"206BCFE9": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Posisi header terbalik pada class book karena \\leftmark menampilkan judul chapter pada halaman ganjil dan \\rightmark menampilkan judul section pada halaman genap."
+},
+"206FC7E4": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan ekspresi matematika berukuran lebih besar menggunakan \\mathlarger yang didahului teks biasa."
+},
+"222B5EAC": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyertakan bagian bibliografi dan sitasi di dalam teks dengan informasi penulis, judul, dan tahun."
+},
+"249F1D97": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Perintah \\usepackage[margin=1in]{geometry} mengatur total margin menjadi 1 inci, bukan menambahkan panjang 1 inci ke margin yang sudah ada."
+},
+"27266646": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Rumus matematika tidak valid secara sintaksis karena simbol \\neg D langsung menempel pada C tanpa operator penghubung."
+},
+"2F0E26AB": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Instruksi meminta minimal dua section yang memiliki subsection, tetapi kode hanya memiliki chapter dan section tanpa subsection sama sekali."
+},
+"3091D7CA": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyertakan lampiran (\\appendix) yang berisi section dan gambar di dalamnya."
+},
+"3105BAAA": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Memuat tiga tingkat judul (section, subsection, subsubsection) dengan kalimat di bawah masing-masing judul."
+},
+"33C33F96": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan daftar isi dan mengecualikan section ketiga dan keempat menggunakan macro \\tocless."
+},
+"38C660F3": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat target tautan (\\hypertarget) dan referensi tautan yang dapat diklik (\\hyperlink)."
+},
+"39C12062": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menggunakan lingkungan flushleft dan flushright untuk masing-masing blok teks."
+},
+"3C101A15": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat halaman judul berwarna latar biru muda (LightBlue) dengan judul, penulis, dan tanggal."
+},
+"3DB79E9D": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan halaman judul dengan format judul, penulis, dan tanggal rata tengah."
+},
+"3FD454FD": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Mencantumkan judul, satu penulis dengan keterangan peran di bawahnya, dan tanggal."
+},
+"40F1D234": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Perataan diterapkan per kolom yaitu kolom kiri rata kiri dan kolom kanan rata tengah, bukan baris pertama rata kiri dan baris kedua rata tengah."
+},
+"410C6B4C": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Opsi twoside tidak diaktifkan pada class article sehingga header halaman genap tidak muncul, dan nomor halaman diletakkan di tengah (CE) alih-alih rata kanan."
+},
+"463547F6": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Mendefinisikan warna RGB kustom dan menerapkannya pada potongan teks."
+},
+"4B2FADD0": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat daftar tidak bernomor berisi tiga butir dengan variasi teks tebal, miring, dan monospace."
+},
+"4B8F02E3": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyertakan bagian lampiran yang berisi daftar referensi."
+},
+"4DF32BF0": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membatasi lebar paragraf menggunakan perintah \\parbox dengan lebar tetap."
+},
+"58167249": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menerapkan perintah \\sloppy dan \\fussy untuk mengatur pemutusan baris teks."
+},
+"58523B83": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat dokumen article dengan daftar isi dan beberapa section yang memiliki subsection."
+},
+"5DA4C19F": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menggunakan beamer dengan slide pertama berisi judul serta subjudul dan slide kedua berisi daftar poin."
+},
+"5E665BC3": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menggunakan class book dengan halaman judul serta beberapa chapter yang berisi section dan subsection."
+},
+"644BADBB": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Mencantumkan judul dan dua penulis dengan keterangan kontributor utama dan kedua."
+},
+"6586688A": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat tabel berlabel dan merujuknya secara silang di dalam teks."
+},
+"669E061D": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan persamaan integral dengan akar kuadrat dari variabel berpangkat tiga."
+},
+"66DBC63D": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyertakan section, tabel ber-caption, dan gambar yang keduanya dirujuk secara terpisah."
+},
+"67A33C20": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat dokumen satu kolom sederhana yang berisi daftar poin."
+},
+"68EB97F6": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Mengatur jarak antarbaris paragraf sebesar 1,5 menggunakan \\setstretch{1.5}."
+},
+"6AAA4767": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menghasilkan dokumen multi-halaman dengan nomor halaman dan pemisahan section menggunakan \\clearpage."
+},
+"6AC846AC": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menempatkan lampiran setelah konten utama yang berisi subsection dengan tabel."
+},
+"6C6EB32C": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan judul section rata kiri dan isi section rata kanan menggunakan \\raggedleft."
+},
+"72BF5E73": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Sitasi di dalam kalimat ditulis secara manual sebagai teks biasa John Smith (2024) tanpa menggunakan perintah \\cite."
+},
+"7380BABF": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Memposisikan judul dan isi teks tepat di tengah halaman secara horizontal maupun vertikal."
+},
+"73CB0AC7": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan judul dan tiga penulis dalam satu baris dipisahkan koma dengan afiliasi di bawahnya."
+},
+"73F383F8": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyajikan daftar poin dalam dua variasi yaitu daftar berbutir dan daftar bernomor."
+},
+"751BE7E9": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyusun dokumen dalam tiga bagian yaitu halaman judul, section berisi tabel, dan section berisi daftar poin."
+},
+"75257FE7": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menggunakan paket natbib dengan gaya apalike serta daftar pustaka yang mencakup buku dan artikel jurnal."
+},
+"780EF3B3": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan teks di dalam kotak berbingkai sederhana menggunakan lingkungan framed."
+},
+"78AFEEEA": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menggunakan class book dengan header halaman ganjil berisi judul chapter rata kiri dan halaman genap berisi judul section rata kanan."
+},
+"7BDB07F9": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Mendefinisikan lingkungan kustom berbasis listings dengan pengaturan ukuran font dan penomoran baris."
+},
+"7C48EB70": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat tabel dengan warna baris selang-seling putih dan abu-abu muda beserta caption."
+},
+"82B047A4": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan tiga paragraf dengan ukuran huruf normal, besar (\\large), dan kecil (\\small)."
+},
+"841CDC0C": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyertakan dua tabel dan merujuk keduanya di dalam teks menggunakan label masing-masing."
+},
+"87D885E2": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menggunakan class book dengan header halaman ganjil berisi nomor serta judul chapter dan halaman genap berisi nomor halaman."
+},
+"882FCC09": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan paragraf rata kiri-kanan yang diikuti teks dengan pengaturan manual \\hyphenpenalty=1000."
+},
+"8B41B403": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Counter kustom diatur mulai dari 10 tetapi langsung ditambah 3 sebelum tabel pertama sehingga tabel pertama bernomor 13, bukan 10."
+},
+"8B5CC755": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat dua section dengan teks rata tengah berukuran besar pada section pertama dan teks normal rata kiri pada section kedua."
+},
+"8D80646A": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyisipkan kutipan rata tengah di tengah paragraf serta menggunakan teks tebal untuk penekanan."
+},
+"8D924DD5": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Afiliasi penulis diletakkan di bagian isi dokumen setelah \\maketitle, bukan sebagai bagian dari blok informasi di bawah judul."
+},
+"900C0BFF": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan rumus matematika yang menggabungkan simbol tak hingga, pertidaksamaan, dan nilai mutlak."
+},
+"92AE7A12": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menggunakan tata letak report yang diawali halaman judul, abstrak, dan beberapa section."
+},
+"937FEDC4": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat persamaan dengan limit mendekati tak hingga dan simbol kesebandingan."
+},
+"93E8C51F": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Mengubah jenis huruf dokumen menjadi serif (times) dan menyesuaikan ukuran huruf pada section tertentu."
+},
+"95B1C180": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyisipkan pemisah antarparagraf dan mengatur jarak spasi baris menjadi 1,5 menggunakan \\onehalfspacing."
+},
+"964973D3": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyertakan lampiran yang memiliki section, gambar, dan tabel yang diposisikan di tengah."
+},
+"96FC5720": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat garis horizontal selebar area teks menggunakan \\rule{\\textwidth}{0.4pt}."
+},
+"99235149": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyertakan gambar dengan caption dan label yang dirujuk di dalam teks."
+},
+"99A4C120": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Mencantumkan judul dan empat penulis dengan superskrip yang menjelaskan kontribusi masing-masing."
+},
+"A080FEA9": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan satu bagian teks di dalam minipage berlebar tetap dan bagian lainnya di luar minipage."
+},
+"A1C48159": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Mengatur jarak padding horizontal antarsel pada tabel tiga kolom menggunakan \\setlength{\\tabcolsep}{15pt}."
+},
+"A4ECEE25": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat persamaan yang memuat fungsi logaritma natural dan eksponensial dengan simbol perkalian di antaranya."
+},
+"A5734206": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyembunyikan nomor section sambil tetap menampilkan judul section menggunakan \\section*."
+},
+"A6C221BD": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan rumus penjumlahan dengan suku berbentuk pecahan berpangkat."
+},
+"A8805A48": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat tabel dengan baris pertama menggabungkan dua kolom dan baris terakhir menggabungkan dua baris pada kolom pertama."
+},
+"A9B6DB49": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyembunyikan gambar dengan mengosongkan definisi \\includegraphics sambil mempertahankan tampilan caption."
+},
+"AD3376D2": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menempatkan teks rata tengah di dalam kotak berbingkai dengan lebar tetap menggunakan \\framebox."
+},
+"AD62CEE7": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyembunyikan nomor halaman pada halaman pertama dan menampilkannya pada halaman-halaman berikutnya."
+},
+"B3ED033C": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membagi tata letak menjadi dua kolom sejajar menggunakan lingkungan multicols."
+},
+"B4F9089B": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Perintah \\familydefault mengubah seluruh dokumen menjadi sans-serif bukan hanya pada judul, dan pergantian ke font monospaced dilakukan di tengah paragraf."
+},
+"B82DC40B": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat paragraf yang memadukan teks biasa, garis bawah, cetak tebal, dan cetak miring."
+},
+"B88E9D75": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyertakan halaman judul tanpa menampilkan tanggal publikasi menggunakan \\date{}."
+},
+"B93995DB": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat referensi silang untuk beberapa section dan gambar di dalam teks."
+},
+"BA574527": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan persamaan integral yang memuat fungsi sinus dan pecahan."
+},
+"BD0AE14C": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyertakan satu gambar dan merujuknya beberapa kali di dalam dokumen melalui labelnya."
+},
+"C6167AFD": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan teks miring (\\textit) dan teks condong (\\textsl) dalam satu kalimat."
+},
+"C62B6C15": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Mengatur ukuran huruf besar (\\Huge) dan faktor jarak baris 1,5 menggunakan \\baselinestretch."
+},
+"CA87F140": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan persamaan matematika yang diikuti tabel 2x2 rata tengah."
+},
+"CC2B1065": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyisipkan gambar sebaris di dalam paragraf serta daftar berbutir dengan teks biasa dan teks tebal."
+},
+"CD3118ED": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat lampiran dengan dua section yang masing-masing menjelaskan konsep berbeda."
+},
+"CF6D204F": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyertakan daftar isi dan dua section yang masing-masing memiliki satu subsection."
+},
+"CFE82106": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Paket indentfirst membuat paragraf pertama di seluruh section menjorok ke dalam sehingga semua section terindentasi, bukan sebagian saja."
+},
+"D031D93F": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyembunyikan sebagian teks menggunakan warna huruf putih di atas latar putih."
+},
+"D1900495": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyisipkan jarak vertikal besar (\\vspace*{5cm}) antara judul dan isi teks."
+},
+"D4D2C0DA": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Opsi twoside tidak diaktifkan pada class article sehingga pengaturan nomor halaman rata kanan pada halaman genap ([RE]) diabaikan."
+},
+"D4FD51C3": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menyertakan tabel dan gambar serta merujuk keduanya secara silang di dalam teks."
+},
+"D6421A49": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Mencantumkan judul, penulis, tanggal, serta keterangan afiliasi di bawah bagian judul."
+},
+"D645CB20": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menggunakan class book dengan header halaman ganjil menampilkan nomor chapter dan halaman genap menampilkan nomor section."
+},
+"DC6D5CDE": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menggunakan class book dengan header halaman ganjil menampilkan judul section dan halaman genap menampilkan judul chapter."
+},
+"DFE25E18": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat daftar berbutir bersarang dengan dua sub-item pada butir pertama dan satu sub-item pada butir kedua."
+},
+"E3D810C8": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menempatkan dua paragraf berdampingan dalam dua kolom berlebar sama menggunakan multicols."
+},
+"E50160C5": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Membuat laporan dua kolom dengan judul, penulis, tanggal, serta dua section beserta subsection."
+},
+"EC6A5265": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menempatkan teks di dalam kotak berbingkai dengan warna garis dan latar belakang kustom melalui mdframed."
+},
+"ED216FB8": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Mencantumkan judul, dua penulis, tanggal, serta catatan penulis korespondensi di bawah judul."
+},
+"F3C34CC9": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Teks hanya ditempatkan secara horizontal di tengah halaman, bukan berupa susunan baris teks vertikal seperti yang diminta instruksi."
+},
+"F7B756C4": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menggunakan penomoran halaman angka Romawi pada bagian awal dan angka Arab pada bagian utama dokumen."
+},
+"F81DA5AF": {
+"class": "Simple",
+"verdict": "OK",
+"reason": "Menampilkan beberapa paragraf secara bergantian dengan perataan kiri dan perataan tengah."
+},
+"F9974706": {
+"class": "Simple",
+"verdict": "Problem",
+"reason": "Perintah \\frontmatter, \\mainmatter, dan \\fancyfoot diletakkan di preamble sebelum \\begin{document} sehingga aturan spasi nomor halaman menimpa kedua bagian."
+},
+"008DE9B9": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Membuat header kustom berisi judul dan nomor halaman, footer berisi tanggal dan nomor halaman, serta section dan subsection."
+},
+"0950BE94": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Instruksi meminta tata letak khusus yang mencakup elemen sidebar, tetapi tidak ada sidebar sama sekali di dalam kode."
+},
+"0F064A6B": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Glossary built by hand without \\printglossaries, so \\glslink targets are dead; title page merged with the body; bibliography shows two stacked headings."
+},
+"12D711B4": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Membuat daftar bersarang kompleks dengan butir, sub-item bernomor, dan rumus matematika di dalamnya."
+},
+"12F18D3F": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyusun tata letak laporan teknis dengan halaman judul, daftar isi, header/footer, section, tabel, dan gambar."
+},
+"156DC92E": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Membuat dua section dengan section pertama berisi persamaan sejajar serta gambar dan section kedua berisi tabel yang merujuk gambar tersebut."
+},
+"1C535930": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyertakan halaman judul, abstrak, dua section berisi paragraf dan daftar poin, gambar berlabel yang dirujuk, serta bibliografi."
+},
+"2767DA5A": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menampilkan judul rata tengah, persamaan sejajar, gambar rata tengah, teks rata kanan, tabel rata tengah, dan kutipan rata tengah."
+},
+"2B4C13F0": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyertakan judul, abstrak, daftar isi, persamaan berisi pecahan serta sumasi dan integral, tabel 2x3, dan bibliografi."
+},
+"36D10FB1": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Menyematkan komponen multimedia menggunakan paket usang media9 dengan file Flash eksternal APlayer.swf yang tidak tersedia."
+},
+"37C1D9C7": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Instruksi meminta halaman judul terpisah, tetapi kode menggunakan \\maketitle pada class article tanpa jeda halaman sehingga judul menyatu dengan isi di halaman pertama."
+},
+"38CCF5D6": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Membuat halaman judul, daftar isi bertautan, judul section rata kiri, dan judul subsection rata kanan."
+},
+"3F774A10": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyusun dokumen dua kolom dengan tabel melebar dua kolom (table*), sel gabungan, dan warna latar belakang."
+},
+"3FB80FF8": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Membuat tabel rata tengah bercaption dan berlabel dengan baris header cetak tebal serta baris footer cetak miring."
+},
+"3FB89A3A": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Sitasi \\cite{latexcompanion} diletakkan di bagian paling akhir setelah blok bibliografi selesai, bukan di dalam teks utama sebelum bibliografi."
+},
+"42F0D28C": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Instruksi meminta sitasi sumber dalam berbagai format, tetapi tidak ada satu pun perintah sitasi di dalam teks dokumen."
+},
+"468922C7": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Menampilkan perintah \\listoffigures di awal dokumen padahal tidak ada gambar sama sekali di dalam kode sehingga daftar gambar kosong."
+},
+"47FF305F": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Membuat figure dengan dua subfigure berupa grafik pgfplots berlabel sumbu dan gambar bercaption."
+},
+"4BA73970": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyusun beberapa gambar sejajar dalam satu baris dengan caption dan label pada halaman baru."
+},
+"56FEE204": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Membuat tabel berlabel yang memuat data teks, angka, serta ekspresi sumasi, integral, dan perkalian."
+},
+"57EB1FA1": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Lingkungan figure hanya berisi caption kosong tanpa perintah \\includegraphics atau konten gambar apa pun."
+},
+"5DAB2B87": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyusun daftar isi bertautan, halaman judul, section dengan subsection, serta bibliografi berisi tiga entri."
+},
+"62A1D3D1": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Instruksi meminta matriks besar dengan baris dan kolom yang bernomor, tetapi kode hanya menggunakan bmatrix standar tanpa penomoran baris atau kolom."
+},
+"6B194D41": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyertakan judul, abstrak, persamaan pecahan dan sumasi, tabel data sederhana, serta bibliografi dengan dua referensi."
+},
+"6BFC4E2F": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Membuat lampiran matematika berisi rumus integral lipat, operasi matriks, dan distribusi statistik yang bernomor untuk referensi silang."
+},
+"76E0F015": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyertakan peta dokumen dengan tautan internal yang dapat diklik serta judul dokumen di sisi kanan atas setiap halaman."
+},
+"78C3D48A": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menampilkan persamaan sejajar menggunakan align dan align*, gambar rata tengah, serta daftar berbutir rata kiri di akhir dokumen."
+},
+"7CD09A11": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menampilkan persamaan sumasi berlabel dan rata tengah pada halaman baru."
+},
+"819A688C": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menampilkan persamaan multi-baris berlabel dan rata tengah pada halaman baru."
+},
+"8AB35776": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyertakan persamaan kompleks multi-baris bernomor, halaman judul, section dengan subsection, dan bibliografi tiga entri."
+},
+"8C0C8BD0": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Membuat tabel kompleks dengan sel multirow dan multicolumn, halaman judul, section dengan subsection, serta bibliografi tiga entri."
+},
+"919C76AE": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menampilkan persamaan multi-baris berlabel di tengah halaman beserta tautan URL menggunakan \\href."
+},
+"9320BE29": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Membuat tabel multi-kolom dengan header tebal, perataan kolom yang sesuai tipe data, caption, dan label."
+},
+"98112DE1": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyertakan judul, abstrak, tabel perbandingan empat baris, daftar bernomor penjelasan metode dengan sitasi, dan bibliografi."
+},
+"9B08936B": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Instruksi meminta satu gambar dengan dua gaya caption berbeda, tetapi kode malah membuat satu tabel dan satu gambar secara terpisah."
+},
+"9D4515F8": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menampilkan tabel berisi persamaan matematika sejajar dengan caption dan label pada halaman baru."
+},
+"9F434EC8": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Perintah \\includegraphics di dalam lingkungan figure dikomentari sehingga gambar tidak tampil dan hanya menyisakan caption."
+},
+"A3F189BD": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Membuat halaman judul, daftar isi, dan beberapa section yang masing-masing dilengkapi diagram TikZ."
+},
+"A936CF6D": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyertakan judul, abstrak, tabel 2x2, section berisi persamaan kuadrat, dan daftar referensi."
+},
+"B023640A": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyusun halaman judul, daftar isi bertautan, section, subsection, subsubsection, dan bibliografi tiga entri."
+},
+"BF050D3E": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menampilkan gambar rata tengah berlabel serta gambar kedua yang diputar 90 derajat beserta penjelasannya."
+},
+"C4034915": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyertakan judul, penulis, tanggal, daftar isi, tiga section masing-masing dengan tiga persamaan, dan longtable berwarna selang-seling."
+},
+"C7435F67": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menampilkan gambar dan tabel pada halaman yang sama dengan jarak pemisah vertikal di antaranya."
+},
+"D674F92D": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyusun halaman judul kustom, abstrak, daftar isi, daftar tabel, beberapa section/subsection, persamaan, dan bibliografi."
+},
+"DBEA1828": {
+"class": "Average",
+"verdict": "Problem",
+"reason": "Instruksi meminta halaman judul terpisah, tetapi menggunakan \\maketitle pada class article tanpa jeda halaman sehingga seluruh konten menyatu dalam 1 halaman."
+},
+"F20DD6B2": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Membuat tabel berukuran 10 baris dan 10 kolom selebar halaman dengan pembungkusan teks otomatis menggunakan tabularx."
+},
+"F912A64E": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menampilkan gambar rata tengah dengan ukuran lebar dan tinggi tertentu, caption, dan label pada halaman baru."
+},
+"FE9FC955": {
+"class": "Average",
+"verdict": "OK",
+"reason": "Menyertakan judul rata tengah, dua persamaan sejajar berdampingan, gambar rata tengah, teks rata kanan, dan tabel rata tengah."
+},
+"456018F8": {
+"class": "Hard",
+"verdict": "OK",
+"reason": "Menggunakan mode potret, opsi twoside dengan header Restricted/Confidential pada halaman genap/ganjil, footer nomor halaman kiri/kanan bergantian, 4 halaman, dan gambar di lampiran."
+},
+"5670A521": {
+"class": "Hard",
+"verdict": "Problem",
+"reason": "Dokumen hanya 1 halaman sehingga tabel tidak multi-halaman, opsi twoside tidak diaktifkan, judul section tidak berganti gaya pada halaman ganjil/genap, dan baris kritis tidak diberi bingkai tebal."
+},
+"7BE56753": {
+"class": "Hard",
+"verdict": "OK",
+"reason": "Menyertakan judul besar rata tengah, daftar penulis kecil dengan afiliasi, abstrak dan daftar isi miring, serta tiga section dengan subsection berisi gambar rata tengah ber-caption miring di atasnya."
+},
+"7F3521B7": {
+"class": "Hard",
+"verdict": "Problem",
+"reason": "Instruction asks for automated functor composition, tensor calculations on diagram nodes and theorem environments that generate spectral sequences per proof step; the reference is static text and a plain tikz-cd diagram. Likely not achievable as written."
+},
+"B5AA97AC": {
+"class": "Hard",
+"verdict": "Problem",
+"reason": "Perintah \\rowstyle menaikkan counter pada setiap sel sehingga gaya huruf tebal dan miring bergantian per sel, bukan bergantian per baris seperti yang diminta."
+},
+"CA448641": {
+"class": "Hard",
+"verdict": "Problem",
+"reason": "Instruksi meminta bagian pembuktian matematis beserta diagram, tetapi kode hanya berisi teks dummy \\lipsum tanpa lingkungan proof maupun isi bukti."
+},
+"D4F4A8D8": {
+"class": "Hard",
+"verdict": "Problem",
+"reason": "Dokumen hanya 1 halaman sehingga perubahan koefisien kompleksitas pada footer menimpa satu sama lain, serta persamaan disusun menggunakan itemize dan layer ocgx2 alih-alih lingkungan persamaan."
+},
+"EB5256AD": {
+"class": "Hard",
+"verdict": "Problem",
+"reason": "Dokumen hanya 1 halaman sehingga tabel tidak multi-halaman, opsi twoside tidak diaktifkan, judul section tidak berganti gaya pada halaman ganjil/genap, dan baris kritis tidak diberi bingkai tebal."
+},
+"F767B506": {
+"class": "Hard",
+"verdict": "Problem",
+"reason": "Bagian footer tabel hanya menjelaskan penggunaan referensi silang, bukan menjelaskan aturan pemformatan daftar tiga tingkat sebagaimana diminta instruksi."
+},
+"FEF4CC49": {
+"class": "Hard",
+"verdict": "OK",
+"reason": "Menggunakan ukuran kertas letter, opsi twoside dengan header Restricted/Confidential pada halaman ganjil/genap, footer nomor halaman kiri/kanan bergantian, 4 halaman, dan tabel di lampiran."
+}
+}

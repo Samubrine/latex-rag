@@ -87,6 +87,13 @@ def evaluate_checks(code, checks):
             passed = bool(re.search(r'\\?' + re.escape(chk["name"].lstrip('\\')), code))
         elif ctype == "literal_present":
             passed = (chk["text"] in code)
+        elif ctype == "cmd":
+            # v2: backslash required and no letter right after the name, so \section does not match \subsection
+            passed = bool(re.search(r'\\' + re.escape(chk["name"].lstrip('\\')) + r'(?![A-Za-z@])', code))
+        elif ctype == "regex":
+            passed = bool(re.search(chk["pattern"], code))
+        elif ctype == "any_of":
+            passed = any(evaluate_checks(code, [c])[0] for c in chk["checks"])
 
         if not passed:
             all_pass = False

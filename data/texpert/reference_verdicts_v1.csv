@@ -1,0 +1,246 @@
+texpert_id,class,verdict,category,reason
+02BE9B93,Simple,OK,,"Memuat judul, penulis, tanggal, section, subsection, dan paragraf sesuai permintaan instruksi."
+02E25487,Simple,OK,,"Menampilkan persamaan matematika berisi pecahan, akar kuadrat, dan integral pada baris tersendiri."
+036535D2,Simple,OK,,Memuat beberapa sitasi yang dipisahkan koma dalam satu kalimat beserta daftar pustakanya.
+04BDDF5C,Simple,OK,,Menggunakan \textsc untuk judul paragraf dan teks biasa untuk bagian berikutnya.
+05DF6863,Simple,OK,,Menyembunyikan entri gambar dari daftar gambar menggunakan \renewcommand{\l@figure}[2]{} sambil tetap menampilkan gambar di teks.
+0917F669,Simple,OK,,Mencantumkan judul dan dua penulis beserta peran masing-masing di dalam tanda kurung.
+09D6432E,Simple,OK,,"Memformat judul menjadi tebal dan miring, nama penulis sans-serif, serta tanggal bergaris bawah."
+0A9CC44A,Simple,OK,,Membuat daftar bernomor yang angkanya disembunyikan menggunakan opsi label={} dari paket enumitem.
+0D9EC8E1,Simple,OK,,Memiliki halaman judul dengan posisi rata tengah yang diikuti oleh daftar isi.
+0F5D22D9,Simple,Problem,instruction_not_met,"Hasil kompilasi menghasilkan 0 halaman karena tidak ada teks isi dokumen, serta pengaturan \hyphenpenalty=50 tidak mencegah pemenggalan kata berlebih."
+1161AADF,Simple,OK,,Menyusun section yang diikuti subsection berisi daftar poin berbutir.
+11A19BF3,Simple,OK,,"Menggunakan tata letak article dengan judul, penulis, dan satu section berisi daftar bernomor."
+1C5E1D94,Simple,OK,,Menyertakan tabel berlabel yang dirujuk kembali pada bagian kesimpulan.
+1DA1F645,Simple,OK,,Menampilkan satu blok teks rata tengah dan satu blok teks rata kiri-kanan.
+206BCFE9,Simple,Problem,instruction_not_met,Posisi header terbalik pada class book karena \leftmark menampilkan judul chapter pada halaman ganjil dan \rightmark menampilkan judul section pada halaman genap.
+206FC7E4,Simple,OK,,Menampilkan ekspresi matematika berukuran lebih besar menggunakan \mathlarger yang didahului teks biasa.
+222B5EAC,Simple,OK,,"Menyertakan bagian bibliografi dan sitasi di dalam teks dengan informasi penulis, judul, dan tahun."
+249F1D97,Simple,Problem,instruction_not_met,"Perintah \usepackage[margin=1in]{geometry} mengatur total margin menjadi 1 inci, bukan menambahkan panjang 1 inci ke margin yang sudah ada."
+27266646,Simple,Problem,instruction_not_met,Rumus matematika tidak valid secara sintaksis karena simbol \neg D langsung menempel pada C tanpa operator penghubung.
+2F0E26AB,Simple,Problem,instruction_not_met,"Instruksi meminta minimal dua section yang memiliki subsection, tetapi kode hanya memiliki chapter dan section tanpa subsection sama sekali."
+3091D7CA,Simple,OK,,Menyertakan lampiran (\appendix) yang berisi section dan gambar di dalamnya.
+3105BAAA,Simple,OK,,"Memuat tiga tingkat judul (section, subsection, subsubsection) dengan kalimat di bawah masing-masing judul."
+33C33F96,Simple,OK,,Menampilkan daftar isi dan mengecualikan section ketiga dan keempat menggunakan macro \tocless.
+38C660F3,Simple,OK,,Membuat target tautan (\hypertarget) dan referensi tautan yang dapat diklik (\hyperlink).
+39C12062,Simple,OK,,Menggunakan lingkungan flushleft dan flushright untuk masing-masing blok teks.
+3C101A15,Simple,OK,,"Membuat halaman judul berwarna latar biru muda (LightBlue) dengan judul, penulis, dan tanggal."
+3CF7D114,Simple,Problem,missing_bib,"Bibliography file missing: citations undefined and the reference list is empty, although the task asks for numbered citations of several references."
+3DB79E9D,Simple,OK,,"Menampilkan halaman judul dengan format judul, penulis, dan tanggal rata tengah."
+3FD454FD,Simple,OK,,"Mencantumkan judul, satu penulis dengan keterangan peran di bawahnya, dan tanggal."
+40F1D234,Simple,Problem,instruction_not_met,"Perataan diterapkan per kolom yaitu kolom kiri rata kiri dan kolom kanan rata tengah, bukan baris pertama rata kiri dan baris kedua rata tengah."
+410C6B4C,Simple,Problem,instruction_not_met,"Opsi twoside tidak diaktifkan pada class article sehingga header halaman genap tidak muncul, dan nomor halaman diletakkan di tengah (CE) alih-alih rata kanan."
+463547F6,Simple,OK,,Mendefinisikan warna RGB kustom dan menerapkannya pada potongan teks.
+480E8033,Simple,OK,,Footer shows the page number centered.
+4B2FADD0,Simple,OK,,"Membuat daftar tidak bernomor berisi tiga butir dengan variasi teks tebal, miring, dan monospace."
+4B8F02E3,Simple,OK,,Menyertakan bagian lampiran yang berisi daftar referensi.
+4DF32BF0,Simple,OK,,Membatasi lebar paragraf menggunakan perintah \parbox dengan lebar tetap.
+50EED61E,Simple,OK,,Main section and an appendix containing a numbered list.
+562D5DF9,Simple,OK,,"Meets every requirement: 2in left margin, \justifying and a flushright block."
+58167249,Simple,OK,,Menerapkan perintah \sloppy dan \fussy untuk mengatur pemutusan baris teks.
+58523B83,Simple,OK,,Membuat dokumen article dengan daftar isi dan beberapa section yang memiliki subsection.
+5DA4C19F,Simple,OK,,Menggunakan beamer dengan slide pertama berisi judul serta subjudul dan slide kedua berisi daftar poin.
+5E665BC3,Simple,OK,,Menggunakan class book dengan halaman judul serta beberapa chapter yang berisi section dan subsection.
+5FCC88A3,Simple,Problem,missing_bib,"Bibliography file missing, so the bibliography the task asks for at the end is empty."
+644BADBB,Simple,OK,,Mencantumkan judul dan dua penulis dengan keterangan kontributor utama dan kedua.
+6586688A,Simple,OK,,Membuat tabel berlabel dan merujuknya secara silang di dalam teks.
+669E061D,Simple,OK,,Menampilkan persamaan integral dengan akar kuadrat dari variabel berpangkat tiga.
+66DBC63D,Simple,OK,,"Menyertakan section, tabel ber-caption, dan gambar yang keduanya dirujuk secara terpisah."
+67A33C20,Simple,OK,,Membuat dokumen satu kolom sederhana yang berisi daftar poin.
+68EB97F6,Simple,OK,,"Mengatur jarak antarbaris paragraf sebesar 1,5 menggunakan \setstretch{1.5}."
+6AAA4767,Simple,OK,,Menghasilkan dokumen multi-halaman dengan nomor halaman dan pemisahan section menggunakan \clearpage.
+6AC846AC,Simple,OK,,Menempatkan lampiran setelah konten utama yang berisi subsection dengan tabel.
+6C6EB32C,Simple,OK,,Menampilkan judul section rata kiri dan isi section rata kanan menggunakan \raggedleft.
+6D0F84F4,Simple,OK,,"Left-aligned and right-aligned text, each with a heading."
+6E6C402F,Simple,Problem,overflow,Overfull box of 84pt: content runs far past the margin.
+6EC66C17,Simple,OK,,"Numbered list with bold, italic and regular items plus an unnumbered list."
+6FA11145,Simple,OK,,Varying horizontal space between words with \hspace of 1 cm and 2 cm.
+72BF5E73,Simple,Problem,instruction_not_met,Sitasi di dalam kalimat ditulis secara manual sebagai teks biasa John Smith (2024) tanpa menggunakan perintah \cite.
+7380BABF,Simple,OK,,Memposisikan judul dan isi teks tepat di tengah halaman secara horizontal maupun vertikal.
+73CB0AC7,Simple,OK,,Menampilkan judul dan tiga penulis dalam satu baris dipisahkan koma dengan afiliasi di bawahnya.
+73F383F8,Simple,OK,,Menyajikan daftar poin dalam dua variasi yaitu daftar berbutir dan daftar bernomor.
+751BE7E9,Simple,OK,,"Menyusun dokumen dalam tiga bagian yaitu halaman judul, section berisi tabel, dan section berisi daftar poin."
+75257FE7,Simple,OK,,Menggunakan paket natbib dengan gaya apalike serta daftar pustaka yang mencakup buku dan artikel jurnal.
+780EF3B3,Simple,OK,,Menampilkan teks di dalam kotak berbingkai sederhana menggunakan lingkungan framed.
+78AFEEEA,Simple,OK,,Menggunakan class book dengan header halaman ganjil berisi judul chapter rata kiri dan halaman genap berisi judul section rata kanan.
+7BDB07F9,Simple,OK,,Mendefinisikan lingkungan kustom berbasis listings dengan pengaturan ukuran font dan penomoran baris.
+7C48EB70,Simple,OK,,Membuat tabel dengan warna baris selang-seling putih dan abu-abu muda beserta caption.
+7C64AD1A,Simple,Problem,missing_bib,Bibliography file missing: citation undefined and reference list empty (the 5pt overfull box is minor).
+7EEDF76A,Simple,Problem,missing_bib,Thesis-style document has no reference list because the bibliography file is missing.
+82B047A4,Simple,OK,,"Menampilkan tiga paragraf dengan ukuran huruf normal, besar (\large), dan kecil (\small)."
+841CDC0C,Simple,OK,,Menyertakan dua tabel dan merujuk keduanya di dalam teks menggunakan label masing-masing.
+87D885E2,Simple,OK,,Menggunakan class book dengan header halaman ganjil berisi nomor serta judul chapter dan halaman genap berisi nomor halaman.
+882FCC09,Simple,OK,,Menampilkan paragraf rata kiri-kanan yang diikuti teks dengan pengaturan manual \hyphenpenalty=1000.
+8B41B403,Simple,Problem,instruction_not_met,"Counter kustom diatur mulai dari 10 tetapi langsung ditambah 3 sebelum tabel pertama sehingga tabel pertama bernomor 13, bukan 10."
+8B5CC755,Simple,OK,,Membuat dua section dengan teks rata tengah berukuran besar pada section pertama dan teks normal rata kiri pada section kedua.
+8C7BBF38,Simple,Problem,missing_aux_file,"chapter1.tex and chapter3.tex are missing, so the selected chapters do not appear in the output."
+8D80646A,Simple,OK,,Menyisipkan kutipan rata tengah di tengah paragraf serta menggunakan teks tebal untuk penekanan.
+8D924DD5,Simple,Problem,instruction_not_met,"Afiliasi penulis diletakkan di bagian isi dokumen setelah \maketitle, bukan sebagai bagian dari blok informasi di bawah judul."
+8E7ACF39,Simple,Problem,overflow,Overfull box of 21pt: the coloured box visibly runs past the margin.
+900C0BFF,Simple,OK,,"Menampilkan rumus matematika yang menggabungkan simbol tak hingga, pertidaksamaan, dan nilai mutlak."
+9040B90E,Simple,Problem,missing_bib,Bibliography file missing: the citation in the paragraph is undefined and the reference list is empty.
+92AE7A12,Simple,OK,,"Menggunakan tata letak report yang diawali halaman judul, abstrak, dan beberapa section."
+92B6A240,Simple,Problem,instruction_not_met,"No header setup at all: the book class default reverses the request (chapter on even pages, section on odd pages) and places it on the outer side instead of left-aligned."
+937FEDC4,Simple,OK,,Membuat persamaan dengan limit mendekati tak hingga dan simbol kesebandingan.
+93E8C51F,Simple,OK,,Mengubah jenis huruf dokumen menjadi serif (times) dan menyesuaikan ukuran huruf pada section tertentu.
+95B1C180,Simple,OK,,"Menyisipkan pemisah antarparagraf dan mengatur jarak spasi baris menjadi 1,5 menggunakan \onehalfspacing."
+95EB0346,Simple,Problem,missing_bib,Bibliography file missing: the book citation is undefined and the bibliography is empty.
+9630B04F,Simple,OK,,One ragged-right block and one ragged-left block with the requested commands.
+964973D3,Simple,OK,,"Menyertakan lampiran yang memiliki section, gambar, dan tabel yang diposisikan di tengah."
+96FC5720,Simple,OK,,Membuat garis horizontal selebar area teks menggunakan \rule{\textwidth}{0.4pt}.
+99235149,Simple,OK,,Menyertakan gambar dengan caption dan label yang dirujuk di dalam teks.
+99A4C120,Simple,OK,,Mencantumkan judul dan empat penulis dengan superskrip yang menjelaskan kontribusi masing-masing.
+9C26A4E8,Simple,OK,,"Three data rows, two columns, alternating row colors."
+A080FEA9,Simple,OK,,Menampilkan satu bagian teks di dalam minipage berlebar tetap dan bagian lainnya di luar minipage.
+A1C48159,Simple,OK,,Mengatur jarak padding horizontal antarsel pada tabel tiga kolom menggunakan \setlength{\tabcolsep}{15pt}.
+A4ECEE25,Simple,OK,,Membuat persamaan yang memuat fungsi logaritma natural dan eksponensial dengan simbol perkalian di antaranya.
+A5724E58,Simple,OK,,"Heuristic flag only; the reference sets the page counter to 1 when the second part begins, as asked."
+A5734206,Simple,OK,,Menyembunyikan nomor section sambil tetap menampilkan judul section menggunakan \section*.
+A6C221BD,Simple,OK,,Menampilkan rumus penjumlahan dengan suku berbentuk pecahan berpangkat.
+A8805A48,Simple,OK,,Membuat tabel dengan baris pertama menggabungkan dua kolom dan baris terakhir menggabungkan dua baris pada kolom pertama.
+A9B6DB49,Simple,OK,,Menyembunyikan gambar dengan mengosongkan definisi \includegraphics sambil mempertahankan tampilan caption.
+AD3376D2,Simple,OK,,Menempatkan teks rata tengah di dalam kotak berbingkai dengan lebar tetap menggunakan \framebox.
+AD62CEE7,Simple,OK,,Menyembunyikan nomor halaman pada halaman pertama dan menampilkannya pada halaman-halaman berikutnya.
+AF927455,Simple,OK,,Page background is light gray as asked.
+B11C4895,Simple,OK,,"Heuristic flag only; the sides are labelled with \node, which meets the task."
+B3ED033C,Simple,OK,,Membagi tata letak menjadi dua kolom sejajar menggunakan lingkungan multicols.
+B4126CC8,Simple,OK,,"First paragraph left-aligned, second centered, third right-aligned."
+B4F9089B,Simple,Problem,instruction_not_met,"Perintah \familydefault mengubah seluruh dokumen menjadi sans-serif bukan hanya pada judul, dan pergantian ke font monospaced dilakukan di tengah paragraf."
+B6BD7375,Simple,Problem,missing_bib,Bibliography file missing: the superscript citation is undefined and the bibliography is empty.
+B82DC40B,Simple,OK,,"Membuat paragraf yang memadukan teks biasa, garis bawah, cetak tebal, dan cetak miring."
+B88E9D75,Simple,OK,,Menyertakan halaman judul tanpa menampilkan tanggal publikasi menggunakan \date{}.
+B917C485,Simple,OK,,"Section numbers start at 5 and increase by 2 (5, 7, 9, 11)."
+B93995DB,Simple,OK,,Membuat referensi silang untuk beberapa section dan gambar di dalam teks.
+BA574527,Simple,OK,,Menampilkan persamaan integral yang memuat fungsi sinus dan pecahan.
+BD0AE14C,Simple,OK,,Menyertakan satu gambar dan merujuknya beberapa kali di dalam dokumen melalui labelnya.
+C6167AFD,Simple,OK,,Menampilkan teks miring (\textit) dan teks condong (\textsl) dalam satu kalimat.
+C62B6C15,Simple,OK,,"Mengatur ukuran huruf besar (\Huge) dan faktor jarak baris 1,5 menggunakan \baselinestretch."
+CA87F140,Simple,OK,,Menampilkan persamaan matematika yang diikuti tabel 2x2 rata tengah.
+CC2B1065,Simple,OK,,Menyisipkan gambar sebaris di dalam paragraf serta daftar berbutir dengan teks biasa dan teks tebal.
+CD3118ED,Simple,OK,,Membuat lampiran dengan dua section yang masing-masing menjelaskan konsep berbeda.
+CF6D204F,Simple,OK,,Menyertakan daftar isi dan dua section yang masing-masing memiliki satu subsection.
+CFE82106,Simple,Problem,instruction_not_met,"Paket indentfirst membuat paragraf pertama di seluruh section menjorok ke dalam sehingga semua section terindentasi, bukan sebagian saja."
+D031D93F,Simple,OK,,Menyembunyikan sebagian teks menggunakan warna huruf putih di atas latar putih.
+D1900495,Simple,OK,,Menyisipkan jarak vertikal besar (\vspace*{5cm}) antara judul dan isi teks.
+D40062A2,Simple,Problem,instruction_not_met,The last slide holds bullet points such as 'Summarize key points' instead of the concluding statement the instruction asks for.
+D4D2C0DA,Simple,Problem,instruction_not_met,Opsi twoside tidak diaktifkan pada class article sehingga pengaturan nomor halaman rata kanan pada halaman genap ([RE]) diabaikan.
+D4FD51C3,Simple,OK,,Menyertakan tabel dan gambar serta merujuk keduanya secara silang di dalam teks.
+D519C30C,Simple,OK,,"Title, author and date centered."
+D6421A49,Simple,OK,,"Mencantumkan judul, penulis, tanggal, serta keterangan afiliasi di bawah bagian judul."
+D645CB20,Simple,OK,,Menggunakan class book dengan header halaman ganjil menampilkan nomor chapter dan halaman genap menampilkan nomor section.
+DC6D5CDE,Simple,OK,,Menggunakan class book dengan header halaman ganjil menampilkan judul section dan halaman genap menampilkan judul chapter.
+DFE25E18,Simple,OK,,Membuat daftar berbutir bersarang dengan dua sub-item pada butir pertama dan satu sub-item pada butir kedua.
+E3D810C8,Simple,OK,,Menempatkan dua paragraf berdampingan dalam dua kolom berlebar sama menggunakan multicols.
+E50160C5,Simple,OK,,"Membuat laporan dua kolom dengan judul, penulis, tanggal, serta dua section beserta subsection."
+EC6A5265,Simple,OK,,Menempatkan teks di dalam kotak berbingkai dengan warna garis dan latar belakang kustom melalui mdframed.
+ED216FB8,Simple,OK,,"Mencantumkan judul, dua penulis, tanggal, serta catatan penulis korespondensi di bawah judul."
+ED45FBF4,Simple,Problem,instruction_not_met,"No custom header, and the font size is 12pt (larger than the default) instead of small as asked."
+F3C34CC9,Simple,Problem,instruction_not_met,"Teks hanya ditempatkan secara horizontal di tengah halaman, bukan berupa susunan baris teks vertikal seperti yang diminta instruksi."
+F6881A71,Simple,Problem,overflow,Overfull box of 16pt pushes the paragraph past the margin.
+F6DF87A1,Simple,Problem,missing_bib,"Bibliography file missing, so the citation in the text is undefined."
+F7B756C4,Simple,OK,,Menggunakan penomoran halaman angka Romawi pada bagian awal dan angka Arab pada bagian utama dokumen.
+F81DA5AF,Simple,OK,,Menampilkan beberapa paragraf secara bergantian dengan perataan kiri dan perataan tengah.
+F9974706,Simple,Problem,instruction_not_met,"Perintah \frontmatter, \mainmatter, dan \fancyfoot diletakkan di preamble sebelum \begin{document} sehingga aturan spasi nomor halaman menimpa kedua bagian."
+FCF63C1A,Simple,Problem,instruction_not_met,"No header setup at all, so odd pages do not show a centered title and even pages do not show the page number in the header."
+008DE9B9,Average,OK,,"Membuat header kustom berisi judul dan nomor halaman, footer berisi tanggal dan nomor halaman, serta section dan subsection."
+07163C33,Average,Problem,missing_bib,Bibliography file missing: every citation variant is undefined and the two-column bibliography is empty.
+087D6CA3,Average,Problem,overflow,Two overfull boxes up to 15pt: parts of the layout run past the text width.
+08CCEC51,Average,Problem,missing_aux_file,"t.ind is missing: the index, the core of the task, is never built into the PDF."
+0950BE94,Average,Problem,instruction_not_met,"Instruksi meminta tata letak khusus yang mencakup elemen sidebar, tetapi tidak ada sidebar sama sekali di dalam kode."
+0B08F108,Average,Problem,missing_bib,"Bibliography file missing, so the requested five-entry bibliography is empty."
+0E6BAFBF,Average,OK,,"Title page, sections, subsections, mathematics, footnote and appendix are all present."
+0F064A6B,Average,Problem,instruction_not_met,"Glossary built by hand without \printglossaries, so \glslink targets are dead; title page merged with the body; bibliography shows two stacked headings."
+12D711B4,Average,OK,,"Membuat daftar bersarang kompleks dengan butir, sub-item bernomor, dan rumus matematika di dalamnya."
+12EE36C2,Average,Unsure,instruction_not_met,The instruction itself is ambiguous: 'rows not spaced evenly' and 'end abruptly' have no measurable meaning.
+12F18D3F,Average,OK,,"Menyusun tata letak laporan teknis dengan halaman judul, daftar isi, header/footer, section, tabel, dan gambar."
+14C52F4C,Average,Problem,missing_bib,Bibliography file missing: citations and bibliography at the end are empty.
+156DC92E,Average,OK,,Membuat dua section dengan section pertama berisi persamaan sejajar serta gambar dan section kedua berisi tabel yang merujuk gambar tersebut.
+1C535930,Average,OK,,"Menyertakan halaman judul, abstrak, dua section berisi paragraf dan daftar poin, gambar berlabel yang dirujuk, serta bibliografi."
+2767DA5A,Average,OK,,"Menampilkan judul rata tengah, persamaan sejajar, gambar rata tengah, teks rata kanan, tabel rata tengah, dan kutipan rata tengah."
+29E85F2A,Average,OK,,"The task asks for a list of references at the end; the reference writes it by hand as a list, which is acceptable without \cite."
+2B4C13F0,Average,OK,,"Menyertakan judul, abstrak, daftar isi, persamaan berisi pecahan serta sumasi dan integral, tabel 2x3, dan bibliografi."
+2EA676F7,Average,Problem,missing_bib,Bibliography file missing: citations in each section are undefined and the bibliography is empty.
+304FB0BF,Average,Problem,instruction_not_met,The first equation sits in a subsection instead of directly in the section as the instruction asks.
+32F7A8FD,Average,Problem,missing_bib,Bibliography file missing: the citation at the end is undefined and the reference list is empty.
+36D10FB1,Average,Problem,instruction_not_met,Menyematkan komponen multimedia menggunakan paket usang media9 dengan file Flash eksternal APlayer.swf yang tidak tersedia.
+373C17CA,Average,Problem,missing_bib,"Bibliography file missing, so the references section drawn from an external file does not appear."
+37C1D9C7,Average,Problem,instruction_not_met,"Instruksi meminta halaman judul terpisah, tetapi kode menggunakan \maketitle pada class article tanpa jeda halaman sehingga judul menyatu dengan isi di halaman pertama."
+38CCF5D6,Average,OK,,"Membuat halaman judul, daftar isi bertautan, judul section rata kiri, dan judul subsection rata kanan."
+3F774A10,Average,OK,,"Menyusun dokumen dua kolom dengan tabel melebar dua kolom (table*), sel gabungan, dan warna latar belakang."
+3FB80FF8,Average,OK,,Membuat tabel rata tengah bercaption dan berlabel dengan baris header cetak tebal serta baris footer cetak miring.
+3FB89A3A,Average,Problem,instruction_not_met,"Sitasi \cite{latexcompanion} diletakkan di bagian paling akhir setelah blok bibliografi selesai, bukan di dalam teks utama sebelum bibliografi."
+42F0D28C,Average,Problem,instruction_not_met,"Instruksi meminta sitasi sumber dalam berbagai format, tetapi tidak ada satu pun perintah sitasi di dalam teks dokumen."
+468922C7,Average,Problem,instruction_not_met,Menampilkan perintah \listoffigures di awal dokumen padahal tidak ada gambar sama sekali di dalam kode sehingga daftar gambar kosong.
+47FF305F,Average,OK,,Membuat figure dengan dua subfigure berupa grafik pgfplots berlabel sumbu dan gambar bercaption.
+4BA73970,Average,OK,,Menyusun beberapa gambar sejajar dalam satu baris dengan caption dan label pada halaman baru.
+502EADF8,Average,Problem,missing_aux_file,t.ind is missing: the index required by the task is never built into the PDF.
+54FF233A,Average,Problem,missing_bib,"Bibliography file missing, so the thesis has no bibliography."
+563DB24B,Average,OK,,"Custom title page, abstract, table of contents, list of figures, tables with different alignments and nested figures are all present."
+56FEE204,Average,OK,,"Membuat tabel berlabel yang memuat data teks, angka, serta ekspresi sumasi, integral, dan perkalian."
+57EB1FA1,Average,Problem,instruction_not_met,Lingkungan figure hanya berisi caption kosong tanpa perintah \includegraphics atau konten gambar apa pun.
+5DAB2B87,Average,OK,,"Menyusun daftar isi bertautan, halaman judul, section dengan subsection, serta bibliografi berisi tiga entri."
+5F5DADB7,Average,OK,,"Aligned equations, table with bold header and set font size, rotated figure, and a referenced multi-line equation."
+60326D16,Average,OK,,"Table of mathematical symbols with bold header, caption and label."
+62A1D3D1,Average,Problem,instruction_not_met,"Instruksi meminta matriks besar dengan baris dan kolom yang bernomor, tetapi kode hanya menggunakan bmatrix standar tanpa penomoran baris atau kolom."
+63573A30,Average,OK,,Overfull box of only 6pt on a complex landscape table; barely visible.
+65B7D0A2,Average,Problem,missing_aux_file,t.gls is missing: the requested glossary is never built into the PDF.
+6B194D41,Average,OK,,"Menyertakan judul, abstrak, persamaan pecahan dan sumasi, tabel data sederhana, serta bibliografi dengan dua referensi."
+6BFC4E2F,Average,OK,,"Membuat lampiran matematika berisi rumus integral lipat, operasi matriks, dan distribusi statistik yang bernomor untuk referensi silang."
+6F31A22B,Average,Problem,missing_bib,Bibliography file missing: citations undefined and references section empty.
+6FF28B86,Average,OK,,"Bold centered title, regular centered author and date, table of contents, section and subsection."
+76E0F015,Average,OK,,Menyertakan peta dokumen dengan tautan internal yang dapat diklik serta judul dokumen di sisi kanan atas setiap halaman.
+78C3D48A,Average,OK,,"Menampilkan persamaan sejajar menggunakan align dan align*, gambar rata tengah, serta daftar berbutir rata kiri di akhir dokumen."
+7C1CE4D3,Average,Problem,missing_bib,Bibliography file missing: the conference paper has no bibliography as asked.
+7CD09A11,Average,OK,,Menampilkan persamaan sumasi berlabel dan rata tengah pada halaman baru.
+7D791046,Average,Problem,missing_bib,Bibliography file missing: the three-entry bibliography is empty.
+7DA62B51,Average,Problem,missing_bib,Bibliography file missing: the formatted bibliography is empty.
+819A688C,Average,OK,,Menampilkan persamaan multi-baris berlabel dan rata tengah pada halaman baru.
+8AB35776,Average,OK,,"Menyertakan persamaan kompleks multi-baris bernomor, halaman judul, section dengan subsection, dan bibliografi tiga entri."
+8C0C8BD0,Average,OK,,"Membuat tabel kompleks dengan sel multirow dan multicolumn, halaman judul, section dengan subsection, serta bibliografi tiga entri."
+919C76AE,Average,OK,,Menampilkan persamaan multi-baris berlabel di tengah halaman beserta tautan URL menggunakan \href.
+9320BE29,Average,OK,,"Membuat tabel multi-kolom dengan header tebal, perataan kolom yang sesuai tipe data, caption, dan label."
+98112DE1,Average,OK,,"Menyertakan judul, abstrak, tabel perbandingan empat baris, daftar bernomor penjelasan metode dengan sitasi, dan bibliografi."
+9B08936B,Average,Problem,instruction_not_met,"Instruksi meminta satu gambar dengan dua gaya caption berbeda, tetapi kode malah membuat satu tabel dan satu gambar secara terpisah."
+9D4515F8,Average,OK,,Menampilkan tabel berisi persamaan matematika sejajar dengan caption dan label pada halaman baru.
+9F434EC8,Average,Problem,instruction_not_met,Perintah \includegraphics di dalam lingkungan figure dikomentari sehingga gambar tidak tampil dan hanya menyisakan caption.
+9F9EFC83,Average,Problem,missing_bib,Bibliography file missing: citations for each figure are undefined and the bibliography is empty.
+A3F189BD,Average,OK,,"Membuat halaman judul, daftar isi, dan beberapa section yang masing-masing dilengkapi diagram TikZ."
+A936CF6D,Average,OK,,"Menyertakan judul, abstrak, tabel 2x2, section berisi persamaan kuadrat, dan daftar referensi."
+AFA632BB,Average,OK,,"Heuristic flag only; the footer row of the table is the italic Total row, as asked."
+B023640A,Average,OK,,"Menyusun halaman judul, daftar isi bertautan, section, subsection, subsubsection, dan bibliografi tiga entri."
+B38D0A80,Average,Problem,missing_bib,Bibliography file missing: the requested citation and bibliography do not appear.
+B81C7A6E,Average,OK,,Overfull box of only 5pt; the shift is very small and visually acceptable.
+BC6BCE13,Average,Problem,missing_bib,Bibliography file missing: in-text and footnote citations are undefined and the bibliography is empty.
+BF050D3E,Average,OK,,Menampilkan gambar rata tengah berlabel serta gambar kedua yang diputar 90 derajat beserta penjelasannya.
+C383DFDC,Average,Problem,missing_bib,Some citations are undefined (the 5pt overfull box is minor).
+C4034915,Average,OK,,"Menyertakan judul, penulis, tanggal, daftar isi, tiga section masing-masing dengan tiga persamaan, dan longtable berwarna selang-seling."
+C7435F67,Average,OK,,Menampilkan gambar dan tabel pada halaman yang sama dengan jarak pemisah vertikal di antaranya.
+D674F92D,Average,OK,,"Menyusun halaman judul kustom, abstrak, daftar isi, daftar tabel, beberapa section/subsection, persamaan, dan bibliografi."
+DBEA1828,Average,Problem,instruction_not_met,"Instruksi meminta halaman judul terpisah, tetapi menggunakan \maketitle pada class article tanpa jeda halaman sehingga seluruh konten menyatu dalam 1 halaman."
+DC4C4024,Average,Problem,overflow,Overfull box of 87pt badly breaks the timeline layout.
+E9555497,Average,Problem,missing_bib,Bibliography file missing: the requested bibliography with citations is empty.
+EB8576DF,Average,Problem,missing_bib,Bibliography file missing: the three-entry bibliography at the end is empty.
+EC82DFA2,Average,OK,,"Labelled multi-line equation, title, section with subsection and three bibliography entries."
+F20DD6B2,Average,OK,,Membuat tabel berukuran 10 baris dan 10 kolom selebar halaman dengan pembungkusan teks otomatis menggunakan tabularx.
+F5B2B50B,Average,OK,,Header row plus two data rows is a reasonable reading of a two-row table.
+F8DE39CC,Average,Problem,missing_bib,Bibliography file missing: citations undefined and reference list empty.
+F912A64E,Average,OK,,"Menampilkan gambar rata tengah dengan ukuran lebar dan tinggi tertentu, caption, dan label pada halaman baru."
+FE9FC955,Average,OK,,"Menyertakan judul rata tengah, dua persamaan sejajar berdampingan, gambar rata tengah, teks rata kanan, dan tabel rata tengah."
+456018F8,Hard,OK,,"Menggunakan mode potret, opsi twoside dengan header Restricted/Confidential pada halaman genap/ganjil, footer nomor halaman kiri/kanan bergantian, 4 halaman, dan gambar di lampiran."
+45F720F4,Hard,Problem,overflow,Five overfull boxes up to 78pt: the table runs far past the margin.
+5670A521,Hard,Problem,instruction_not_met,"Dokumen hanya 1 halaman sehingga tabel tidak multi-halaman, opsi twoside tidak diaktifkan, judul section tidak berganti gaya pada halaman ganjil/genap, dan baris kritis tidak diberi bingkai tebal."
+642CDF1D,Hard,Problem,overflow,Five overfull boxes up to 46pt: the multi-page table runs far past the text width.
+71DF7898,Hard,Problem,instruction_not_met,"Images are placed in floating figure environments, so they can move away from their second-level items."
+7981DE93,Hard,Problem,overflow,Overfull box of 10pt: the three-column layout overflows the text area.
+7BA509C9,Hard,OK,,"Cells alternate format A (bold) and B (italic), and the appendix gives a GitHub URL."
+7BE56753,Hard,OK,,"Menyertakan judul besar rata tengah, daftar penulis kecil dengan afiliasi, abstrak dan daftar isi miring, serta tiga section dengan subsection berisi gambar rata tengah ber-caption miring di atasnya."
+7F3521B7,Hard,Problem,instruction_not_met,"Instruction asks for automated functor composition, tensor calculations on diagram nodes and theorem environments that generate spectral sequences per proof step; the reference is static text and a plain tikz-cd diagram. Likely not achievable as written."
+936BFF43,Hard,Problem,instruction_not_met,The whole title of each entry is italicised instead of only the keywords.
+B3AD614A,Hard,Problem,instruction_not_met,"157 overfull boxes up to 13pt, and it draws horizontal lines that the task forbids."
+B5AA97AC,Hard,Problem,instruction_not_met,"Perintah \rowstyle menaikkan counter pada setiap sel sehingga gaya huruf tebal dan miring bergantian per sel, bukan bergantian per baris seperti yang diminta."
+CA448641,Hard,Problem,instruction_not_met,"Instruksi meminta bagian pembuktian matematis beserta diagram, tetapi kode hanya berisi teks dummy \lipsum tanpa lingkungan proof maupun isi bukti."
+D4F4A8D8,Hard,Problem,instruction_not_met,"Dokumen hanya 1 halaman sehingga perubahan koefisien kompleksitas pada footer menimpa satu sama lain, serta persamaan disusun menggunakan itemize dan layer ocgx2 alih-alih lingkungan persamaan."
+EB5256AD,Hard,Problem,instruction_not_met,"Dokumen hanya 1 halaman sehingga tabel tidak multi-halaman, opsi twoside tidak diaktifkan, judul section tidak berganti gaya pada halaman ganjil/genap, dan baris kritis tidak diberi bingkai tebal."
+EDCF9E23,Hard,Problem,missing_bib,"Bibliography file missing (empty reference list), plus a 7pt overfull box."
+F767B506,Hard,Problem,instruction_not_met,"Bagian footer tabel hanya menjelaskan penggunaan referensi silang, bukan menjelaskan aturan pemformatan daftar tiga tingkat sebagaimana diminta instruksi."
+FEF4CC49,Hard,OK,,"Menggunakan ukuran kertas letter, opsi twoside dengan header Restricted/Confidential pada halaman ganjil/genap, footer nomor halaman kiri/kanan bergantian, 4 halaman, dan tabel di lampiran."

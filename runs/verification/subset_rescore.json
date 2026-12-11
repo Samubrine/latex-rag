@@ -1,0 +1,74 @@
+{
+ "baseline_older_models": {
+  "all": {
+   "compiled": 1581,
+   "n": 2205,
+   "rate": 0.717
+  },
+  "OK": {
+   "compiled": 1105,
+   "n": 1467,
+   "rate": 0.7532
+  },
+  "Problem": {
+   "compiled": 471,
+   "n": 729,
+   "rate": 0.6461
+  },
+  "Unsure": {
+   "compiled": 5,
+   "n": 9,
+   "rate": 0.5556
+  }
+ },
+ "pilot2": {
+  "B1|OK": {
+   "compiled": 32,
+   "n": 34
+  },
+  "B1|Problem": {
+   "compiled": 16,
+   "n": 21
+  },
+  "CARD|OK": {
+   "compiled": 34,
+   "n": 34
+  },
+  "CARD|Problem": {
+   "compiled": 18,
+   "n": 21
+  },
+  "REPAIR|OK": {
+   "compiled": 2,
+   "n": 2
+  },
+  "REPAIR|Problem": {
+   "compiled": 4,
+   "n": 6
+  },
+  "RULES|OK": {
+   "compiled": 33,
+   "n": 34
+  },
+  "RULES|Problem": {
+   "compiled": 18,
+   "n": 21
+  }
+ },
+ "pilot3_qwen_informative_facts_OK": {
+  "n": 66,
+  "R1": 29,
+  "R2": 41,
+  "R1_only": 2,
+  "R2_only": 14,
+  "exact_mcnemar_p": 0.0042
+ },
+ "pilot3_qwen_informative_facts_Problem": {
+  "n": 23,
+  "R1": 7,
+  "R2": 8,
+  "R1_only": 1,
+  "R2_only": 2,
+  "exact_mcnemar_p": 1.0
+ }
+}
